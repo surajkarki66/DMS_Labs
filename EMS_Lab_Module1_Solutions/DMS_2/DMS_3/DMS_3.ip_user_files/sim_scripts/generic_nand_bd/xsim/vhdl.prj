@@ -1,0 +1,6 @@
+vhdl xil_defaultlib  \
+"../../../bd/generic_nand_bd/ip/generic_nand_bd_generic_nand_0_0/sim/generic_nand_bd_generic_nand_0_0.vhd" \
+"../../../bd/generic_nand_bd/sim/generic_nand_bd.vhd" \
+
+# Do not sort compile order
+nosort

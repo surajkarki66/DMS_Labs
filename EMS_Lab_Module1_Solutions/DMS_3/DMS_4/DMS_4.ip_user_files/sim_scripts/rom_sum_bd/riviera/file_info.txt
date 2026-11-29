@@ -1,0 +1,3 @@
+rom_sum_bd_rom_sum_0_0.v,verilog,xil_defaultlib,../../../bd/rom_sum_bd/ip/rom_sum_bd_rom_sum_0_0/sim/rom_sum_bd_rom_sum_0_0.v,
+rom_sum_bd.v,verilog,xil_defaultlib,../../../bd/rom_sum_bd/sim/rom_sum_bd.v,
+glbl.v,Verilog,xil_defaultlib,glbl.v

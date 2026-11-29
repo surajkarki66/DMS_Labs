@@ -1,0 +1,6 @@
+INFO: [VRFC 10-2263] Analyzing Verilog file "/home/hsbi/DMS_4/DMS_4.sim/sim_1/impl/func/xsim/rom_sum_tb_func_impl.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module rom_sum
+INFO: [VRFC 10-311] analyzing module rom_sum_bd
+INFO: [VRFC 10-311] analyzing module rom_sum_bd_rom_sum_0_0
+INFO: [VRFC 10-311] analyzing module rom_sum_bd_wrapper
+INFO: [VRFC 10-311] analyzing module glbl

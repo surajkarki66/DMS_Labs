@@ -1,0 +1,79 @@
+#-----------------------------------------------------------
+# Vivado v2024.2 (64-bit)
+# SW Build 5239630 on Fri Nov 08 22:34:34 MST 2024
+# IP Build 5239520 on Sun Nov 10 16:12:51 MST 2024
+# SharedData Build 5239561 on Fri Nov 08 14:39:27 MST 2024
+# Start of session at: Tue Oct 27 23:11:28 2026
+# Process ID         : 31678
+# Current directory  : /home/hsbi/Documents/Masters/EMS/DMS_2/Route_and_Placement_Change/DMS Tutorial02
+# Command line       : vivado DMS Tutorial02.xpr
+# Log file           : /home/hsbi/Documents/Masters/EMS/DMS_2/Route_and_Placement_Change/DMS Tutorial02/vivado.log
+# Journal file       : /home/hsbi/Documents/Masters/EMS/DMS_2/Route_and_Placement_Change/DMS Tutorial02/vivado.jou
+# Running On         : hsbi-Precision-5480
+# Platform           : Ubuntu
+# Operating System   : Ubuntu 24.04.5 LTS
+# Processor Detail   : 13th Gen Intel(R) Core(TM) i7-13800H
+# CPU Frequency      : 1517.012 MHz
+# CPU Physical cores : 14
+# CPU Logical cores  : 20
+# Host memory        : 33204 MB
+# Swap memory        : 8589 MB
+# Total Virtual      : 41794 MB
+# Available Virtual  : 33011 MB
+#-----------------------------------------------------------
+start_gui
+open_project {DMS Tutorial02.xpr}
+update_compile_order -fileset sources_1
+open_run impl_1
+startgroup
+place_cell design_1_i/and_gate_0/inst/b_reg_reg SLICE_X0Y101/B5FF
+endgroup
+startgroup
+place_cell design_1_i/and_gate_0/inst/b_reg_reg SLICE_X0Y101/BFF
+endgroup
+startgroup
+place_cell design_1_i/and_gate_0/inst/b_reg_reg SLICE_X0Y101/B5FF
+endgroup
+save_constraints
+reset_run impl_1
+launch_runs impl_1 -jobs 10
+wait_on_run impl_1
+refresh_design
+startgroup
+set_property is_route_fixed 1 [get_nets { design_1_i/and_gate_0/inst/b_reg  }]
+set_property is_bel_fixed 1 [get_cells {design_1_i/and_gate_0/inst/y_reg_i_1 design_1_i/and_gate_0/inst/b_reg_reg }]
+set_property is_loc_fixed 1 [get_cells {design_1_i/and_gate_0/inst/y_reg_i_1 design_1_i/and_gate_0/inst/b_reg_reg }]
+endgroup
+startgroup
+set_property is_route_fixed 0 [get_nets { design_1_i/and_gate_0/inst/b_reg  }]
+set_property is_bel_fixed 0 [get_cells {design_1_i/and_gate_0/inst/y_reg_i_1 design_1_i/and_gate_0/inst/b_reg_reg }]
+set_property is_loc_fixed 1 [get_cells {design_1_i/and_gate_0/inst/y_reg_i_1 design_1_i/and_gate_0/inst/b_reg_reg }]
+endgroup
+startgroup
+set_property is_route_fixed 1 [get_nets { design_1_i/and_gate_0/inst/clk CLK100MHZ_IBUF_BUFG design_1_i/and_gate_0/clk design_1_i/CLK100MHZ  }]
+set_property is_bel_fixed 1 [get_cells {design_1_i/and_gate_0/inst/a_reg_reg design_1_i/and_gate_0/inst/b_reg_reg design_1_i/and_gate_0/inst/y_reg_reg CLK100MHZ_IBUF_BUFG_inst design_1_i/and_gate_0/inst/a_reg_reg design_1_i/and_gate_0/inst/b_reg_reg design_1_i/and_gate_0/inst/y_reg_reg CLK100MHZ_IBUF_BUFG_inst design_1_i/and_gate_0/inst/a_reg_reg design_1_i/and_gate_0/inst/b_reg_reg design_1_i/and_gate_0/inst/y_reg_reg CLK100MHZ_IBUF_BUFG_inst design_1_i/and_gate_0/inst/a_reg_reg design_1_i/and_gate_0/inst/b_reg_reg design_1_i/and_gate_0/inst/y_reg_reg CLK100MHZ_IBUF_BUFG_inst }]
+set_property is_loc_fixed 1 [get_cells {design_1_i/and_gate_0/inst/a_reg_reg design_1_i/and_gate_0/inst/b_reg_reg design_1_i/and_gate_0/inst/y_reg_reg CLK100MHZ_IBUF_BUFG_inst design_1_i/and_gate_0/inst/a_reg_reg design_1_i/and_gate_0/inst/b_reg_reg design_1_i/and_gate_0/inst/y_reg_reg CLK100MHZ_IBUF_BUFG_inst design_1_i/and_gate_0/inst/a_reg_reg design_1_i/and_gate_0/inst/b_reg_reg design_1_i/and_gate_0/inst/y_reg_reg CLK100MHZ_IBUF_BUFG_inst design_1_i/and_gate_0/inst/a_reg_reg design_1_i/and_gate_0/inst/b_reg_reg design_1_i/and_gate_0/inst/y_reg_reg CLK100MHZ_IBUF_BUFG_inst }]
+endgroup
+startgroup
+set_property is_route_fixed 0 [get_nets { design_1_i/and_gate_0/inst/clk CLK100MHZ_IBUF_BUFG design_1_i/and_gate_0/clk design_1_i/CLK100MHZ  }]
+set_property is_bel_fixed 0 [get_cells {design_1_i/and_gate_0/inst/a_reg_reg design_1_i/and_gate_0/inst/b_reg_reg design_1_i/and_gate_0/inst/y_reg_reg CLK100MHZ_IBUF_BUFG_inst design_1_i/and_gate_0/inst/a_reg_reg design_1_i/and_gate_0/inst/b_reg_reg design_1_i/and_gate_0/inst/y_reg_reg CLK100MHZ_IBUF_BUFG_inst design_1_i/and_gate_0/inst/a_reg_reg design_1_i/and_gate_0/inst/b_reg_reg design_1_i/and_gate_0/inst/y_reg_reg CLK100MHZ_IBUF_BUFG_inst design_1_i/and_gate_0/inst/a_reg_reg design_1_i/and_gate_0/inst/b_reg_reg design_1_i/and_gate_0/inst/y_reg_reg CLK100MHZ_IBUF_BUFG_inst }]
+set_property is_loc_fixed 1 [get_cells {design_1_i/and_gate_0/inst/a_reg_reg design_1_i/and_gate_0/inst/b_reg_reg design_1_i/and_gate_0/inst/y_reg_reg CLK100MHZ_IBUF_BUFG_inst design_1_i/and_gate_0/inst/a_reg_reg design_1_i/and_gate_0/inst/b_reg_reg design_1_i/and_gate_0/inst/y_reg_reg CLK100MHZ_IBUF_BUFG_inst design_1_i/and_gate_0/inst/a_reg_reg design_1_i/and_gate_0/inst/b_reg_reg design_1_i/and_gate_0/inst/y_reg_reg CLK100MHZ_IBUF_BUFG_inst design_1_i/and_gate_0/inst/a_reg_reg design_1_i/and_gate_0/inst/b_reg_reg design_1_i/and_gate_0/inst/y_reg_reg CLK100MHZ_IBUF_BUFG_inst }]
+endgroup
+set_property is_bel_fixed 1 [get_cells {design_1_i/and_gate_0/inst/a_reg_reg }]
+set_property is_loc_fixed 1 [get_cells {design_1_i/and_gate_0/inst/a_reg_reg }]
+set_property fixed_route {  { CLBLL_LL_AQ CLBLL_LOGIC_OUTS4 }  } [get_nets { design_1_i/and_gate_0/inst/a_reg }]
+startgroup
+set_property is_route_fixed 1 [get_nets { design_1_i/and_gate_0/inst/a_reg  }]
+set_property is_bel_fixed 1 [get_cells {design_1_i/and_gate_0/inst/y_reg_i_1 design_1_i/and_gate_0/inst/a_reg_reg }]
+set_property is_loc_fixed 1 [get_cells {design_1_i/and_gate_0/inst/y_reg_i_1 design_1_i/and_gate_0/inst/a_reg_reg }]
+endgroup
+set_property is_bel_fixed 1 [get_cells {design_1_i/and_gate_0/inst/a_reg_reg }]
+set_property is_loc_fixed 1 [get_cells {design_1_i/and_gate_0/inst/a_reg_reg }]
+set_property fixed_route {  { CLBLL_LL_AQ CLBLL_LOGIC_OUTS4 }  } [get_nets { design_1_i/and_gate_0/inst/a_reg }]
+save_constraints
+reset_run impl_1
+launch_runs impl_1 -jobs 10
+wait_on_run impl_1
+refresh_design
+report_timing_summary -delay_type min_max -report_unconstrained -check_timing_verbose -max_paths 10 -input_pins -routable_nets -name timing_1
+report_timing_summary -delay_type min_max -report_unconstrained -check_timing_verbose -max_paths 10 -input_pins -routable_nets -name timing_2

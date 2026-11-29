@@ -1,0 +1,7 @@
+Running: xsim.dir/and_gate_tb_func_impl/xsimk -simmode gui -wdb and_gate_tb_func_impl.wdb -simrunnum 0 -socket 47579
+Design successfully loaded
+Design Loading Memory Usage: 180332 KB (Peak: 180384 KB)
+Design Loading CPU Usage: 810 ms
+Simulation completed
+Simulation Memory Usage: 262068 KB (Peak: 319600 KB)
+Simulation CPU Usage: 810 ms

@@ -1,0 +1,22 @@
+// Copyright 1986-2022 Xilinx, Inc. All Rights Reserved.
+// Copyright 2022-2026 Advanced Micro Devices, Inc. All Rights Reserved.
+// -------------------------------------------------------------------------------
+
+`timescale 1 ps / 1 ps
+
+(* BLOCK_STUB = "true" *)
+module rom_sum_bd (
+  CLK100MHZ,
+  data_out_0
+);
+
+  (* X_INTERFACE_INFO = "xilinx.com:signal:clock:1.0 CLK.CLK100MHZ CLK" *)
+  (* X_INTERFACE_MODE = "slave CLK.CLK100MHZ" *)
+  (* X_INTERFACE_PARAMETER = "XIL_INTERFACENAME CLK.CLK100MHZ, FREQ_HZ 100000000, FREQ_TOLERANCE_HZ 0, PHASE 0.0, CLK_DOMAIN rom_sum_bd_clk_0, INSERT_VIP 0" *)
+  input CLK100MHZ;
+  (* X_INTERFACE_IGNORE = "true" *)
+  output [15:0]data_out_0;
+
+  // stub module has no contents
+
+endmodule

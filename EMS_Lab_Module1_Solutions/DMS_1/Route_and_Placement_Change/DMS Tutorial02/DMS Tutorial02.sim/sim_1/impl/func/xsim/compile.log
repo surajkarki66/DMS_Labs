@@ -1,0 +1,12 @@
+/tools/Xilinx/Vivado/2024.2/bin/setupEnv.sh: line 236: [: /home/hsbi/Documents/Masters/EMS/DMS_2/DMS: binary operator expected
+INFO: [VRFC 10-2263] Analyzing Verilog file "/home/hsbi/Documents/Masters/EMS/DMS_2/DMS Tutorial02/DMS Tutorial02.sim/sim_1/impl/func/xsim/and_gate_tb_func_impl.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module and_gate
+INFO: [VRFC 10-311] analyzing module design_1
+INFO: [VRFC 10-311] analyzing module design_1_and_gate_0_0
+INFO: [VRFC 10-311] analyzing module design_1_wrapper
+INFO: [VRFC 10-311] analyzing module glbl
+/tools/Xilinx/Vivado/2024.2/bin/setupEnv.sh: line 236: [: /home/hsbi/Documents/Masters/EMS/DMS_2/DMS: binary operator expected
+INFO: [VRFC 10-163] Analyzing VHDL file "/home/hsbi/Downloads/and_gate.vhd" into library xil_defaultlib
+INFO: [VRFC 10-3107] analyzing entity 'and_gate'
+INFO: [VRFC 10-163] Analyzing VHDL file "/home/hsbi/Downloads/tb_and_gate.vhd" into library xil_defaultlib
+INFO: [VRFC 10-3107] analyzing entity 'and_gate_tb'

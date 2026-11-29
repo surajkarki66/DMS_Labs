@@ -1,0 +1,8 @@
+INFO: [VRFC 10-163] Analyzing VHDL file "/home/hsbi/Documents/Masters/EMS/DMS_1/DMS Tutorial01/DMS Tutorial01.sim/sim_1/synth/func/xsim/and_gate_tb_func_synth.vhd" into library xil_defaultlib
+INFO: [VRFC 10-3107] analyzing entity 'and_gate'
+INFO: [VRFC 10-163] Analyzing VHDL file "/home/hsbi/Downloads/tb_and_gate.vhd" into library xil_defaultlib
+INFO: [VRFC 10-3107] analyzing entity 'and_gate_tb'
+ERROR: [VRFC 10-719] formal port/generic <clk> is not declared in <and_gate> [/home/hsbi/Downloads/tb_and_gate.vhd:14]
+ERROR: [VRFC 10-3353] formal port 'a' has no actual or default value [/home/hsbi/Downloads/tb_and_gate.vhd:13]
+ERROR: [VRFC 10-9458] unit 'sim' is ignored due to previous errors [/home/hsbi/Downloads/tb_and_gate.vhd:7]
+INFO: [VRFC 10-8704] VHDL file '/home/hsbi/Downloads/tb_and_gate.vhd' is ignored due to errors

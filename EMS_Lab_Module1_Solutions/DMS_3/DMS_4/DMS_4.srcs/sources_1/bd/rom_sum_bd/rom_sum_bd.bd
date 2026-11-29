@@ -1,0 +1,95 @@
+{
+  "design": {
+    "design_info": {
+      "boundary_crc": "0xE567CC94D1D7ECD7",
+      "device": "xc7a100tcsg324-3",
+      "gen_directory": "../../../../DMS_4.gen/sources_1/bd/rom_sum_bd",
+      "name": "rom_sum_bd",
+      "rev_ctrl_bd_flag": "RevCtrlBdOff",
+      "synth_flow_mode": "None",
+      "tool_version": "2024.2",
+      "validated": "true"
+    },
+    "design_tree": {
+      "rom_sum_0": ""
+    },
+    "ports": {
+      "CLK100MHZ": {
+        "type": "clk",
+        "direction": "I",
+        "parameters": {
+          "CLK_DOMAIN": {
+            "value": "rom_sum_bd_clk_0",
+            "value_src": "default"
+          },
+          "FREQ_HZ": {
+            "value": "100000000",
+            "value_src": "default"
+          },
+          "FREQ_TOLERANCE_HZ": {
+            "value": "0",
+            "value_src": "default"
+          },
+          "INSERT_VIP": {
+            "value": "0",
+            "value_src": "default"
+          },
+          "PHASE": {
+            "value": "0.0",
+            "value_src": "default"
+          }
+        }
+      },
+      "data_out_0": {
+        "direction": "O",
+        "left": "15",
+        "right": "0"
+      }
+    },
+    "components": {
+      "rom_sum_0": {
+        "vlnv": "xilinx.com:module_ref:rom_sum:1.0",
+        "ip_revision": "1",
+        "xci_name": "rom_sum_bd_rom_sum_0_0",
+        "xci_path": "ip/rom_sum_bd_rom_sum_0_0/rom_sum_bd_rom_sum_0_0.xci",
+        "inst_hier_path": "rom_sum_0",
+        "reference_info": {
+          "ref_type": "hdl",
+          "ref_name": "rom_sum",
+          "boundary_crc": "0x0"
+        },
+        "ports": {
+          "clk": {
+            "type": "clk",
+            "direction": "I",
+            "parameters": {
+              "CLK_DOMAIN": {
+                "value": "rom_sum_bd_clk_0",
+                "value_src": "default_prop"
+              }
+            }
+          },
+          "data_out": {
+            "direction": "O",
+            "left": "15",
+            "right": "0"
+          }
+        }
+      }
+    },
+    "nets": {
+      "clk_0_1": {
+        "ports": [
+          "CLK100MHZ",
+          "rom_sum_0/clk"
+        ]
+      },
+      "rom_sum_0_data_out": {
+        "ports": [
+          "rom_sum_0/data_out",
+          "data_out_0"
+        ]
+      }
+    }
+  }
+}

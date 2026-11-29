@@ -1,0 +1,204 @@
+#-----------------------------------------------------------
+# Vivado v2024.2 (64-bit)
+# SW Build 5239630 on Fri Nov 08 22:34:34 MST 2024
+# IP Build 5239520 on Sun Nov 10 16:12:51 MST 2024
+# SharedData Build 5239561 on Fri Nov 08 14:39:27 MST 2024
+# Start of session at: Tue Oct 27 21:32:40 2026
+# Process ID         : 15152
+# Current directory  : /home/hsbi/Documents/Masters/EMS/DMS_1/DMS Tutorial01
+# Command line       : vivado DMS Tutorial01.xpr
+# Log file           : /home/hsbi/Documents/Masters/EMS/DMS_1/DMS Tutorial01/vivado.log
+# Journal file       : /home/hsbi/Documents/Masters/EMS/DMS_1/DMS Tutorial01/vivado.jou
+# Running On         : hsbi-Precision-5480
+# Platform           : Ubuntu
+# Operating System   : Ubuntu 24.04.5 LTS
+# Processor Detail   : 13th Gen Intel(R) Core(TM) i7-13800H
+# CPU Frequency      : 400.000 MHz
+# CPU Physical cores : 14
+# CPU Logical cores  : 20
+# Host memory        : 33204 MB
+# Swap memory        : 8589 MB
+# Total Virtual      : 41794 MB
+# Available Virtual  : 35129 MB
+#-----------------------------------------------------------
+start_gui
+open_project {DMS Tutorial01.xpr}
+INFO: [Project 1-313] Project file moved from '/home/hsbi/DMS Tutorial01' since last save.
+INFO: [filemgmt 56-3] Default IP Output Path : Could not find the directory '/home/hsbi/Documents/Masters/EMS/DMS_1/DMS Tutorial01/DMS Tutorial01.gen/sources_1'.
+WARNING: [Project 1-312] File not found as '/home/hsbi/Documents/Masters/EMS/DMS_1/Downloads/and_gate.vhd'; using path '/home/hsbi/Downloads/and_gate.vhd' instead.
+WARNING: [Project 1-312] File not found as '/home/hsbi/Documents/Masters/EMS/DMS_1/Downloads/tb_and_gate.vhd'; using path '/home/hsbi/Downloads/tb_and_gate.vhd' instead.
+Scanning sources...
+Finished scanning sources
+WARNING: [Project 1-312] File not found as '/home/hsbi/Documents/Masters/EMS/DMS_1/Downloads/and_gate.vhd'; using path '/home/hsbi/Downloads/and_gate.vhd' instead.
+WARNING: [Project 1-312] File not found as '/home/hsbi/Documents/Masters/EMS/DMS_1/Downloads/and_gate.vhd'; using path '/home/hsbi/Downloads/and_gate.vhd' instead.
+INFO: [IP_Flow 19-234] Refreshing IP repositories
+INFO: [IP_Flow 19-1704] No user IP repositories specified
+INFO: [IP_Flow 19-2313] Loaded Vivado IP repository '/tools/Xilinx/Vivado/2024.2/data/ip'.
+update_compile_order -fileset sources_1
+launch_simulation
+Command: launch_simulation 
+INFO: [Vivado 12-12493] Simulation top is 'and_gate_tb'
+INFO: [Vivado 12-5682] Launching behavioral simulation in '/home/hsbi/Documents/Masters/EMS/DMS_1/DMS Tutorial01/DMS Tutorial01.sim/sim_1/behav/xsim'
+INFO: [SIM-utils-51] Simulation object is 'sim_1'
+INFO: [SIM-utils-72] Using boost library from '/tools/Xilinx/Vivado/2024.2/tps/boost_1_72_0'
+INFO: [SIM-utils-54] Inspecting design source files for 'and_gate_tb' in fileset 'sim_1'...
+INFO: [USF-XSim-97] Finding global include files...
+INFO: [USF-XSim-98] Fetching design files from 'sim_1'...
+INFO: [USF-XSim-2] XSim::Compile design
+INFO: [USF-XSim-61] Executing 'COMPILE and ANALYZE' step in '/home/hsbi/Documents/Masters/EMS/DMS_1/DMS Tutorial01/DMS Tutorial01.sim/sim_1/behav/xsim'
+xvhdl --incr --relax -prj and_gate_tb_vhdl.prj
+/tools/Xilinx/Vivado/2024.2/bin/setupEnv.sh: line 236: [: /home/hsbi/Documents/Masters/EMS/DMS_1/DMS: binary operator expected
+INFO: [VRFC 10-163] Analyzing VHDL file "/home/hsbi/Downloads/and_gate.vhd" into library xil_defaultlib
+INFO: [VRFC 10-3107] analyzing entity 'and_gate'
+INFO: [VRFC 10-163] Analyzing VHDL file "/home/hsbi/Downloads/tb_and_gate.vhd" into library xil_defaultlib
+INFO: [VRFC 10-3107] analyzing entity 'and_gate_tb'
+Waiting for jobs to finish...
+No pending jobs, compilation finished.
+INFO: [USF-XSim-69] 'compile' step finished in '2' seconds
+INFO: [USF-XSim-3] XSim::Elaborate design
+INFO: [USF-XSim-61] Executing 'ELABORATE' step in '/home/hsbi/Documents/Masters/EMS/DMS_1/DMS Tutorial01/DMS Tutorial01.sim/sim_1/behav/xsim'
+xelab --incr --debug typical --relax --mt 8 -L xil_defaultlib -L secureip --snapshot and_gate_tb_behav xil_defaultlib.and_gate_tb -log elaborate.log
+Vivado Simulator v2024.2.0
+Copyright 1986-2022 Xilinx, Inc. All Rights Reserved.
+Copyright 2022-2024 Advanced Micro Devices, Inc. All Rights Reserved.
+Running: /tools/Xilinx/Vivado/2024.2/bin/unwrapped/lnx64.o/xelab --incr --debug typical --relax --mt 8 -L xil_defaultlib -L secureip --snapshot and_gate_tb_behav xil_defaultlib.and_gate_tb -log elaborate.log 
+Using 8 slave threads.
+Starting static elaboration
+Completed static elaboration
+Starting simulation data flow analysis
+Completed simulation data flow analysis
+Time Resolution for simulation is 1ps
+Compiling package std.standard
+Compiling package std.textio
+Compiling package ieee.std_logic_1164
+Compiling architecture behavioral of entity xil_defaultlib.and_gate [and_gate_default]
+Compiling architecture sim of entity xil_defaultlib.and_gate_tb
+Built simulation snapshot and_gate_tb_behav
+/tools/Xilinx/Vivado/2024.2/bin/setupEnv.sh: line 236: [: /home/hsbi/Documents/Masters/EMS/DMS_1/DMS: binary operator expected
+INFO: [USF-XSim-69] 'elaborate' step finished in '2' seconds
+INFO: [USF-XSim-4] XSim::Simulate design
+INFO: [USF-XSim-61] Executing 'SIMULATE' step in '/home/hsbi/Documents/Masters/EMS/DMS_1/DMS Tutorial01/DMS Tutorial01.sim/sim_1/behav/xsim'
+INFO: [USF-XSim-98] *** Running xsim
+   with args "and_gate_tb_behav -key {Behavioral:sim_1:Functional:and_gate_tb} -tclbatch {and_gate_tb.tcl} -log {simulate.log}"
+INFO: [USF-XSim-8] Loading simulator feature
+Time resolution is 1 ps
+source and_gate_tb.tcl
+# set curr_wave [current_wave_config]
+# if { [string length $curr_wave] == 0 } {
+#   if { [llength [get_objects]] > 0} {
+#     add_wave /
+#     set_property needs_save false [current_wave_config]
+#   } else {
+#      send_msg_id Add_Wave-1 WARNING "No top level signals found. Simulator will start without a wave window. If you want to open a wave window go to 'File->New Waveform Configuration' or type 'create_wave_config' in the TCL console."
+#   }
+# }
+# run 1000ns
+INFO: [USF-XSim-96] XSim completed. Design snapshot 'and_gate_tb_behav' loaded.
+INFO: [USF-XSim-97] XSim simulation ran for 1000ns
+launch_simulation: Time (s): cpu = 00:00:13 ; elapsed = 00:00:10 . Memory (MB): peak = 7785.191 ; gain = 66.199 ; free physical = 17838 ; free virtual = 32683
+launch_simulation -mode post-synthesis -type functional
+Command: launch_simulation  -mode post-synthesis -type functional
+INFO: [Vivado 12-12493] Simulation top is 'and_gate_tb'
+INFO: [Vivado 12-5682] Launching post-synthesis functional simulation in '/home/hsbi/Documents/Masters/EMS/DMS_1/DMS Tutorial01/DMS Tutorial01.sim/sim_1/synth/func/xsim'
+INFO: [SIM-utils-51] Simulation object is 'sim_1'
+INFO: [SIM-utils-72] Using boost library from '/tools/Xilinx/Vivado/2024.2/tps/boost_1_72_0'
+Design is defaulting to impl run constrset: constrs_1
+Design is defaulting to synth run part: xc7z020clg400-1
+INFO: [Device 21-403] Loading part xc7z020clg400-1
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 7936.645 ; gain = 0.000 ; free physical = 17719 ; free virtual = 32621
+INFO: [Project 1-479] Netlist was created with Vivado 2024.2
+INFO: [Project 1-570] Preparing netlist for logic optimization
+INFO: [Opt 31-138] Pushed 0 inverter(s) to 0 load pin(s).
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 8008.395 ; gain = 0.000 ; free physical = 17609 ; free virtual = 32527
+INFO: [Project 1-111] Unisim Transformation Summary:
+No Unisim elements were transformed.
+
+open_run: Time (s): cpu = 00:00:25 ; elapsed = 00:00:09 . Memory (MB): peak = 8420.484 ; gain = 595.629 ; free physical = 17257 ; free virtual = 32198
+INFO: [SIM-utils-24] Writing simulation netlist file for design 'synth_1'...
+INFO: [SIM-utils-26] write_vhdl -mode funcsim -nolib -force -file "/home/hsbi/Documents/Masters/EMS/DMS_1/DMS Tutorial01/DMS Tutorial01.sim/sim_1/synth/func/xsim/and_gate_tb_func_synth.vhd"
+INFO: [SIM-utils-36] Netlist generated:/home/hsbi/Documents/Masters/EMS/DMS_1/DMS Tutorial01/DMS Tutorial01.sim/sim_1/synth/func/xsim/and_gate_tb_func_synth.vhd
+INFO: [SIM-utils-54] Inspecting design source files for 'and_gate_tb' in fileset 'sim_1'...
+INFO: [USF-XSim-2] XSim::Compile design
+INFO: [USF-XSim-61] Executing 'COMPILE and ANALYZE' step in '/home/hsbi/Documents/Masters/EMS/DMS_1/DMS Tutorial01/DMS Tutorial01.sim/sim_1/synth/func/xsim'
+xvhdl --incr --relax -prj and_gate_tb_vhdl.prj
+/tools/Xilinx/Vivado/2024.2/bin/setupEnv.sh: line 236: [: /home/hsbi/Documents/Masters/EMS/DMS_1/DMS: binary operator expected
+INFO: [VRFC 10-163] Analyzing VHDL file "/home/hsbi/Documents/Masters/EMS/DMS_1/DMS Tutorial01/DMS Tutorial01.sim/sim_1/synth/func/xsim/and_gate_tb_func_synth.vhd" into library xil_defaultlib
+INFO: [VRFC 10-3107] analyzing entity 'and_gate'
+INFO: [VRFC 10-163] Analyzing VHDL file "/home/hsbi/Downloads/tb_and_gate.vhd" into library xil_defaultlib
+INFO: [VRFC 10-3107] analyzing entity 'and_gate_tb'
+ERROR: [VRFC 10-719] formal port/generic <clk> is not declared in <and_gate> [/home/hsbi/Downloads/tb_and_gate.vhd:14]
+ERROR: [VRFC 10-3353] formal port 'a' has no actual or default value [/home/hsbi/Downloads/tb_and_gate.vhd:13]
+ERROR: [VRFC 10-9458] unit 'sim' is ignored due to previous errors [/home/hsbi/Downloads/tb_and_gate.vhd:7]
+INFO: [VRFC 10-8704] VHDL file '/home/hsbi/Downloads/tb_and_gate.vhd' is ignored due to errors
+INFO: [USF-XSim-69] 'compile' step finished in '2' seconds
+INFO: [USF-XSim-99] Step results log file:'/home/hsbi/Documents/Masters/EMS/DMS_1/DMS Tutorial01/DMS Tutorial01.sim/sim_1/synth/func/xsim/xvhdl.log'
+ERROR: [USF-XSim-62] 'compile' step failed with error(s). Please check the Tcl console output or '/home/hsbi/Documents/Masters/EMS/DMS_1/DMS Tutorial01/DMS Tutorial01.sim/sim_1/synth/func/xsim/xvhdl.log' file for more information.
+ERROR: [Vivado 12-4473] Detected error while running simulation. Please correct the issue and retry this operation.
+launch_simulation: Time (s): cpu = 00:00:33 ; elapsed = 00:00:12 . Memory (MB): peak = 8430.484 ; gain = 605.629 ; free physical = 17007 ; free virtual = 31971
+ERROR: [Common 17-39] 'launch_simulation' failed due to earlier errors.
+launch_simulation -mode post-implementation -type functional
+Command: launch_simulation  -mode post-implementation -type functional
+INFO: [Vivado 12-12493] Simulation top is 'and_gate_tb'
+INFO: [Vivado 12-5682] Launching post-implementation functional simulation in '/home/hsbi/Documents/Masters/EMS/DMS_1/DMS Tutorial01/DMS Tutorial01.sim/sim_1/impl/func/xsim'
+INFO: [SIM-utils-51] Simulation object is 'sim_1'
+INFO: [SIM-utils-72] Using boost library from '/tools/Xilinx/Vivado/2024.2/tps/boost_1_72_0'
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 8796.914 ; gain = 0.000 ; free physical = 16802 ; free virtual = 31785
+INFO: [Project 1-479] Netlist was created with Vivado 2024.2
+INFO: [Project 1-570] Preparing netlist for logic optimization
+Read ShapeDB Complete: Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.01 . Memory (MB): peak = 8823.816 ; gain = 0.000 ; free physical = 16734 ; free virtual = 31718
+INFO: [Designutils 20-5722] Start Reading Physical Databases.
+Reading placement.
+Read Netlist Cache: Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 8823.816 ; gain = 0.000 ; free physical = 16734 ; free virtual = 31718
+Reading placer database...
+Read Device Cache: Time (s): cpu = 00:00:00.01 ; elapsed = 00:00:00.02 . Memory (MB): peak = 8827.816 ; gain = 4.000 ; free physical = 16731 ; free virtual = 31715
+Read PlaceDB: Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 8827.816 ; gain = 0.000 ; free physical = 16731 ; free virtual = 31715
+Read PulsedLatchDB: Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 8827.816 ; gain = 0.000 ; free physical = 16731 ; free virtual = 31715
+Reading routing.
+Read RouteStorage: Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.01 . Memory (MB): peak = 8831.199 ; gain = 3.383 ; free physical = 16731 ; free virtual = 31715
+Read Physdb Files: Time (s): cpu = 00:00:00.02 ; elapsed = 00:00:00.03 . Memory (MB): peak = 8831.199 ; gain = 7.383 ; free physical = 16731 ; free virtual = 31715
+Restored from archive | CPU: 0.030000 secs | Memory: 0.016426 MB |
+Finished XDEF File Restore: Time (s): cpu = 00:00:00.02 ; elapsed = 00:00:00.03 . Memory (MB): peak = 8831.199 ; gain = 7.383 ; free physical = 16731 ; free virtual = 31715
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 8831.199 ; gain = 0.000 ; free physical = 16731 ; free virtual = 31715
+INFO: [Project 1-111] Unisim Transformation Summary:
+No Unisim elements were transformed.
+
+INFO: [SIM-utils-31] Writing simulation netlist file for design 'impl_1'...
+INFO: [SIM-utils-33] write_vhdl -mode funcsim -nolib -force -file "/home/hsbi/Documents/Masters/EMS/DMS_1/DMS Tutorial01/DMS Tutorial01.sim/sim_1/impl/func/xsim/and_gate_tb_func_impl.vhd"
+INFO: [SIM-utils-36] Netlist generated:/home/hsbi/Documents/Masters/EMS/DMS_1/DMS Tutorial01/DMS Tutorial01.sim/sim_1/impl/func/xsim/and_gate_tb_func_impl.vhd
+INFO: [SIM-utils-54] Inspecting design source files for 'and_gate_tb' in fileset 'sim_1'...
+INFO: [USF-XSim-2] XSim::Compile design
+INFO: [USF-XSim-61] Executing 'COMPILE and ANALYZE' step in '/home/hsbi/Documents/Masters/EMS/DMS_1/DMS Tutorial01/DMS Tutorial01.sim/sim_1/impl/func/xsim'
+xvhdl --incr --relax -prj and_gate_tb_vhdl.prj
+/tools/Xilinx/Vivado/2024.2/bin/setupEnv.sh: line 236: [: /home/hsbi/Documents/Masters/EMS/DMS_1/DMS: binary operator expected
+INFO: [VRFC 10-163] Analyzing VHDL file "/home/hsbi/Documents/Masters/EMS/DMS_1/DMS Tutorial01/DMS Tutorial01.sim/sim_1/impl/func/xsim/and_gate_tb_func_impl.vhd" into library xil_defaultlib
+INFO: [VRFC 10-3107] analyzing entity 'and_gate'
+INFO: [VRFC 10-163] Analyzing VHDL file "/home/hsbi/Downloads/tb_and_gate.vhd" into library xil_defaultlib
+INFO: [VRFC 10-3107] analyzing entity 'and_gate_tb'
+ERROR: [VRFC 10-719] formal port/generic <clk> is not declared in <and_gate> [/home/hsbi/Downloads/tb_and_gate.vhd:14]
+ERROR: [VRFC 10-3353] formal port 'a' has no actual or default value [/home/hsbi/Downloads/tb_and_gate.vhd:13]
+ERROR: [VRFC 10-9458] unit 'sim' is ignored due to previous errors [/home/hsbi/Downloads/tb_and_gate.vhd:7]
+INFO: [VRFC 10-8704] VHDL file '/home/hsbi/Downloads/tb_and_gate.vhd' is ignored due to errors
+INFO: [USF-XSim-69] 'compile' step finished in '3' seconds
+INFO: [USF-XSim-99] Step results log file:'/home/hsbi/Documents/Masters/EMS/DMS_1/DMS Tutorial01/DMS Tutorial01.sim/sim_1/impl/func/xsim/xvhdl.log'
+ERROR: [USF-XSim-62] 'compile' step failed with error(s). Please check the Tcl console output or '/home/hsbi/Documents/Masters/EMS/DMS_1/DMS Tutorial01/DMS Tutorial01.sim/sim_1/impl/func/xsim/xvhdl.log' file for more information.
+ERROR: [Vivado 12-4473] Detected error while running simulation. Please correct the issue and retry this operation.
+launch_simulation: Time (s): cpu = 00:00:08 ; elapsed = 00:00:05 . Memory (MB): peak = 8965.910 ; gain = 168.996 ; free physical = 16541 ; free virtual = 31519
+ERROR: [Common 17-39] 'launch_simulation' failed due to earlier errors.
+current_design synth_1
+current_design impl_1
+report_utilization -name utilization_1
+report_utilization -name utilization_2
+report_power -name {power_1}
+Command: report_power -name power_1
+INFO: [Timing 38-35] Done setting XDC timing constraints.
+WARNING: [Power 33-232] No user defined clocks were found in the design! Power estimation will be inaccurate until this is corrected.
+Resolution: Please specify clocks using create_clock/create_generated_clock for sequential elements. For pure combinatorial circuits, please specify a virtual clock, otherwise the vectorless estimation might be inaccurate
+Running Vector-less Activity Propagation...
+
+Finished Running Vector-less Activity Propagation
+1 Infos, 1 Warnings, 0 Critical Warnings and 0 Errors encountered.
+report_power completed successfully
+close_sim
+INFO: [Simtcl 6-16] Simulation closed
+exit
+INFO: [Common 17-206] Exiting Vivado at Tue Oct 27 21:45:34 2026...

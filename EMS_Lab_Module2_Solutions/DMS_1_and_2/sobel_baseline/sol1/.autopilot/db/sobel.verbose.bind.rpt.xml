@@ -1,0 +1,51 @@
+<profile>
+
+<section name = "Vitis HLS Report for 'sobel'" level="0">
+<item name = "Date">Tue Nov 24 23:37:52 2026
+</item>
+<item name = "Version">2024.2 (Build 5238294 on Nov  8 2024)</item>
+<item name = "Project">sobel_baseline</item>
+<item name = "Solution">sol1 (Vivado IP Flow Target)</item>
+<item name = "Product family">zynq</item>
+<item name = "Target device">xc7z020-clg400-1</item>
+</section>
+
+<section name = "Performance Estimates" level="0">
+<item name = "Timing">
+<section name = "" level="1">
+<item name = "Summary"><table name="" hasTotal="0">
+<keys size="4">Clock, Target, Estimated, Uncertainty</keys>
+<column name="ap_clk">10.00 ns, 7.121 ns, 2.70 ns</column>
+</table>
+</item>
+</section>
+</item>
+<item name = "Latency">
+<section name = "" level="1">
+<item name = "Summary"><table name="" hasTotal="0">
+<keys size="8">, min, max, min, max, min, max, Type</keys>
+<column name="">1575939, 2886659, 15.759 ms, 28.867 ms, 1575940, 2886660, no</column>
+</table>
+</item>
+<item name = "Detail">
+<section name = "" level="1">
+<item name = "Instance"><table name="" hasTotal="0">
+<keys size="9">Instance, Module, min, max, min, max, min, max, Type</keys>
+</table>
+</item>
+<item name = "Loop"><table name="" hasTotal="0">
+<keys size="8">Loop Name, min, max, Latency, achieved, target, Count, Pipelined</keys>
+<column name="- read_y">263168, 263168, 514, -, -, 512, no</column>
+<column name=" + read_x">512, 512, 1, -, -, 512, no</column>
+<column name="- proc_y">525312, 1836032, 1026 ~ 3586, -, -, 512, no</column>
+<column name=" + proc_x">1024, 3584, 2 ~ 7, -, -, 512, no</column>
+<column name="- write_y">787456, 787456, 1538, -, -, 512, no</column>
+<column name=" + write_x">1536, 1536, 3, -, -, 512, no</column>
+</table>
+</item>
+</section>
+</item>
+</section>
+</item>
+</section>
+</profile>

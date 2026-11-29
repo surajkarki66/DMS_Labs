@@ -1,0 +1,2 @@
+generic_nand_bd_generic_nand_0_0.vhd,vhdl,xil_defaultlib,../../../bd/generic_nand_bd/ip/generic_nand_bd_generic_nand_0_0/sim/generic_nand_bd_generic_nand_0_0.vhd,
+generic_nand_bd.vhd,vhdl,xil_defaultlib,../../../bd/generic_nand_bd/sim/generic_nand_bd.vhd,

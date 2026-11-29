@@ -1,0 +1,223 @@
+
+
+================================================================
+== Vitis HLS Report for 'sobel'
+================================================================
+* Date:           Sun Nov 29 16:42:46 2026
+
+* Version:        2024.2 (Build 5238294 on Nov  8 2024)
+* Project:        sobel_optimized
+* Solution:       sol1 (Vivado IP Flow Target)
+* Product family: zynq
+* Target device:  xc7z020-clg400-1
+
+
+================================================================
+== Performance Estimates
+================================================================
++ Timing: 
+    * Summary: 
+    +--------+----------+----------+------------+
+    |  Clock |  Target  | Estimated| Uncertainty|
+    +--------+----------+----------+------------+
+    |ap_clk  |  10.00 ns|  6.978 ns|     2.70 ns|
+    +--------+----------+----------+------------+
+
++ Latency: 
+    * Summary: 
+    +---------+---------+----------+----------+--------+--------+---------+
+    |  Latency (cycles) |  Latency (absolute) |     Interval    | Pipeline|
+    |   min   |   max   |    min   |    max   |   min  |   max  |   Type  |
+    +---------+---------+----------+----------+--------+--------+---------+
+    |   786480|   786480|  7.865 ms|  7.865 ms|  786481|  786481|       no|
+    +---------+---------+----------+----------+--------+--------+---------+
+
+    + Detail: 
+        * Instance: 
+        +-------------------------------------------+--------------------------------+---------+---------+----------+----------+--------+--------+------------------------------------------------+
+        |                                           |                                |  Latency (cycles) |  Latency (absolute) |     Interval    |                    Pipeline                    |
+        |                  Instance                 |             Module             |   min   |   max   |    min   |    max   |   min  |   max  |                      Type                      |
+        +-------------------------------------------+--------------------------------+---------+---------+----------+----------+--------+--------+------------------------------------------------+
+        |grp_sobel_Pipeline_read_y_read_x_fu_104    |sobel_Pipeline_read_y_read_x    |   262160|   262160|  2.622 ms|  2.622 ms|  262145|  262145|  loop auto-rewind stp (delay=0 clock cycles(s))|
+        |grp_sobel_Pipeline_proc_y_proc_x_fu_131    |sobel_Pipeline_proc_y_proc_x    |   262165|   262165|  2.622 ms|  2.622 ms|  262145|  262145|  loop auto-rewind stp (delay=0 clock cycles(s))|
+        |grp_sobel_Pipeline_write_y_write_x_fu_145  |sobel_Pipeline_write_y_write_x  |   262148|   262148|  2.621 ms|  2.621 ms|  262145|  262145|  loop auto-rewind stp (delay=0 clock cycles(s))|
+        +-------------------------------------------+--------------------------------+---------+---------+----------+----------+--------+--------+------------------------------------------------+
+
+        * Loop: 
+        N/A
+
+
+
+================================================================
+== Utilization Estimates
+================================================================
+* Summary: 
++-----------------+---------+-----+--------+-------+-----+
+|       Name      | BRAM_18K| DSP |   FF   |  LUT  | URAM|
++-----------------+---------+-----+--------+-------+-----+
+|DSP              |        -|    -|       -|      -|    -|
+|Expression       |        -|    -|       0|      2|    -|
+|FIFO             |        -|    -|       -|      -|    -|
+|Instance         |        -|   40|    3688|   3605|    -|
+|Memory           |      272|    -|       0|      0|    0|
+|Multiplexer      |        -|    -|       0|    571|    -|
+|Register         |        -|    -|      25|      -|    -|
++-----------------+---------+-----+--------+-------+-----+
+|Total            |      272|   40|    3713|   4178|    0|
++-----------------+---------+-----+--------+-------+-----+
+|Available        |      280|  220|  106400|  53200|    0|
++-----------------+---------+-----+--------+-------+-----+
+|Utilization (%)  |       97|   18|       3|      7|    0|
++-----------------+---------+-----+--------+-------+-----+
+
++ Detail: 
+    * Instance: 
+    +-------------------------------------------+--------------------------------+---------+----+------+------+-----+
+    |                  Instance                 |             Module             | BRAM_18K| DSP|  FF  |  LUT | URAM|
+    +-------------------------------------------+--------------------------------+---------+----+------+------+-----+
+    |grp_sobel_Pipeline_proc_y_proc_x_fu_131    |sobel_Pipeline_proc_y_proc_x    |        0|  37|  2813|  2732|    0|
+    |grp_sobel_Pipeline_read_y_read_x_fu_104    |sobel_Pipeline_read_y_read_x    |        0|   3|   809|   642|    0|
+    |grp_sobel_Pipeline_write_y_write_x_fu_145  |sobel_Pipeline_write_y_write_x  |        0|   0|    66|   231|    0|
+    +-------------------------------------------+--------------------------------+---------+----+------+------+-----+
+    |Total                                      |                                |        0|  40|  3688|  3605|    0|
+    +-------------------------------------------+--------------------------------+---------+----+------+------+-----+
+
+    * DSP: 
+    N/A
+
+    * Memory: 
+    +--------------+-------------------------+---------+---+----+-----+--------+-----+------+-------------+
+    |    Memory    |          Module         | BRAM_18K| FF| LUT| URAM|  Words | Bits| Banks| W*Bits*Banks|
+    +--------------+-------------------------+---------+---+----+-----+--------+-----+------+-------------+
+    |image_in_U    |image_in_RAM_AUTO_1R1W   |       16|  0|   0|    0|   29241|    8|     1|       233928|
+    |image_in_1_U  |image_in_RAM_AUTO_1R1W   |       16|  0|   0|    0|   29241|    8|     1|       233928|
+    |image_in_2_U  |image_in_RAM_AUTO_1R1W   |       16|  0|   0|    0|   29241|    8|     1|       233928|
+    |image_in_3_U  |image_in_RAM_AUTO_1R1W   |       16|  0|   0|    0|   29241|    8|     1|       233928|
+    |image_in_4_U  |image_in_RAM_AUTO_1R1W   |       16|  0|   0|    0|   29241|    8|     1|       233928|
+    |image_in_5_U  |image_in_RAM_AUTO_1R1W   |       16|  0|   0|    0|   29241|    8|     1|       233928|
+    |image_in_6_U  |image_in_RAM_AUTO_1R1W   |       16|  0|   0|    0|   29241|    8|     1|       233928|
+    |image_in_7_U  |image_in_RAM_AUTO_1R1W   |       16|  0|   0|    0|   29241|    8|     1|       233928|
+    |image_in_8_U  |image_in_RAM_AUTO_1R1W   |       16|  0|   0|    0|   29241|    8|     1|       233928|
+    |image_out_U   |image_out_RAM_AUTO_1R1W  |      128|  0|   0|    0|  262144|    8|     1|      2097152|
+    +--------------+-------------------------+---------+---+----+-----+--------+-----+------+-------------+
+    |Total         |                         |      272|  0|   0|    0|  525313|   80|    10|      4202504|
+    +--------------+-------------------------+---------+---+----+-----+--------+-----+------+-------------+
+
+    * FIFO: 
+    N/A
+
+    * Expression: 
+    +-------------------------------------------------------------+----------+----+---+----+------------+------------+
+    |                        Variable Name                        | Operation| DSP| FF| LUT| Bitwidth P0| Bitwidth P1|
+    +-------------------------------------------------------------+----------+----+---+----+------------+------------+
+    |grp_sobel_Pipeline_write_y_write_x_fu_145_stream_out_TREADY  |       and|   0|  0|   2|           1|           1|
+    +-------------------------------------------------------------+----------+----+---+----+------------+------------+
+    |Total                                                        |          |   0|  0|   2|           1|           1|
+    +-------------------------------------------------------------+----------+----+---+----+------------+------------+
+
+    * Multiplexer: 
+    +-------------------------------+----+-----------+-----+-----------+
+    |              Name             | LUT| Input Size| Bits| Total Bits|
+    +-------------------------------+----+-----------+-----+-----------+
+    |ap_NS_fsm                      |  48|          9|    1|          9|
+    |image_in_1_address0            |  14|          3|   15|         45|
+    |image_in_1_ce0                 |  14|          3|    1|          3|
+    |image_in_1_ce1                 |   9|          2|    1|          2|
+    |image_in_1_we0                 |   9|          2|    1|          2|
+    |image_in_2_address0            |  14|          3|   15|         45|
+    |image_in_2_ce0                 |  14|          3|    1|          3|
+    |image_in_2_ce1                 |   9|          2|    1|          2|
+    |image_in_2_we0                 |   9|          2|    1|          2|
+    |image_in_3_address0            |  14|          3|   15|         45|
+    |image_in_3_ce0                 |  14|          3|    1|          3|
+    |image_in_3_ce1                 |   9|          2|    1|          2|
+    |image_in_3_we0                 |   9|          2|    1|          2|
+    |image_in_4_address0            |  14|          3|   15|         45|
+    |image_in_4_ce0                 |  14|          3|    1|          3|
+    |image_in_4_ce1                 |   9|          2|    1|          2|
+    |image_in_4_we0                 |   9|          2|    1|          2|
+    |image_in_5_address0            |  14|          3|   15|         45|
+    |image_in_5_ce0                 |  14|          3|    1|          3|
+    |image_in_5_ce1                 |   9|          2|    1|          2|
+    |image_in_5_we0                 |   9|          2|    1|          2|
+    |image_in_6_address0            |  14|          3|   15|         45|
+    |image_in_6_ce0                 |  14|          3|    1|          3|
+    |image_in_6_ce1                 |   9|          2|    1|          2|
+    |image_in_6_we0                 |   9|          2|    1|          2|
+    |image_in_7_address0            |  14|          3|   15|         45|
+    |image_in_7_ce0                 |  14|          3|    1|          3|
+    |image_in_7_ce1                 |   9|          2|    1|          2|
+    |image_in_7_we0                 |   9|          2|    1|          2|
+    |image_in_8_address0            |  14|          3|   15|         45|
+    |image_in_8_ce0                 |  14|          3|    1|          3|
+    |image_in_8_ce1                 |   9|          2|    1|          2|
+    |image_in_8_we0                 |   9|          2|    1|          2|
+    |image_in_address0              |  14|          3|   15|         45|
+    |image_in_ce0                   |  14|          3|    1|          3|
+    |image_in_ce1                   |   9|          2|    1|          2|
+    |image_in_we0                   |   9|          2|    1|          2|
+    |image_out_address0             |  14|          3|   18|         54|
+    |image_out_ce0                  |  14|          3|    1|          3|
+    |image_out_we0                  |   9|          2|    1|          2|
+    |stream_in_TREADY_int_regslice  |   9|          2|    1|          2|
+    |stream_out_TDATA_int_regslice  |   9|          2|    8|         16|
+    |stream_out_TDEST_int_regslice  |   9|          2|    1|          2|
+    |stream_out_TID_int_regslice    |   9|          2|    1|          2|
+    |stream_out_TKEEP_int_regslice  |   9|          2|    1|          2|
+    |stream_out_TLAST_int_regslice  |   9|          2|    1|          2|
+    |stream_out_TSTRB_int_regslice  |   9|          2|    1|          2|
+    |stream_out_TUSER_int_regslice  |   9|          2|    1|          2|
+    +-------------------------------+----+-----------+-----+-----------+
+    |Total                          | 571|        123|  198|        566|
+    +-------------------------------+----+-----------+-----+-----------+
+
+    * Register: 
+    +--------------------------------------------------------+---+----+-----+-----------+
+    |                          Name                          | FF| LUT| Bits| Const Bits|
+    +--------------------------------------------------------+---+----+-----+-----------+
+    |ap_CS_fsm                                               |  8|   0|    8|          0|
+    |grp_sobel_Pipeline_proc_y_proc_x_fu_131_ap_start_reg    |  1|   0|    1|          0|
+    |grp_sobel_Pipeline_read_y_read_x_fu_104_ap_start_reg    |  1|   0|    1|          0|
+    |grp_sobel_Pipeline_write_y_write_x_fu_145_ap_start_reg  |  1|   0|    1|          0|
+    |stream_out_TDATA_reg                                    |  8|   0|    8|          0|
+    |stream_out_TDEST_reg                                    |  1|   0|    1|          0|
+    |stream_out_TID_reg                                      |  1|   0|    1|          0|
+    |stream_out_TKEEP_reg                                    |  1|   0|    1|          0|
+    |stream_out_TLAST_reg                                    |  1|   0|    1|          0|
+    |stream_out_TSTRB_reg                                    |  1|   0|    1|          0|
+    |stream_out_TUSER_reg                                    |  1|   0|    1|          0|
+    +--------------------------------------------------------+---+----+-----+-----------+
+    |Total                                                   | 25|   0|   25|          0|
+    +--------------------------------------------------------+---+----+-----+-----------+
+
+
+
+================================================================
+== Interface
+================================================================
+* Summary: 
++-------------------+-----+-----+--------------+---------------------+--------------+
+|     RTL Ports     | Dir | Bits|   Protocol   |    Source Object    |    C Type    |
++-------------------+-----+-----+--------------+---------------------+--------------+
+|ap_clk             |   in|    1|  ap_ctrl_none|                sobel|  return value|
+|ap_rst_n           |   in|    1|  ap_ctrl_none|                sobel|  return value|
+|stream_in_TDATA    |   in|    8|          axis|   stream_in_V_data_V|       pointer|
+|stream_in_TVALID   |   in|    1|          axis|   stream_in_V_dest_V|       pointer|
+|stream_in_TREADY   |  out|    1|          axis|   stream_in_V_dest_V|       pointer|
+|stream_in_TDEST    |   in|    1|          axis|   stream_in_V_dest_V|       pointer|
+|stream_in_TKEEP    |   in|    1|          axis|   stream_in_V_keep_V|       pointer|
+|stream_in_TSTRB    |   in|    1|          axis|   stream_in_V_strb_V|       pointer|
+|stream_in_TUSER    |   in|    1|          axis|   stream_in_V_user_V|       pointer|
+|stream_in_TLAST    |   in|    1|          axis|   stream_in_V_last_V|       pointer|
+|stream_in_TID      |   in|    1|          axis|     stream_in_V_id_V|       pointer|
+|stream_out_TDATA   |  out|    8|          axis|  stream_out_V_data_V|       pointer|
+|stream_out_TVALID  |  out|    1|          axis|  stream_out_V_dest_V|       pointer|
+|stream_out_TREADY  |   in|    1|          axis|  stream_out_V_dest_V|       pointer|
+|stream_out_TDEST   |  out|    1|          axis|  stream_out_V_dest_V|       pointer|
+|stream_out_TKEEP   |  out|    1|          axis|  stream_out_V_keep_V|       pointer|
+|stream_out_TSTRB   |  out|    1|          axis|  stream_out_V_strb_V|       pointer|
+|stream_out_TUSER   |  out|    1|          axis|  stream_out_V_user_V|       pointer|
+|stream_out_TLAST   |  out|    1|          axis|  stream_out_V_last_V|       pointer|
+|stream_out_TID     |  out|    1|          axis|    stream_out_V_id_V|       pointer|
++-------------------+-----+-----+--------------+---------------------+--------------+
+

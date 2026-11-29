@@ -1,0 +1,65 @@
+{
+    "1": {
+        "name": "sobel_Pipeline_proc_y_proc_x",
+        "file": "sobel.cpp",
+        "fileloc": "8",
+        "instructions": "317",
+        "total_instructions": "317",
+        "calls": "",
+        "basicblocks": "8",
+        "loads": {
+            "L": "75"
+        },
+        "stores": {
+            "L": "7"
+        },
+        "loops": {
+            "L": "1"
+        }
+    },
+    "2": {
+        "name": "sobel_Pipeline_write_y_write_x",
+        "file": "sobel.cpp",
+        "fileloc": "89",
+        "instructions": "39",
+        "total_instructions": "39",
+        "calls": "",
+        "basicblocks": "4",
+        "loads": {
+            "L": "4"
+        },
+        "stores": {
+            "L": "6"
+        },
+        "loops": {
+            "L": "1"
+        }
+    },
+    "0": {
+        "name": "sobel",
+        "file": "sobel.cpp",
+        "fileloc": "8",
+        "instructions": "34",
+        "total_instructions": "469",
+        "calls": "3 1 2",
+        "basicblocks": "1"
+    },
+    "3": {
+        "name": "sobel_Pipeline_read_y_read_x",
+        "file": "sobel.cpp",
+        "fileloc": "41",
+        "instructions": "79",
+        "total_instructions": "79",
+        "calls": "",
+        "basicblocks": "20",
+        "loads": {
+            "L": "3"
+        },
+        "stores": {
+            "L": "15"
+        },
+        "loops": {
+            "L": "1"
+        }
+    }
+}

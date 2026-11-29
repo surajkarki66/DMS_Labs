@@ -1,0 +1,9 @@
+{
+	"version": "1.0",
+	"modules": {
+		"rom_sum_bd": {
+			"proto_instances": {
+			}
+		}
+	}
+}

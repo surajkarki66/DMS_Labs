@@ -1,0 +1,9 @@
+{
+	"version": "1.0",
+	"modules": {
+		"generic_nand_bd": {
+			"proto_instances": {
+			}
+		}
+	}
+}

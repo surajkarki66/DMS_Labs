@@ -1,0 +1,1 @@
+set ::AESL_AUTOSIM::gTopFileName /home/hsbi/Documents/Masters/EMS/DMS_4/sobel_optimized/sol1/./sim/autowrap/testbench/sobel.cpp_pre.cpp.tb.cpp

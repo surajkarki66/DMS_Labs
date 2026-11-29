@@ -1,0 +1,7 @@
+# compile vhdl design source files
+vhdl xil_defaultlib  \
+"and_gate_tb_func_impl.vhd" \
+"../../../../../../../../../../Downloads/tb_and_gate.vhd" \
+
+# Do not sort compile order
+nosort

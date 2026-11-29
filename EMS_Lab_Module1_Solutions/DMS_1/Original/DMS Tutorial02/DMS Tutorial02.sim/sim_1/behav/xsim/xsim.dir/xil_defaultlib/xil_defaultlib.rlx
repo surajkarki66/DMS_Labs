@@ -1,0 +1,10 @@
+0.7
+2020.2
+Nov  8 2024
+22:36:55
+/home/hsbi/Documents/Masters/EMS/DMS_2/Original/DMS Tutorial02/DMS Tutorial02.gen/sources_1/bd/design_1/hdl/design_1_wrapper.v,1792852591,verilog,,,,design_1_wrapper,,,,,,,,
+/home/hsbi/Documents/Masters/EMS/DMS_2/Original/DMS Tutorial02/DMS Tutorial02.ip_user_files/bd/design_1/ip/design_1_and_gate_0_0/sim/design_1_and_gate_0_0.v,1792852591,verilog,,/home/hsbi/Documents/Masters/EMS/DMS_2/Original/DMS Tutorial02/DMS Tutorial02.ip_user_files/bd/design_1/sim/design_1.v,,design_1_and_gate_0_0,,,,,,,,
+/home/hsbi/Documents/Masters/EMS/DMS_2/Original/DMS Tutorial02/DMS Tutorial02.ip_user_files/bd/design_1/sim/design_1.v,1792852591,verilog,,/home/hsbi/Documents/Masters/EMS/DMS_2/Original/DMS Tutorial02/DMS Tutorial02.gen/sources_1/bd/design_1/hdl/design_1_wrapper.v,,design_1,,,,,,,,
+/home/hsbi/Documents/Masters/EMS/DMS_2/Original/DMS Tutorial02/DMS Tutorial02.sim/sim_1/behav/xsim/glbl.v,1724786425,verilog,,,,glbl,,,,,,,,
+/home/hsbi/Downloads/and_gate.vhd,1792851564,vhdl,/home/hsbi/Downloads/tb_and_gate.vhd,,,and_gate,,,,,,,,
+/home/hsbi/Downloads/tb_and_gate.vhd,1793136379,vhdl,,,,and_gate_tb,,,,,,,,
