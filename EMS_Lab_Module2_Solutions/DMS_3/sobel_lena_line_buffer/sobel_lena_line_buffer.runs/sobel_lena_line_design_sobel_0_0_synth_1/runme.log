@@ -1,0 +1,376 @@
+
+*** Running vivado
+    with args -log sobel_lena_line_design_sobel_0_0.vds -m64 -product Vivado -mode batch -messageDb vivado.pb -notrace -source sobel_lena_line_design_sobel_0_0.tcl
+
+
+****** Vivado v2024.2 (64-bit)
+  **** SW Build 5239630 on Fri Nov 08 22:34:34 MST 2024
+  **** IP Build 5239520 on Sun Nov 10 16:12:51 MST 2024
+  **** SharedData Build 5239561 on Fri Nov 08 14:39:27 MST 2024
+  **** Start of session at: Tue Dec  1 23:33:06 2026
+    ** Copyright 1986-2022 Xilinx, Inc. All Rights Reserved.
+    ** Copyright 2022-2024 Advanced Micro Devices, Inc. All Rights Reserved.
+
+source sobel_lena_line_design_sobel_0_0.tcl -notrace
+INFO: [IP_Flow 19-234] Refreshing IP repositories
+INFO: [IP_Flow 19-1700] Loaded user IP repository '/home/hsbi/sobel_filter_lena_optimized/sobel_lena_optimized/impl/ip'.
+INFO: [IP_Flow 19-2313] Loaded Vivado IP repository '/tools/Xilinx/Vivado/2024.2/data/ip'.
+INFO: [IP_Flow 19-6924] IPCACHE: Running cache check for IP inst: sobel_lena_line_design_sobel_0_0
+Command: synth_design -top sobel_lena_line_design_sobel_0_0 -part xc7z020clg400-1 -incremental_mode off -mode out_of_context
+Starting synth_design
+Attempting to get a license for feature 'Synthesis' and/or device 'xc7z020'
+INFO: [Common 17-349] Got license for feature 'Synthesis' and/or device 'xc7z020'
+INFO: [Device 21-403] Loading part xc7z020clg400-1
+INFO: [Synth 8-7079] Multithreading enabled for synth_design using a maximum of 7 processes.
+INFO: [Synth 8-7078] Launching helper process for spawning children vivado processes
+INFO: [Synth 8-7075] Helper process launched with PID 42331
+---------------------------------------------------------------------------------
+Starting RTL Elaboration : Time (s): cpu = 00:00:03 ; elapsed = 00:00:03 . Memory (MB): peak = 1926.527 ; gain = 423.703 ; free physical = 294 ; free virtual = 18547
+---------------------------------------------------------------------------------
+INFO: [Synth 8-6157] synthesizing module 'sobel_lena_line_design_sobel_0_0' [/home/hsbi/sobel_lena_line_buffer/sobel_lena_line_buffer.gen/sources_1/bd/sobel_lena_line_design/ip/sobel_lena_line_design_sobel_0_0/synth/sobel_lena_line_design_sobel_0_0.v:53]
+INFO: [Synth 8-6157] synthesizing module 'sobel' [/home/hsbi/sobel_lena_line_buffer/sobel_lena_line_buffer.gen/sources_1/bd/sobel_lena_line_design/ipshared/c14d/hdl/verilog/sobel.v:9]
+INFO: [Synth 8-6157] synthesizing module 'sobel_line_buf_RAM_AUTO_1R1W' [/home/hsbi/sobel_lena_line_buffer/sobel_lena_line_buffer.gen/sources_1/bd/sobel_lena_line_design/ipshared/c14d/hdl/verilog/sobel_line_buf_RAM_AUTO_1R1W.v:7]
+INFO: [Synth 8-6155] done synthesizing module 'sobel_line_buf_RAM_AUTO_1R1W' (0#1) [/home/hsbi/sobel_lena_line_buffer/sobel_lena_line_buffer.gen/sources_1/bd/sobel_lena_line_design/ipshared/c14d/hdl/verilog/sobel_line_buf_RAM_AUTO_1R1W.v:7]
+INFO: [Synth 8-6157] synthesizing module 'sobel_sobel_Pipeline_init_y_init_x' [/home/hsbi/sobel_lena_line_buffer/sobel_lena_line_buffer.gen/sources_1/bd/sobel_lena_line_design/ipshared/c14d/hdl/verilog/sobel_sobel_Pipeline_init_y_init_x.v:9]
+INFO: [Synth 8-6157] synthesizing module 'sobel_flow_control_loop_pipe_sequential_init' [/home/hsbi/sobel_lena_line_buffer/sobel_lena_line_buffer.gen/sources_1/bd/sobel_lena_line_design/ipshared/c14d/hdl/verilog/sobel_flow_control_loop_pipe_sequential_init.v:11]
+INFO: [Synth 8-6155] done synthesizing module 'sobel_flow_control_loop_pipe_sequential_init' (0#1) [/home/hsbi/sobel_lena_line_buffer/sobel_lena_line_buffer.gen/sources_1/bd/sobel_lena_line_design/ipshared/c14d/hdl/verilog/sobel_flow_control_loop_pipe_sequential_init.v:11]
+INFO: [Synth 8-6155] done synthesizing module 'sobel_sobel_Pipeline_init_y_init_x' (0#1) [/home/hsbi/sobel_lena_line_buffer/sobel_lena_line_buffer.gen/sources_1/bd/sobel_lena_line_design/ipshared/c14d/hdl/verilog/sobel_sobel_Pipeline_init_y_init_x.v:9]
+INFO: [Synth 8-6157] synthesizing module 'sobel_sobel_Pipeline_row_loop_col_loop' [/home/hsbi/sobel_lena_line_buffer/sobel_lena_line_buffer.gen/sources_1/bd/sobel_lena_line_design/ipshared/c14d/hdl/verilog/sobel_sobel_Pipeline_row_loop_col_loop.v:9]
+INFO: [Synth 8-6155] done synthesizing module 'sobel_sobel_Pipeline_row_loop_col_loop' (0#1) [/home/hsbi/sobel_lena_line_buffer/sobel_lena_line_buffer.gen/sources_1/bd/sobel_lena_line_design/ipshared/c14d/hdl/verilog/sobel_sobel_Pipeline_row_loop_col_loop.v:9]
+INFO: [Synth 8-6157] synthesizing module 'sobel_sobel_Pipeline_last_row' [/home/hsbi/sobel_lena_line_buffer/sobel_lena_line_buffer.gen/sources_1/bd/sobel_lena_line_design/ipshared/c14d/hdl/verilog/sobel_sobel_Pipeline_last_row.v:9]
+INFO: [Synth 8-6155] done synthesizing module 'sobel_sobel_Pipeline_last_row' (0#1) [/home/hsbi/sobel_lena_line_buffer/sobel_lena_line_buffer.gen/sources_1/bd/sobel_lena_line_design/ipshared/c14d/hdl/verilog/sobel_sobel_Pipeline_last_row.v:9]
+INFO: [Synth 8-6157] synthesizing module 'sobel_regslice_both' [/home/hsbi/sobel_lena_line_buffer/sobel_lena_line_buffer.gen/sources_1/bd/sobel_lena_line_design/ipshared/c14d/hdl/verilog/sobel_regslice_both.v:8]
+INFO: [Synth 8-6155] done synthesizing module 'sobel_regslice_both' (0#1) [/home/hsbi/sobel_lena_line_buffer/sobel_lena_line_buffer.gen/sources_1/bd/sobel_lena_line_design/ipshared/c14d/hdl/verilog/sobel_regslice_both.v:8]
+INFO: [Synth 8-6157] synthesizing module 'sobel_regslice_both__parameterized0' [/home/hsbi/sobel_lena_line_buffer/sobel_lena_line_buffer.gen/sources_1/bd/sobel_lena_line_design/ipshared/c14d/hdl/verilog/sobel_regslice_both.v:8]
+INFO: [Synth 8-6155] done synthesizing module 'sobel_regslice_both__parameterized0' (0#1) [/home/hsbi/sobel_lena_line_buffer/sobel_lena_line_buffer.gen/sources_1/bd/sobel_lena_line_design/ipshared/c14d/hdl/verilog/sobel_regslice_both.v:8]
+INFO: [Synth 8-6155] done synthesizing module 'sobel' (0#1) [/home/hsbi/sobel_lena_line_buffer/sobel_lena_line_buffer.gen/sources_1/bd/sobel_lena_line_design/ipshared/c14d/hdl/verilog/sobel.v:9]
+INFO: [Synth 8-6155] done synthesizing module 'sobel_lena_line_design_sobel_0_0' (0#1) [/home/hsbi/sobel_lena_line_buffer/sobel_lena_line_buffer.gen/sources_1/bd/sobel_lena_line_design/ip/sobel_lena_line_design_sobel_0_0/synth/sobel_lena_line_design_sobel_0_0.v:53]
+INFO: [Synth 8-4490] FSM extraction disabled for register 'ap_CS_fsm_reg' through user attribute
+WARNING: [Synth 8-7129] Port stream_in_TKEEP[0] in module sobel_sobel_Pipeline_row_loop_col_loop is either unconnected or has no load
+WARNING: [Synth 8-7129] Port stream_in_TSTRB[0] in module sobel_sobel_Pipeline_row_loop_col_loop is either unconnected or has no load
+WARNING: [Synth 8-7129] Port stream_in_TUSER[0] in module sobel_sobel_Pipeline_row_loop_col_loop is either unconnected or has no load
+WARNING: [Synth 8-7129] Port stream_in_TLAST[0] in module sobel_sobel_Pipeline_row_loop_col_loop is either unconnected or has no load
+WARNING: [Synth 8-7129] Port stream_in_TID[0] in module sobel_sobel_Pipeline_row_loop_col_loop is either unconnected or has no load
+WARNING: [Synth 8-7129] Port stream_in_TDEST[0] in module sobel_sobel_Pipeline_row_loop_col_loop is either unconnected or has no load
+WARNING: [Synth 8-7129] Port stream_in_TKEEP[0] in module sobel_sobel_Pipeline_init_y_init_x is either unconnected or has no load
+WARNING: [Synth 8-7129] Port stream_in_TSTRB[0] in module sobel_sobel_Pipeline_init_y_init_x is either unconnected or has no load
+WARNING: [Synth 8-7129] Port stream_in_TUSER[0] in module sobel_sobel_Pipeline_init_y_init_x is either unconnected or has no load
+WARNING: [Synth 8-7129] Port stream_in_TLAST[0] in module sobel_sobel_Pipeline_init_y_init_x is either unconnected or has no load
+WARNING: [Synth 8-7129] Port stream_in_TID[0] in module sobel_sobel_Pipeline_init_y_init_x is either unconnected or has no load
+WARNING: [Synth 8-7129] Port stream_in_TDEST[0] in module sobel_sobel_Pipeline_init_y_init_x is either unconnected or has no load
+WARNING: [Synth 8-7129] Port reset in module sobel_line_buf_RAM_AUTO_1R1W is either unconnected or has no load
+---------------------------------------------------------------------------------
+Finished RTL Elaboration : Time (s): cpu = 00:00:04 ; elapsed = 00:00:04 . Memory (MB): peak = 2008.496 ; gain = 505.672 ; free physical = 303 ; free virtual = 18053
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Handling Custom Attributes
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Handling Custom Attributes : Time (s): cpu = 00:00:04 ; elapsed = 00:00:04 . Memory (MB): peak = 2026.309 ; gain = 523.484 ; free physical = 256 ; free virtual = 18007
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished RTL Optimization Phase 1 : Time (s): cpu = 00:00:04 ; elapsed = 00:00:04 . Memory (MB): peak = 2026.309 ; gain = 523.484 ; free physical = 256 ; free virtual = 18007
+---------------------------------------------------------------------------------
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.01 . Memory (MB): peak = 2026.309 ; gain = 0.000 ; free physical = 294 ; free virtual = 17992
+INFO: [Project 1-570] Preparing netlist for logic optimization
+
+Processing XDC Constraints
+Initializing timing engine
+Parsing XDC File [/home/hsbi/sobel_lena_line_buffer/sobel_lena_line_buffer.gen/sources_1/bd/sobel_lena_line_design/ip/sobel_lena_line_design_sobel_0_0/constraints/sobel_ooc.xdc] for cell 'inst'
+Finished Parsing XDC File [/home/hsbi/sobel_lena_line_buffer/sobel_lena_line_buffer.gen/sources_1/bd/sobel_lena_line_design/ip/sobel_lena_line_design_sobel_0_0/constraints/sobel_ooc.xdc] for cell 'inst'
+Parsing XDC File [/home/hsbi/sobel_lena_line_buffer/sobel_lena_line_buffer.runs/sobel_lena_line_design_sobel_0_0_synth_1/dont_touch.xdc]
+Finished Parsing XDC File [/home/hsbi/sobel_lena_line_buffer/sobel_lena_line_buffer.runs/sobel_lena_line_design_sobel_0_0_synth_1/dont_touch.xdc]
+Completed Processing XDC Constraints
+
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 2178.059 ; gain = 0.000 ; free physical = 256 ; free virtual = 17187
+INFO: [Project 1-111] Unisim Transformation Summary:
+No Unisim elements were transformed.
+
+Constraint Validation Runtime : Time (s): cpu = 00:00:00.02 ; elapsed = 00:00:00.02 . Memory (MB): peak = 2178.059 ; gain = 0.000 ; free physical = 413 ; free virtual = 17303
+INFO: [Designutils 20-5008] Incremental synthesis strategy off
+---------------------------------------------------------------------------------
+Finished Constraint Validation : Time (s): cpu = 00:00:09 ; elapsed = 00:00:09 . Memory (MB): peak = 2178.059 ; gain = 675.234 ; free physical = 274 ; free virtual = 16280
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Loading Part and Timing Information
+---------------------------------------------------------------------------------
+Loading part: xc7z020clg400-1
+---------------------------------------------------------------------------------
+Finished Loading Part and Timing Information : Time (s): cpu = 00:00:09 ; elapsed = 00:00:09 . Memory (MB): peak = 2186.062 ; gain = 683.238 ; free physical = 274 ; free virtual = 16280
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Applying 'set_property' XDC Constraints
+---------------------------------------------------------------------------------
+Applied set_property KEEP_HIERARCHY = SOFT for inst. (constraint file  /home/hsbi/sobel_lena_line_buffer/sobel_lena_line_buffer.runs/sobel_lena_line_design_sobel_0_0_synth_1/dont_touch.xdc, line 9).
+---------------------------------------------------------------------------------
+Finished applying 'set_property' XDC Constraints : Time (s): cpu = 00:00:09 ; elapsed = 00:00:09 . Memory (MB): peak = 2186.062 ; gain = 683.238 ; free physical = 271 ; free virtual = 16278
+---------------------------------------------------------------------------------
+WARNING: [Synth 8-3936] Found unconnected internal register 'select_ln39_reg_305_reg' and it is trimmed from '10' to '9' bits. [/home/hsbi/sobel_lena_line_buffer/sobel_lena_line_buffer.gen/sources_1/bd/sobel_lena_line_design/ipshared/c14d/hdl/verilog/sobel_sobel_Pipeline_init_y_init_x.v:239]
+INFO: [Synth 8-802] inferred FSM for state register 'state_reg' in module 'sobel_regslice_both'
+INFO: [Synth 8-802] inferred FSM for state register 'state_reg' in module 'sobel_regslice_both__parameterized0'
+INFO: [Synth 8-4490] FSM extraction disabled for register 'ap_CS_fsm_reg' through user attribute
+INFO: [Synth 8-4490] FSM extraction disabled for register 'ap_CS_fsm_reg' through user attribute
+INFO: [Synth 8-4490] FSM extraction disabled for register 'ap_CS_fsm_reg' through user attribute
+---------------------------------------------------------------------------------------------------
+                   State |                     New Encoding |                Previous Encoding 
+---------------------------------------------------------------------------------------------------
+                  iSTATE |                               00 |                               00
+*
+                    ZERO |                               01 |                               10
+                     ONE |                               11 |                               11
+                     TWO |                               10 |                               01
+---------------------------------------------------------------------------------------------------
+INFO: [Synth 8-3354] encoded FSM with state register 'state_reg' using encoding 'sequential' in module 'sobel_regslice_both'
+---------------------------------------------------------------------------------------------------
+                   State |                     New Encoding |                Previous Encoding 
+---------------------------------------------------------------------------------------------------
+                  iSTATE |                               00 |                               00
+*
+                    ZERO |                               01 |                               10
+                     ONE |                               11 |                               11
+                     TWO |                               10 |                               01
+---------------------------------------------------------------------------------------------------
+INFO: [Synth 8-3354] encoded FSM with state register 'state_reg' using encoding 'sequential' in module 'sobel_regslice_both__parameterized0'
+---------------------------------------------------------------------------------
+Finished RTL Optimization Phase 2 : Time (s): cpu = 00:00:10 ; elapsed = 00:00:10 . Memory (MB): peak = 2186.062 ; gain = 683.238 ; free physical = 275 ; free virtual = 16213
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start RTL Component Statistics 
+---------------------------------------------------------------------------------
+Detailed RTL Component Info : 
++---Adders : 
+	   2 Input   18 Bit       Adders := 1     
+	   2 Input   11 Bit       Adders := 2     
+	   5 Input   11 Bit       Adders := 2     
+	   4 Input   11 Bit       Adders := 1     
+	   2 Input   10 Bit       Adders := 5     
+	   3 Input   10 Bit       Adders := 1     
+	   2 Input    8 Bit       Adders := 1     
+	   2 Input    2 Bit       Adders := 1     
++---Registers : 
+	               18 Bit    Registers := 1     
+	               11 Bit    Registers := 2     
+	               10 Bit    Registers := 7     
+	                9 Bit    Registers := 2     
+	                8 Bit    Registers := 15    
+	                2 Bit    Registers := 15    
+	                1 Bit    Registers := 85    
++---RAMs : 
+	               4K Bit	(512 X 8 bit)          RAMs := 2     
++---Muxes : 
+	   2 Input   10 Bit        Muxes := 2     
+	   2 Input    9 Bit        Muxes := 2     
+	   2 Input    8 Bit        Muxes := 12    
+	   2 Input    6 Bit        Muxes := 1     
+	   2 Input    4 Bit        Muxes := 1     
+	   2 Input    2 Bit        Muxes := 140   
+	   4 Input    2 Bit        Muxes := 56    
+	   2 Input    1 Bit        Muxes := 98    
+---------------------------------------------------------------------------------
+Finished RTL Component Statistics 
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Part Resource Summary
+---------------------------------------------------------------------------------
+Part Resources:
+DSPs: 220 (col length:60)
+BRAMs: 280 (col length: RAMB18 60 RAMB36 30)
+---------------------------------------------------------------------------------
+Finished Part Resource Summary
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Cross Boundary and Area Optimization
+---------------------------------------------------------------------------------
+WARNING: [Synth 8-7080] Parallel synthesis criteria is not met
+WARNING: [Synth 8-3332] Sequential element (regslice_both_stream_in_V_keep_V_U/FSM_sequential_state_reg[1]) is unused and will be removed from module sobel.
+WARNING: [Synth 8-3332] Sequential element (regslice_both_stream_in_V_keep_V_U/FSM_sequential_state_reg[0]) is unused and will be removed from module sobel.
+WARNING: [Synth 8-3332] Sequential element (regslice_both_stream_in_V_strb_V_U/FSM_sequential_state_reg[1]) is unused and will be removed from module sobel.
+WARNING: [Synth 8-3332] Sequential element (regslice_both_stream_in_V_strb_V_U/FSM_sequential_state_reg[0]) is unused and will be removed from module sobel.
+WARNING: [Synth 8-3332] Sequential element (regslice_both_stream_in_V_user_V_U/FSM_sequential_state_reg[1]) is unused and will be removed from module sobel.
+WARNING: [Synth 8-3332] Sequential element (regslice_both_stream_in_V_user_V_U/FSM_sequential_state_reg[0]) is unused and will be removed from module sobel.
+WARNING: [Synth 8-3332] Sequential element (regslice_both_stream_in_V_last_V_U/FSM_sequential_state_reg[1]) is unused and will be removed from module sobel.
+WARNING: [Synth 8-3332] Sequential element (regslice_both_stream_in_V_last_V_U/FSM_sequential_state_reg[0]) is unused and will be removed from module sobel.
+WARNING: [Synth 8-3332] Sequential element (regslice_both_stream_in_V_id_V_U/FSM_sequential_state_reg[1]) is unused and will be removed from module sobel.
+WARNING: [Synth 8-3332] Sequential element (regslice_both_stream_in_V_id_V_U/FSM_sequential_state_reg[0]) is unused and will be removed from module sobel.
+WARNING: [Synth 8-3332] Sequential element (regslice_both_stream_in_V_dest_V_U/FSM_sequential_state_reg[1]) is unused and will be removed from module sobel.
+WARNING: [Synth 8-3332] Sequential element (regslice_both_stream_in_V_dest_V_U/FSM_sequential_state_reg[0]) is unused and will be removed from module sobel.
+---------------------------------------------------------------------------------
+Finished Cross Boundary and Area Optimization : Time (s): cpu = 00:00:13 ; elapsed = 00:00:13 . Memory (MB): peak = 2186.062 ; gain = 683.238 ; free physical = 322 ; free virtual = 15890
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start ROM, RAM, DSP, Shift Register and Retiming Reporting
+---------------------------------------------------------------------------------
+
+Block RAM: Preliminary Mapping Report (see note below)
++------------+----------------------+------------------------+---+---+------------------------+---+---+------------------+--------+--------+
+|Module Name | RTL Object           | PORT A (Depth x Width) | W | R | PORT B (Depth x Width) | W | R | Ports driving FF | RAMB18 | RAMB36 | 
++------------+----------------------+------------------------+---+---+------------------------+---+---+------------------+--------+--------+
+|inst        | line_buf_U/ram_reg   | 512 x 8(READ_FIRST)    | W |   | 512 x 8(WRITE_FIRST)   |   | R | Port A and B     | 1      | 0      | 
+|inst        | line_buf_1_U/ram_reg | 512 x 8(READ_FIRST)    | W |   | 512 x 8(WRITE_FIRST)   |   | R | Port A and B     | 1      | 0      | 
++------------+----------------------+------------------------+---+---+------------------------+---+---+------------------+--------+--------+
+
+Note: The table above is a preliminary report that shows the Block RAMs at the current stage of the synthesis flow. Some Block RAMs may be reimplemented as non Block RAM primitives later in the synthesis flow. Multiple instantiated Block RAMs are reported only once. 
+---------------------------------------------------------------------------------
+Finished ROM, RAM, DSP, Shift Register and Retiming Reporting
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Applying XDC Timing Constraints
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Applying XDC Timing Constraints : Time (s): cpu = 00:00:17 ; elapsed = 00:00:18 . Memory (MB): peak = 2199.062 ; gain = 696.238 ; free physical = 340 ; free virtual = 15639
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Timing Optimization
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Timing Optimization : Time (s): cpu = 00:00:18 ; elapsed = 00:00:19 . Memory (MB): peak = 2228.094 ; gain = 725.270 ; free physical = 269 ; free virtual = 15573
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start ROM, RAM, DSP, Shift Register and Retiming Reporting
+---------------------------------------------------------------------------------
+
+Block RAM: Final Mapping Report
++------------+----------------------+------------------------+---+---+------------------------+---+---+------------------+--------+--------+
+|Module Name | RTL Object           | PORT A (Depth x Width) | W | R | PORT B (Depth x Width) | W | R | Ports driving FF | RAMB18 | RAMB36 | 
++------------+----------------------+------------------------+---+---+------------------------+---+---+------------------+--------+--------+
+|inst        | line_buf_U/ram_reg   | 512 x 8(READ_FIRST)    | W |   | 512 x 8(WRITE_FIRST)   |   | R | Port A and B     | 1      | 0      | 
+|inst        | line_buf_1_U/ram_reg | 512 x 8(READ_FIRST)    | W |   | 512 x 8(WRITE_FIRST)   |   | R | Port A and B     | 1      | 0      | 
++------------+----------------------+------------------------+---+---+------------------------+---+---+------------------+--------+--------+
+
+---------------------------------------------------------------------------------
+Finished ROM, RAM, DSP, Shift Register and Retiming Reporting
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Technology Mapping
+---------------------------------------------------------------------------------
+WARNING: [Synth 8-3332] Sequential element (regslice_both_stream_out_V_user_V_U/FSM_sequential_state_reg[1]) is unused and will be removed from module sobel.
+WARNING: [Synth 8-3332] Sequential element (regslice_both_stream_out_V_user_V_U/FSM_sequential_state_reg[0]) is unused and will be removed from module sobel.
+WARNING: [Synth 8-3332] Sequential element (regslice_both_stream_out_V_id_V_U/FSM_sequential_state_reg[1]) is unused and will be removed from module sobel.
+WARNING: [Synth 8-3332] Sequential element (regslice_both_stream_out_V_id_V_U/FSM_sequential_state_reg[0]) is unused and will be removed from module sobel.
+WARNING: [Synth 8-3332] Sequential element (regslice_both_stream_out_V_dest_V_U/FSM_sequential_state_reg[1]) is unused and will be removed from module sobel.
+WARNING: [Synth 8-3332] Sequential element (regslice_both_stream_out_V_dest_V_U/FSM_sequential_state_reg[0]) is unused and will be removed from module sobel.
+INFO: [Synth 8-7052] The timing for the instance inst/line_buf_1_U/ram_reg (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+---------------------------------------------------------------------------------
+Finished Technology Mapping : Time (s): cpu = 00:00:18 ; elapsed = 00:00:19 . Memory (MB): peak = 2244.109 ; gain = 741.285 ; free physical = 294 ; free virtual = 15558
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start IO Insertion
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Flattening Before IO Insertion
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Flattening Before IO Insertion
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Final Netlist Cleanup
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Final Netlist Cleanup
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished IO Insertion : Time (s): cpu = 00:00:21 ; elapsed = 00:00:22 . Memory (MB): peak = 2387.922 ; gain = 885.098 ; free physical = 390 ; free virtual = 15458
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Renaming Generated Instances
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Renaming Generated Instances : Time (s): cpu = 00:00:21 ; elapsed = 00:00:22 . Memory (MB): peak = 2387.922 ; gain = 885.098 ; free physical = 390 ; free virtual = 15458
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Rebuilding User Hierarchy
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Rebuilding User Hierarchy : Time (s): cpu = 00:00:21 ; elapsed = 00:00:22 . Memory (MB): peak = 2387.922 ; gain = 885.098 ; free physical = 390 ; free virtual = 15458
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Renaming Generated Ports
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Renaming Generated Ports : Time (s): cpu = 00:00:21 ; elapsed = 00:00:22 . Memory (MB): peak = 2387.922 ; gain = 885.098 ; free physical = 390 ; free virtual = 15458
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Handling Custom Attributes
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Handling Custom Attributes : Time (s): cpu = 00:00:21 ; elapsed = 00:00:22 . Memory (MB): peak = 2390.891 ; gain = 888.066 ; free physical = 386 ; free virtual = 15454
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Renaming Generated Nets
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Renaming Generated Nets : Time (s): cpu = 00:00:21 ; elapsed = 00:00:22 . Memory (MB): peak = 2390.891 ; gain = 888.066 ; free physical = 386 ; free virtual = 15454
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start ROM, RAM, DSP, Shift Register and Retiming Reporting
+---------------------------------------------------------------------------------
+
+Static Shift Register Report:
++------------+--------------------------------------------------------------------------------------+--------+-------+--------------+--------------------+-------------------+--------+---------+
+|Module Name | RTL Name                                                                             | Length | Width | Reset Signal | Pull out first Reg | Pull out last Reg | SRL16E | SRLC32E | 
++------------+--------------------------------------------------------------------------------------+--------+-------+--------------+--------------------+-------------------+--------+---------+
+|sobel       | grp_sobel_Pipeline_row_loop_col_loop_fu_106/icmp_ln86_reg_713_pp0_iter3_reg_reg[0]   | 3      | 1     | NO           | NO                 | YES               | 1      | 0       | 
+|sobel       | grp_sobel_Pipeline_row_loop_col_loop_fu_106/icmp_ln86_1_reg_718_pp0_iter3_reg_reg[0] | 3      | 1     | NO           | NO                 | YES               | 1      | 0       | 
+|sobel       | grp_sobel_Pipeline_row_loop_col_loop_fu_106/ap_loop_exit_ready_pp0_iter3_reg_reg     | 3      | 1     | NO           | NO                 | YES               | 1      | 0       | 
++------------+--------------------------------------------------------------------------------------+--------+-------+--------------+--------------------+-------------------+--------+---------+
+
+---------------------------------------------------------------------------------
+Finished ROM, RAM, DSP, Shift Register and Retiming Reporting
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Writing Synthesis Report
+---------------------------------------------------------------------------------
+
+Report BlackBoxes: 
++-+--------------+----------+
+| |BlackBox name |Instances |
++-+--------------+----------+
++-+--------------+----------+
+
+Report Cell Usage: 
++------+---------+------+
+|      |Cell     |Count |
++------+---------+------+
+|1     |CARRY4   |    22|
+|2     |LUT1     |     4|
+|3     |LUT2     |    30|
+|4     |LUT3     |    99|
+|5     |LUT4     |    91|
+|6     |LUT5     |    69|
+|7     |LUT6     |    97|
+|8     |RAMB18E1 |     2|
+|10    |SRL16E   |     3|
+|11    |FDRE     |   266|
+|12    |FDSE     |     8|
++------+---------+------+
+---------------------------------------------------------------------------------
+Finished Writing Synthesis Report : Time (s): cpu = 00:00:21 ; elapsed = 00:00:22 . Memory (MB): peak = 2390.891 ; gain = 888.066 ; free physical = 386 ; free virtual = 15454
+---------------------------------------------------------------------------------
+Synthesis finished with 0 errors, 0 critical warnings and 20 warnings.
+Synthesis Optimization Runtime : Time (s): cpu = 00:00:20 ; elapsed = 00:00:20 . Memory (MB): peak = 2390.891 ; gain = 736.316 ; free physical = 375 ; free virtual = 15443
+Synthesis Optimization Complete : Time (s): cpu = 00:00:21 ; elapsed = 00:00:22 . Memory (MB): peak = 2390.898 ; gain = 888.066 ; free physical = 375 ; free virtual = 15443
+INFO: [Project 1-571] Translating synthesized netlist
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 2390.898 ; gain = 0.000 ; free physical = 529 ; free virtual = 15596
+INFO: [Netlist 29-17] Analyzing 24 Unisim elements for replacement
+INFO: [Netlist 29-28] Unisim Transformation completed in 0 CPU seconds
+INFO: [Project 1-570] Preparing netlist for logic optimization
+INFO: [Opt 31-138] Pushed 0 inverter(s) to 0 load pin(s).
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 2446.918 ; gain = 0.000 ; free physical = 303 ; free virtual = 15371
+INFO: [Project 1-111] Unisim Transformation Summary:
+No Unisim elements were transformed.
+
+Synth Design complete | Checksum: 85e7da25
+INFO: [Common 17-83] Releasing license: Synthesis
+46 Infos, 33 Warnings, 0 Critical Warnings and 0 Errors encountered.
+synth_design completed successfully
+synth_design: Time (s): cpu = 00:00:28 ; elapsed = 00:00:26 . Memory (MB): peak = 2446.918 ; gain = 1084.762 ; free physical = 294 ; free virtual = 15362
+INFO: [Common 17-2834] synth_design peak Physical Memory [PSS] (MB): overall = 1464.783; main = 1363.823; forked = 178.191
+INFO: [Common 17-2834] synth_design peak Virtual Memory [VSS] (MB): overall = 3210.301; main = 2446.922; forked = 918.188
+Write ShapeDB Complete: Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 2470.930 ; gain = 0.000 ; free physical = 290 ; free virtual = 15358
+INFO: [Common 17-1381] The checkpoint '/home/hsbi/sobel_lena_line_buffer/sobel_lena_line_buffer.runs/sobel_lena_line_design_sobel_0_0_synth_1/sobel_lena_line_design_sobel_0_0.dcp' has been generated.
+INFO: [Coretcl 2-1648] Added synthesis output to IP cache for IP sobel_lena_line_design_sobel_0_0, cache-ID = 73b9338f8143d3eb
+INFO: [Coretcl 2-1174] Renamed 14 cell refs.
+Write ShapeDB Complete: Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 2470.930 ; gain = 0.000 ; free physical = 332 ; free virtual = 15341
+INFO: [Common 17-1381] The checkpoint '/home/hsbi/sobel_lena_line_buffer/sobel_lena_line_buffer.runs/sobel_lena_line_design_sobel_0_0_synth_1/sobel_lena_line_design_sobel_0_0.dcp' has been generated.
+INFO: [Vivado 12-24828] Executing command : report_utilization -file sobel_lena_line_design_sobel_0_0_utilization_synth.rpt -pb sobel_lena_line_design_sobel_0_0_utilization_synth.pb
+INFO: [Common 17-206] Exiting Vivado at Tue Dec  1 23:33:37 2026...

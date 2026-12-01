@@ -1,0 +1,892 @@
+
+
+================================================================
+== Vitis HLS Report for 'sobel'
+================================================================
+* Date:           Tue Dec  1 23:04:08 2026
+
+* Version:        2024.2 (Build 5238294 on Nov  8 2024)
+* Project:        sobel_filter_lena_optimized
+* Solution:       sobel_lena_optimized (Vivado IP Flow Target)
+* Product family: zynq
+* Target device:  xc7z020-clg400-1
+
+
+================================================================
+== Performance Estimates
+================================================================
++ Timing: 
+    * Summary: 
+    +--------+----------+----------+------------+
+    |  Clock |  Target  | Estimated| Uncertainty|
+    +--------+----------+----------+------------+
+    |ap_clk  |  10.00 ns|  7.219 ns|     2.70 ns|
+    +--------+----------+----------+------------+
+
++ Latency: 
+    * Summary: 
+    +---------+---------+----------+----------+--------+--------+---------+
+    |  Latency (cycles) |  Latency (absolute) |     Interval    | Pipeline|
+    |   min   |   max   |    min   |    max   |   min  |   max  |   Type  |
+    +---------+---------+----------+----------+--------+--------+---------+
+    |   263183|   263183|  2.632 ms|  2.632 ms|  263184|  263184|       no|
+    +---------+---------+----------+----------+--------+--------+---------+
+
+    + Detail: 
+        * Instance: 
+        +---------------------------------------------+----------------------------------+---------+---------+-----------+-----------+--------+--------+------------------------------------------------+
+        |                                             |                                  |  Latency (cycles) |   Latency (absolute)  |     Interval    |                    Pipeline                    |
+        |                   Instance                  |              Module              |   min   |   max   |    min    |    max    |   min  |   max  |                      Type                      |
+        +---------------------------------------------+----------------------------------+---------+---------+-----------+-----------+--------+--------+------------------------------------------------+
+        |grp_sobel_Pipeline_init_y_init_x_fu_72       |sobel_Pipeline_init_y_init_x      |     1027|     1027|  10.270 us|  10.270 us|    1025|    1025|  loop auto-rewind stp (delay=0 clock cycles(s))|
+        |grp_sobel_Pipeline_row_loop_col_loop_fu_106  |sobel_Pipeline_row_loop_col_loop  |   261635|   261635|   2.616 ms|   2.616 ms|  261631|  261631|  loop auto-rewind stp (delay=0 clock cycles(s))|
+        |grp_sobel_Pipeline_last_row_fu_140           |sobel_Pipeline_last_row           |      514|      514|   5.140 us|   5.140 us|     513|     513|  loop auto-rewind stp (delay=0 clock cycles(s))|
+        +---------------------------------------------+----------------------------------+---------+---------+-----------+-----------+--------+--------+------------------------------------------------+
+
+        * Loop: 
+        N/A
+
+
+
+================================================================
+== Utilization Estimates
+================================================================
+* Summary: 
++-----------------+---------+-----+--------+-------+-----+
+|       Name      | BRAM_18K| DSP |   FF   |  LUT  | URAM|
++-----------------+---------+-----+--------+-------+-----+
+|DSP              |        -|    -|       -|      -|    -|
+|Expression       |        -|    -|       0|      6|    -|
+|FIFO             |        -|    -|       -|      -|    -|
+|Instance         |        -|    -|     477|    805|    -|
+|Memory           |        2|    -|       0|      0|    0|
+|Multiplexer      |        -|    -|       0|    450|    -|
+|Register         |        -|    -|      25|      -|    -|
++-----------------+---------+-----+--------+-------+-----+
+|Total            |        2|    0|     502|   1261|    0|
++-----------------+---------+-----+--------+-------+-----+
+|Available        |      280|  220|  106400|  53200|    0|
++-----------------+---------+-----+--------+-------+-----+
+|Utilization (%)  |       ~0|    0|      ~0|      2|    0|
++-----------------+---------+-----+--------+-------+-----+
+
++ Detail: 
+    * Instance: 
+    +---------------------------------------------+----------------------------------+---------+----+-----+-----+-----+
+    |                   Instance                  |              Module              | BRAM_18K| DSP|  FF | LUT | URAM|
+    +---------------------------------------------+----------------------------------+---------+----+-----+-----+-----+
+    |grp_sobel_Pipeline_init_y_init_x_fu_72       |sobel_Pipeline_init_y_init_x      |        0|   0|   39|  159|    0|
+    |grp_sobel_Pipeline_last_row_fu_140           |sobel_Pipeline_last_row           |        0|   0|   14|   87|    0|
+    |grp_sobel_Pipeline_row_loop_col_loop_fu_106  |sobel_Pipeline_row_loop_col_loop  |        0|   0|  424|  559|    0|
+    +---------------------------------------------+----------------------------------+---------+----+-----+-----+-----+
+    |Total                                        |                                  |        0|   0|  477|  805|    0|
+    +---------------------------------------------+----------------------------------+---------+----+-----+-----+-----+
+
+    * DSP: 
+    N/A
+
+    * Memory: 
+    +--------------+------------------------+---------+---+----+-----+------+-----+------+-------------+
+    |    Memory    |         Module         | BRAM_18K| FF| LUT| URAM| Words| Bits| Banks| W*Bits*Banks|
+    +--------------+------------------------+---------+---+----+-----+------+-----+------+-------------+
+    |line_buf_U    |line_buf_RAM_AUTO_1R1W  |        1|  0|   0|    0|   512|    8|     1|         4096|
+    |line_buf_1_U  |line_buf_RAM_AUTO_1R1W  |        1|  0|   0|    0|   512|    8|     1|         4096|
+    +--------------+------------------------+---------+---+----+-----+------+-----+------+-------------+
+    |Total         |                        |        2|  0|   0|    0|  1024|   16|     2|         8192|
+    +--------------+------------------------+---------+---+----+-----+------+-----+------+-------------+
+
+    * FIFO: 
+    N/A
+
+    * Expression: 
+    +---------------------------------------------------------------+----------+----+---+----+------------+------------+
+    |                         Variable Name                         | Operation| DSP| FF| LUT| Bitwidth P0| Bitwidth P1|
+    +---------------------------------------------------------------+----------+----+---+----+------------+------------+
+    |grp_sobel_Pipeline_init_y_init_x_fu_72_stream_out_TREADY       |       and|   0|  0|   2|           1|           1|
+    |grp_sobel_Pipeline_last_row_fu_140_stream_out_TREADY           |       and|   0|  0|   2|           1|           1|
+    |grp_sobel_Pipeline_row_loop_col_loop_fu_106_stream_out_TREADY  |       and|   0|  0|   2|           1|           1|
+    +---------------------------------------------------------------+----------+----+---+----+------------+------------+
+    |Total                                                          |          |   0|  0|   6|           3|           3|
+    +---------------------------------------------------------------+----------+----+---+----+------------+------------+
+
+    * Multiplexer: 
+    +--------------------------------+----+-----------+-----+-----------+
+    |              Name              | LUT| Input Size| Bits| Total Bits|
+    +--------------------------------+----+-----------+-----+-----------+
+    |ap_NS_fsm                       |  48|          9|    1|          9|
+    |line_buf_1_address0             |  14|          3|    9|         27|
+    |line_buf_1_ce0                  |  14|          3|    1|          3|
+    |line_buf_1_ce1                  |   9|          2|    1|          2|
+    |line_buf_1_d0                   |  14|          3|    8|         24|
+    |line_buf_1_we0                  |  14|          3|    1|          3|
+    |line_buf_address0               |  14|          3|    9|         27|
+    |line_buf_ce0                    |  14|          3|    1|          3|
+    |line_buf_ce1                    |   9|          2|    1|          2|
+    |line_buf_d0                     |  14|          3|    8|         24|
+    |line_buf_we0                    |  14|          3|    1|          3|
+    |stream_in_TREADY_int_regslice   |  14|          3|    1|          3|
+    |stream_out_TDATA_int_regslice   |  20|          4|    8|         32|
+    |stream_out_TDATA_reg            |  14|          3|    8|         24|
+    |stream_out_TDEST_int_regslice   |  20|          4|    1|          4|
+    |stream_out_TDEST_reg            |  14|          3|    1|          3|
+    |stream_out_TID_int_regslice     |  20|          4|    1|          4|
+    |stream_out_TID_reg              |  14|          3|    1|          3|
+    |stream_out_TKEEP_int_regslice   |  20|          4|    1|          4|
+    |stream_out_TKEEP_reg            |  14|          3|    1|          3|
+    |stream_out_TLAST_int_regslice   |  20|          4|    1|          4|
+    |stream_out_TLAST_reg            |  14|          3|    1|          3|
+    |stream_out_TSTRB_int_regslice   |  20|          4|    1|          4|
+    |stream_out_TSTRB_reg            |  14|          3|    1|          3|
+    |stream_out_TUSER_int_regslice   |  20|          4|    1|          4|
+    |stream_out_TUSER_reg            |  14|          3|    1|          3|
+    |stream_out_TVALID_int_regslice  |  20|          4|    1|          4|
+    +--------------------------------+----+-----------+-----+-----------+
+    |Total                           | 450|         93|   71|        232|
+    +--------------------------------+----+-----------+-----+-----------+
+
+    * Register: 
+    +----------------------------------------------------------+---+----+-----+-----------+
+    |                           Name                           | FF| LUT| Bits| Const Bits|
+    +----------------------------------------------------------+---+----+-----+-----------+
+    |ap_CS_fsm                                                 |  8|   0|    8|          0|
+    |grp_sobel_Pipeline_init_y_init_x_fu_72_ap_start_reg       |  1|   0|    1|          0|
+    |grp_sobel_Pipeline_last_row_fu_140_ap_start_reg           |  1|   0|    1|          0|
+    |grp_sobel_Pipeline_row_loop_col_loop_fu_106_ap_start_reg  |  1|   0|    1|          0|
+    |stream_out_TDATA_reg                                      |  8|   0|    8|          0|
+    |stream_out_TDEST_reg                                      |  1|   0|    1|          0|
+    |stream_out_TID_reg                                        |  1|   0|    1|          0|
+    |stream_out_TKEEP_reg                                      |  1|   0|    1|          0|
+    |stream_out_TLAST_reg                                      |  1|   0|    1|          0|
+    |stream_out_TSTRB_reg                                      |  1|   0|    1|          0|
+    |stream_out_TUSER_reg                                      |  1|   0|    1|          0|
+    +----------------------------------------------------------+---+----+-----+-----------+
+    |Total                                                     | 25|   0|   25|          0|
+    +----------------------------------------------------------+---+----+-----+-----------+
+
+
+
+================================================================
+== Interface
+================================================================
+* Summary: 
++-------------------+-----+-----+--------------+---------------------+--------------+
+|     RTL Ports     | Dir | Bits|   Protocol   |    Source Object    |    C Type    |
++-------------------+-----+-----+--------------+---------------------+--------------+
+|ap_clk             |   in|    1|  ap_ctrl_none|                sobel|  return value|
+|ap_rst_n           |   in|    1|  ap_ctrl_none|                sobel|  return value|
+|stream_in_TDATA    |   in|    8|          axis|   stream_in_V_data_V|       pointer|
+|stream_in_TVALID   |   in|    1|          axis|   stream_in_V_dest_V|       pointer|
+|stream_in_TREADY   |  out|    1|          axis|   stream_in_V_dest_V|       pointer|
+|stream_in_TDEST    |   in|    1|          axis|   stream_in_V_dest_V|       pointer|
+|stream_in_TKEEP    |   in|    1|          axis|   stream_in_V_keep_V|       pointer|
+|stream_in_TSTRB    |   in|    1|          axis|   stream_in_V_strb_V|       pointer|
+|stream_in_TUSER    |   in|    1|          axis|   stream_in_V_user_V|       pointer|
+|stream_in_TLAST    |   in|    1|          axis|   stream_in_V_last_V|       pointer|
+|stream_in_TID      |   in|    1|          axis|     stream_in_V_id_V|       pointer|
+|stream_out_TDATA   |  out|    8|          axis|  stream_out_V_data_V|       pointer|
+|stream_out_TVALID  |  out|    1|          axis|  stream_out_V_dest_V|       pointer|
+|stream_out_TREADY  |   in|    1|          axis|  stream_out_V_dest_V|       pointer|
+|stream_out_TDEST   |  out|    1|          axis|  stream_out_V_dest_V|       pointer|
+|stream_out_TKEEP   |  out|    1|          axis|  stream_out_V_keep_V|       pointer|
+|stream_out_TSTRB   |  out|    1|          axis|  stream_out_V_strb_V|       pointer|
+|stream_out_TUSER   |  out|    1|          axis|  stream_out_V_user_V|       pointer|
+|stream_out_TLAST   |  out|    1|          axis|  stream_out_V_last_V|       pointer|
+|stream_out_TID     |  out|    1|          axis|    stream_out_V_id_V|       pointer|
++-------------------+-----+-----+--------------+---------------------+--------------+
+
+============================================================
++ Verbose Summary: Synthesis Manager
+============================================================
+InlineROM: 1
+ExposeGlobal: 0
+============================================================
++ Verbose Summary: CDFG Model
+============================================================
+IsTopModel: 1
+ResetActiveHigh: 1
+IsCombinational: 2
+IsDatapathOnly: 2
+HasWiredReturn: 1
+HasMFsm: 0
+HasVarLatency: 1
+IsPipeline: 0
+IsRtlPipelined: 0
+IsInstanceOverlapped: 0
+IsDontTouch: 0
+HasImplIP: 0
+IsGatedGlobalClock: 0
+
+
+============================================================
++ Verbose Summary: Schedule
+============================================================
+* Number of FSM states : 8
+* Pipeline : 0
+* Dataflow Pipeline: 0
+
+* FSM state transitions: 
+1 --> 2 
+2 --> 3 
+3 --> 4 
+4 --> 5 
+5 --> 6 
+6 --> 7 
+7 --> 8 
+8 --> 
+
+* FSM state operations: 
+
+State 1 <SV = 0> <Delay = 3.25>
+ST_1 : Operation 9 [1/1] (3.25ns)   --->   "%line_buf = alloca i64 1" [Documents/Masters/EMS/Lab/EMS_Lab_Module2_Solutions/DMS_1_and_2/sobel.cpp:27]   --->   Operation 9 'alloca' 'line_buf' <Predicate = true> <Delay = 3.25>
+ST_1 : Operation 10 [1/1] (3.25ns)   --->   "%line_buf_1 = alloca i64 1" [Documents/Masters/EMS/Lab/EMS_Lab_Module2_Solutions/DMS_1_and_2/sobel.cpp:27]   --->   Operation 10 'alloca' 'line_buf_1' <Predicate = true> <Delay = 3.25>
+
+State 2 <SV = 1> <Delay = 3.77>
+ST_2 : Operation 11 [2/2] (3.77ns)   --->   "%call_ln0 = call void @sobel_Pipeline_init_y_init_x, i8 %line_buf_1, i8 %line_buf, i8 %stream_in_V_data_V, i1 %stream_in_V_keep_V, i1 %stream_in_V_strb_V, i1 %stream_in_V_user_V, i1 %stream_in_V_last_V, i1 %stream_in_V_id_V, i1 %stream_in_V_dest_V, i8 %stream_out_V_data_V, i1 %stream_out_V_keep_V, i1 %stream_out_V_strb_V, i1 %stream_out_V_user_V, i1 %stream_out_V_last_V, i1 %stream_out_V_id_V, i1 %stream_out_V_dest_V"   --->   Operation 11 'call' 'call_ln0' <Predicate = true> <Delay = 3.77> <CoreType = "Generic">   --->   Generic Core
+
+State 3 <SV = 2> <Delay = 0.00>
+ST_3 : Operation 12 [1/2] (0.00ns)   --->   "%call_ln0 = call void @sobel_Pipeline_init_y_init_x, i8 %line_buf_1, i8 %line_buf, i8 %stream_in_V_data_V, i1 %stream_in_V_keep_V, i1 %stream_in_V_strb_V, i1 %stream_in_V_user_V, i1 %stream_in_V_last_V, i1 %stream_in_V_id_V, i1 %stream_in_V_dest_V, i8 %stream_out_V_data_V, i1 %stream_out_V_keep_V, i1 %stream_out_V_strb_V, i1 %stream_out_V_user_V, i1 %stream_out_V_last_V, i1 %stream_out_V_id_V, i1 %stream_out_V_dest_V"   --->   Operation 12 'call' 'call_ln0' <Predicate = true> <Delay = 0.00> <CoreType = "Generic">   --->   Generic Core
+
+State 4 <SV = 3> <Delay = 3.77>
+ST_4 : Operation 13 [2/2] (3.77ns)   --->   "%call_ln0 = call void @sobel_Pipeline_row_loop_col_loop, i8 %line_buf, i8 %line_buf_1, i8 %stream_in_V_data_V, i1 %stream_in_V_keep_V, i1 %stream_in_V_strb_V, i1 %stream_in_V_user_V, i1 %stream_in_V_last_V, i1 %stream_in_V_id_V, i1 %stream_in_V_dest_V, i8 %stream_out_V_data_V, i1 %stream_out_V_keep_V, i1 %stream_out_V_strb_V, i1 %stream_out_V_user_V, i1 %stream_out_V_last_V, i1 %stream_out_V_id_V, i1 %stream_out_V_dest_V"   --->   Operation 13 'call' 'call_ln0' <Predicate = true> <Delay = 3.77> <CoreType = "Generic">   --->   Generic Core
+
+State 5 <SV = 4> <Delay = 6.88>
+ST_5 : Operation 14 [1/2] (6.88ns)   --->   "%call_ln0 = call void @sobel_Pipeline_row_loop_col_loop, i8 %line_buf, i8 %line_buf_1, i8 %stream_in_V_data_V, i1 %stream_in_V_keep_V, i1 %stream_in_V_strb_V, i1 %stream_in_V_user_V, i1 %stream_in_V_last_V, i1 %stream_in_V_id_V, i1 %stream_in_V_dest_V, i8 %stream_out_V_data_V, i1 %stream_out_V_keep_V, i1 %stream_out_V_strb_V, i1 %stream_out_V_user_V, i1 %stream_out_V_last_V, i1 %stream_out_V_id_V, i1 %stream_out_V_dest_V"   --->   Operation 14 'call' 'call_ln0' <Predicate = true> <Delay = 6.88> <CoreType = "Generic">   --->   Generic Core
+
+State 6 <SV = 5> <Delay = 0.00>
+ST_6 : Operation 15 [2/2] (0.00ns)   --->   "%call_ln0 = call void @sobel_Pipeline_last_row, i8 %stream_out_V_data_V, i1 %stream_out_V_keep_V, i1 %stream_out_V_strb_V, i1 %stream_out_V_user_V, i1 %stream_out_V_last_V, i1 %stream_out_V_id_V, i1 %stream_out_V_dest_V"   --->   Operation 15 'call' 'call_ln0' <Predicate = true> <Delay = 0.00> <CoreType = "Generic">   --->   Generic Core
+
+State 7 <SV = 6> <Delay = 4.90>
+ST_7 : Operation 16 [1/2] (4.90ns)   --->   "%call_ln0 = call void @sobel_Pipeline_last_row, i8 %stream_out_V_data_V, i1 %stream_out_V_keep_V, i1 %stream_out_V_strb_V, i1 %stream_out_V_user_V, i1 %stream_out_V_last_V, i1 %stream_out_V_id_V, i1 %stream_out_V_dest_V"   --->   Operation 16 'call' 'call_ln0' <Predicate = true> <Delay = 4.90> <CoreType = "Generic">   --->   Generic Core
+
+State 8 <SV = 7> <Delay = 0.00>
+ST_8 : Operation 17 [1/1] (0.00ns)   --->   "%spectopmodule_ln20 = spectopmodule void @_ssdm_op_SpecTopModule, void @empty_4" [Documents/Masters/EMS/Lab/EMS_Lab_Module2_Solutions/DMS_1_and_2/sobel.cpp:20]   --->   Operation 17 'spectopmodule' 'spectopmodule_ln20' <Predicate = true> <Delay = 0.00>
+ST_8 : Operation 18 [1/1] (0.00ns)   --->   "%specinterface_ln20 = specinterface void @_ssdm_op_SpecInterface, i32 0, void @empty_5, i32 0, i32 0, void @empty_1, i32 0, i32 0, void @empty_1, void @empty_1, void @empty_1, i32 0, i32 0, i32 0, i32 0, void @empty_1, void @empty_1, i32 4294967295, i32 0, i32 0" [Documents/Masters/EMS/Lab/EMS_Lab_Module2_Solutions/DMS_1_and_2/sobel.cpp:20]   --->   Operation 18 'specinterface' 'specinterface_ln20' <Predicate = true> <Delay = 0.00>
+ST_8 : Operation 19 [1/1] (0.00ns)   --->   "%specinterface_ln0 = specinterface void @_ssdm_op_SpecInterface, i8 %stream_in_V_data_V, i1 %stream_in_V_keep_V, i1 %stream_in_V_strb_V, i1 %stream_in_V_user_V, i1 %stream_in_V_last_V, i1 %stream_in_V_id_V, i1 %stream_in_V_dest_V, void @empty, i32 1, i32 1, void @empty_0, i32 0, i32 0, void @empty_1, void @empty_1, void @empty_1, i32 0, i32 0, i32 0, i32 0, void @empty_1, void @empty_1, i32 4294967295, i32 0, i32 0"   --->   Operation 19 'specinterface' 'specinterface_ln0' <Predicate = true> <Delay = 0.00>
+ST_8 : Operation 20 [1/1] (0.00ns)   --->   "%specbitsmap_ln0 = specbitsmap void @_ssdm_op_SpecBitsMap, i8 %stream_in_V_data_V"   --->   Operation 20 'specbitsmap' 'specbitsmap_ln0' <Predicate = true> <Delay = 0.00>
+ST_8 : Operation 21 [1/1] (0.00ns)   --->   "%specbitsmap_ln0 = specbitsmap void @_ssdm_op_SpecBitsMap, i1 %stream_in_V_keep_V"   --->   Operation 21 'specbitsmap' 'specbitsmap_ln0' <Predicate = true> <Delay = 0.00>
+ST_8 : Operation 22 [1/1] (0.00ns)   --->   "%specbitsmap_ln0 = specbitsmap void @_ssdm_op_SpecBitsMap, i1 %stream_in_V_strb_V"   --->   Operation 22 'specbitsmap' 'specbitsmap_ln0' <Predicate = true> <Delay = 0.00>
+ST_8 : Operation 23 [1/1] (0.00ns)   --->   "%specbitsmap_ln0 = specbitsmap void @_ssdm_op_SpecBitsMap, i1 %stream_in_V_user_V"   --->   Operation 23 'specbitsmap' 'specbitsmap_ln0' <Predicate = true> <Delay = 0.00>
+ST_8 : Operation 24 [1/1] (0.00ns)   --->   "%specbitsmap_ln0 = specbitsmap void @_ssdm_op_SpecBitsMap, i1 %stream_in_V_last_V"   --->   Operation 24 'specbitsmap' 'specbitsmap_ln0' <Predicate = true> <Delay = 0.00>
+ST_8 : Operation 25 [1/1] (0.00ns)   --->   "%specbitsmap_ln0 = specbitsmap void @_ssdm_op_SpecBitsMap, i1 %stream_in_V_id_V"   --->   Operation 25 'specbitsmap' 'specbitsmap_ln0' <Predicate = true> <Delay = 0.00>
+ST_8 : Operation 26 [1/1] (0.00ns)   --->   "%specbitsmap_ln0 = specbitsmap void @_ssdm_op_SpecBitsMap, i1 %stream_in_V_dest_V"   --->   Operation 26 'specbitsmap' 'specbitsmap_ln0' <Predicate = true> <Delay = 0.00>
+ST_8 : Operation 27 [1/1] (0.00ns)   --->   "%specinterface_ln0 = specinterface void @_ssdm_op_SpecInterface, i8 %stream_out_V_data_V, i1 %stream_out_V_keep_V, i1 %stream_out_V_strb_V, i1 %stream_out_V_user_V, i1 %stream_out_V_last_V, i1 %stream_out_V_id_V, i1 %stream_out_V_dest_V, void @empty, i32 1, i32 1, void @empty_0, i32 0, i32 0, void @empty_1, void @empty_1, void @empty_1, i32 0, i32 0, i32 0, i32 0, void @empty_1, void @empty_1, i32 4294967295, i32 0, i32 0"   --->   Operation 27 'specinterface' 'specinterface_ln0' <Predicate = true> <Delay = 0.00>
+ST_8 : Operation 28 [1/1] (0.00ns)   --->   "%specbitsmap_ln0 = specbitsmap void @_ssdm_op_SpecBitsMap, i8 %stream_out_V_data_V"   --->   Operation 28 'specbitsmap' 'specbitsmap_ln0' <Predicate = true> <Delay = 0.00>
+ST_8 : Operation 29 [1/1] (0.00ns)   --->   "%specbitsmap_ln0 = specbitsmap void @_ssdm_op_SpecBitsMap, i1 %stream_out_V_keep_V"   --->   Operation 29 'specbitsmap' 'specbitsmap_ln0' <Predicate = true> <Delay = 0.00>
+ST_8 : Operation 30 [1/1] (0.00ns)   --->   "%specbitsmap_ln0 = specbitsmap void @_ssdm_op_SpecBitsMap, i1 %stream_out_V_strb_V"   --->   Operation 30 'specbitsmap' 'specbitsmap_ln0' <Predicate = true> <Delay = 0.00>
+ST_8 : Operation 31 [1/1] (0.00ns)   --->   "%specbitsmap_ln0 = specbitsmap void @_ssdm_op_SpecBitsMap, i1 %stream_out_V_user_V"   --->   Operation 31 'specbitsmap' 'specbitsmap_ln0' <Predicate = true> <Delay = 0.00>
+ST_8 : Operation 32 [1/1] (0.00ns)   --->   "%specbitsmap_ln0 = specbitsmap void @_ssdm_op_SpecBitsMap, i1 %stream_out_V_last_V"   --->   Operation 32 'specbitsmap' 'specbitsmap_ln0' <Predicate = true> <Delay = 0.00>
+ST_8 : Operation 33 [1/1] (0.00ns)   --->   "%specbitsmap_ln0 = specbitsmap void @_ssdm_op_SpecBitsMap, i1 %stream_out_V_id_V"   --->   Operation 33 'specbitsmap' 'specbitsmap_ln0' <Predicate = true> <Delay = 0.00>
+ST_8 : Operation 34 [1/1] (0.00ns)   --->   "%specbitsmap_ln0 = specbitsmap void @_ssdm_op_SpecBitsMap, i1 %stream_out_V_dest_V"   --->   Operation 34 'specbitsmap' 'specbitsmap_ln0' <Predicate = true> <Delay = 0.00>
+ST_8 : Operation 35 [1/1] (0.00ns)   --->   "%specaxissidechannel_ln39 = specaxissidechannel void @_ssdm_op_SpecAXISSideChannel, i8 %stream_out_V_data_V, i1 %stream_out_V_keep_V, i1 %stream_out_V_strb_V, i1 %stream_out_V_user_V, i1 %stream_out_V_last_V, i1 %stream_out_V_id_V, i1 %stream_out_V_dest_V, void @empty_2" [Documents/Masters/EMS/Lab/EMS_Lab_Module2_Solutions/DMS_1_and_2/sobel.cpp:39]   --->   Operation 35 'specaxissidechannel' 'specaxissidechannel_ln39' <Predicate = true> <Delay = 0.00>
+ST_8 : Operation 36 [1/1] (0.00ns)   --->   "%specaxissidechannel_ln39 = specaxissidechannel void @_ssdm_op_SpecAXISSideChannel, i8 %stream_in_V_data_V, i1 %stream_in_V_keep_V, i1 %stream_in_V_strb_V, i1 %stream_in_V_user_V, i1 %stream_in_V_last_V, i1 %stream_in_V_id_V, i1 %stream_in_V_dest_V, void @empty_3" [Documents/Masters/EMS/Lab/EMS_Lab_Module2_Solutions/DMS_1_and_2/sobel.cpp:39]   --->   Operation 36 'specaxissidechannel' 'specaxissidechannel_ln39' <Predicate = true> <Delay = 0.00>
+ST_8 : Operation 37 [1/1] (0.00ns)   --->   "%ret_ln114 = ret" [Documents/Masters/EMS/Lab/EMS_Lab_Module2_Solutions/DMS_1_and_2/sobel.cpp:114]   --->   Operation 37 'ret' 'ret_ln114' <Predicate = true> <Delay = 0.00>
+
+
+============================================================
++ Verbose Summary: Binding
+============================================================
+STG Binding: 
+---------------- STG Properties BEGIN ----------------
+- Is combinational: 0
+- Is one-state seq: 0
+- Is datapath-only: 0
+- Is pipelined: 0
+- Is top level: 1
+Port [ Return ] is wired: 1; IO mode=ap_ctrl_none:ce=0
+Port [ stream_in_V_data_V]:  wired=1; compound=1; hidden=0; nouse=0; global=0; static=0; extern=0; dir=0; type=0; pingpong=0; private_global=0; IO mode=axis:ce=0
+Port [ stream_in_V_keep_V]:  wired=1; compound=1; hidden=0; nouse=0; global=0; static=0; extern=0; dir=0; type=0; pingpong=0; private_global=0; IO mode=axis:ce=0
+Port [ stream_in_V_strb_V]:  wired=1; compound=1; hidden=0; nouse=0; global=0; static=0; extern=0; dir=0; type=0; pingpong=0; private_global=0; IO mode=axis:ce=0
+Port [ stream_in_V_user_V]:  wired=1; compound=1; hidden=0; nouse=0; global=0; static=0; extern=0; dir=0; type=0; pingpong=0; private_global=0; IO mode=axis:ce=0
+Port [ stream_in_V_last_V]:  wired=1; compound=1; hidden=0; nouse=0; global=0; static=0; extern=0; dir=0; type=0; pingpong=0; private_global=0; IO mode=axis:ce=0
+Port [ stream_in_V_id_V]:  wired=1; compound=1; hidden=0; nouse=0; global=0; static=0; extern=0; dir=0; type=0; pingpong=0; private_global=0; IO mode=axis:ce=0
+Port [ stream_in_V_dest_V]:  wired=1; compound=1; hidden=0; nouse=0; global=0; static=0; extern=0; dir=0; type=0; pingpong=0; private_global=0; IO mode=axis:ce=0
+Port [ stream_out_V_data_V]:  wired=1; compound=1; hidden=0; nouse=0; global=0; static=0; extern=0; dir=1; type=0; pingpong=0; private_global=0; IO mode=axis:ce=0
+Port [ stream_out_V_keep_V]:  wired=1; compound=1; hidden=0; nouse=0; global=0; static=0; extern=0; dir=1; type=0; pingpong=0; private_global=0; IO mode=axis:ce=0
+Port [ stream_out_V_strb_V]:  wired=1; compound=1; hidden=0; nouse=0; global=0; static=0; extern=0; dir=1; type=0; pingpong=0; private_global=0; IO mode=axis:ce=0
+Port [ stream_out_V_user_V]:  wired=1; compound=1; hidden=0; nouse=0; global=0; static=0; extern=0; dir=1; type=0; pingpong=0; private_global=0; IO mode=axis:ce=0
+Port [ stream_out_V_last_V]:  wired=1; compound=1; hidden=0; nouse=0; global=0; static=0; extern=0; dir=1; type=0; pingpong=0; private_global=0; IO mode=axis:ce=0
+Port [ stream_out_V_id_V]:  wired=1; compound=1; hidden=0; nouse=0; global=0; static=0; extern=0; dir=1; type=0; pingpong=0; private_global=0; IO mode=axis:ce=0
+Port [ stream_out_V_dest_V]:  wired=1; compound=1; hidden=0; nouse=0; global=0; static=0; extern=0; dir=1; type=0; pingpong=0; private_global=0; IO mode=axis:ce=0
+---------------- STG Properties END ------------------
+
+---------------- Datapath Model BEGIN ----------------
+
+<LifeTime>
+<method=bitvector/>
+line_buf                 (alloca             ) [ 001111000]
+line_buf_1               (alloca             ) [ 001111000]
+call_ln0                 (call               ) [ 000000000]
+call_ln0                 (call               ) [ 000000000]
+call_ln0                 (call               ) [ 000000000]
+spectopmodule_ln20       (spectopmodule      ) [ 000000000]
+specinterface_ln20       (specinterface      ) [ 000000000]
+specinterface_ln0        (specinterface      ) [ 000000000]
+specbitsmap_ln0          (specbitsmap        ) [ 000000000]
+specbitsmap_ln0          (specbitsmap        ) [ 000000000]
+specbitsmap_ln0          (specbitsmap        ) [ 000000000]
+specbitsmap_ln0          (specbitsmap        ) [ 000000000]
+specbitsmap_ln0          (specbitsmap        ) [ 000000000]
+specbitsmap_ln0          (specbitsmap        ) [ 000000000]
+specbitsmap_ln0          (specbitsmap        ) [ 000000000]
+specinterface_ln0        (specinterface      ) [ 000000000]
+specbitsmap_ln0          (specbitsmap        ) [ 000000000]
+specbitsmap_ln0          (specbitsmap        ) [ 000000000]
+specbitsmap_ln0          (specbitsmap        ) [ 000000000]
+specbitsmap_ln0          (specbitsmap        ) [ 000000000]
+specbitsmap_ln0          (specbitsmap        ) [ 000000000]
+specbitsmap_ln0          (specbitsmap        ) [ 000000000]
+specbitsmap_ln0          (specbitsmap        ) [ 000000000]
+specaxissidechannel_ln39 (specaxissidechannel) [ 000000000]
+specaxissidechannel_ln39 (specaxissidechannel) [ 000000000]
+ret_ln114                (ret                ) [ 000000000]
+</LifeTime>
+
+<model>
+
+<comp_list>
+<comp id="0" class="1000" name="stream_in_V_data_V">
+<pin_list>
+<pin id="1" dir="1" index="0" bw="1" slack="0"/>
+</pin_list>
+<bind>
+<StgValue><ssdm name="stream_in_V_data_V"/></StgValue>
+</bind>
+</comp>
+
+<comp id="2" class="1000" name="stream_in_V_keep_V">
+<pin_list>
+<pin id="3" dir="1" index="0" bw="1" slack="0"/>
+</pin_list>
+<bind>
+<StgValue><ssdm name="stream_in_V_keep_V"/></StgValue>
+</bind>
+</comp>
+
+<comp id="4" class="1000" name="stream_in_V_strb_V">
+<pin_list>
+<pin id="5" dir="1" index="0" bw="1" slack="0"/>
+</pin_list>
+<bind>
+<StgValue><ssdm name="stream_in_V_strb_V"/></StgValue>
+</bind>
+</comp>
+
+<comp id="6" class="1000" name="stream_in_V_user_V">
+<pin_list>
+<pin id="7" dir="1" index="0" bw="1" slack="0"/>
+</pin_list>
+<bind>
+<StgValue><ssdm name="stream_in_V_user_V"/></StgValue>
+</bind>
+</comp>
+
+<comp id="8" class="1000" name="stream_in_V_last_V">
+<pin_list>
+<pin id="9" dir="1" index="0" bw="1" slack="0"/>
+</pin_list>
+<bind>
+<StgValue><ssdm name="stream_in_V_last_V"/></StgValue>
+</bind>
+</comp>
+
+<comp id="10" class="1000" name="stream_in_V_id_V">
+<pin_list>
+<pin id="11" dir="1" index="0" bw="1" slack="0"/>
+</pin_list>
+<bind>
+<StgValue><ssdm name="stream_in_V_id_V"/></StgValue>
+</bind>
+</comp>
+
+<comp id="12" class="1000" name="stream_in_V_dest_V">
+<pin_list>
+<pin id="13" dir="1" index="0" bw="1" slack="0"/>
+</pin_list>
+<bind>
+<StgValue><ssdm name="stream_in_V_dest_V"/></StgValue>
+</bind>
+</comp>
+
+<comp id="14" class="1000" name="stream_out_V_data_V">
+<pin_list>
+<pin id="15" dir="1" index="0" bw="1" slack="0"/>
+</pin_list>
+<bind>
+<StgValue><ssdm name="stream_out_V_data_V"/></StgValue>
+</bind>
+</comp>
+
+<comp id="16" class="1000" name="stream_out_V_keep_V">
+<pin_list>
+<pin id="17" dir="1" index="0" bw="1" slack="0"/>
+</pin_list>
+<bind>
+<StgValue><ssdm name="stream_out_V_keep_V"/></StgValue>
+</bind>
+</comp>
+
+<comp id="18" class="1000" name="stream_out_V_strb_V">
+<pin_list>
+<pin id="19" dir="1" index="0" bw="1" slack="0"/>
+</pin_list>
+<bind>
+<StgValue><ssdm name="stream_out_V_strb_V"/></StgValue>
+</bind>
+</comp>
+
+<comp id="20" class="1000" name="stream_out_V_user_V">
+<pin_list>
+<pin id="21" dir="1" index="0" bw="1" slack="0"/>
+</pin_list>
+<bind>
+<StgValue><ssdm name="stream_out_V_user_V"/></StgValue>
+</bind>
+</comp>
+
+<comp id="22" class="1000" name="stream_out_V_last_V">
+<pin_list>
+<pin id="23" dir="1" index="0" bw="1" slack="0"/>
+</pin_list>
+<bind>
+<StgValue><ssdm name="stream_out_V_last_V"/></StgValue>
+</bind>
+</comp>
+
+<comp id="24" class="1000" name="stream_out_V_id_V">
+<pin_list>
+<pin id="25" dir="1" index="0" bw="1" slack="0"/>
+</pin_list>
+<bind>
+<StgValue><ssdm name="stream_out_V_id_V"/></StgValue>
+</bind>
+</comp>
+
+<comp id="26" class="1000" name="stream_out_V_dest_V">
+<pin_list>
+<pin id="27" dir="1" index="0" bw="1" slack="0"/>
+</pin_list>
+<bind>
+<StgValue><ssdm name="stream_out_V_dest_V"/></StgValue>
+</bind>
+</comp>
+
+<comp id="28" class="1001" name="const_28">
+<pin_list>
+<pin id="29" dir="1" index="0" bw="1" slack="0"/>
+</pin_list>
+<bind>
+<StgValue><ssdm name=""/></StgValue>
+</bind>
+</comp>
+
+<comp id="30" class="1001" name="const_30">
+<pin_list>
+<pin id="31" dir="1" index="0" bw="1" slack="0"/>
+</pin_list>
+<bind>
+<StgValue><ssdm name="sobel_Pipeline_init_y_init_x"/></StgValue>
+</bind>
+</comp>
+
+<comp id="32" class="1001" name="const_32">
+<pin_list>
+<pin id="33" dir="1" index="0" bw="1" slack="0"/>
+</pin_list>
+<bind>
+<StgValue><ssdm name="sobel_Pipeline_row_loop_col_loop"/></StgValue>
+</bind>
+</comp>
+
+<comp id="34" class="1001" name="const_34">
+<pin_list>
+<pin id="35" dir="1" index="0" bw="1" slack="0"/>
+</pin_list>
+<bind>
+<StgValue><ssdm name="sobel_Pipeline_last_row"/></StgValue>
+</bind>
+</comp>
+
+<comp id="36" class="1001" name="const_36">
+<pin_list>
+<pin id="37" dir="1" index="0" bw="1" slack="2147483647"/>
+</pin_list>
+<bind>
+<StgValue><ssdm name="_ssdm_op_SpecTopModule"/></StgValue>
+</bind>
+</comp>
+
+<comp id="38" class="1001" name="const_38">
+<pin_list>
+<pin id="39" dir="1" index="0" bw="1" slack="2147483647"/>
+</pin_list>
+<bind>
+<StgValue><ssdm name="empty_4"/></StgValue>
+</bind>
+</comp>
+
+<comp id="40" class="1001" name="const_40">
+<pin_list>
+<pin id="41" dir="1" index="0" bw="1" slack="2147483647"/>
+</pin_list>
+<bind>
+<StgValue><ssdm name="_ssdm_op_SpecInterface"/></StgValue>
+</bind>
+</comp>
+
+<comp id="42" class="1001" name="const_42">
+<pin_list>
+<pin id="43" dir="1" index="0" bw="1" slack="2147483647"/>
+</pin_list>
+<bind>
+<StgValue><ssdm name=""/></StgValue>
+</bind>
+</comp>
+
+<comp id="44" class="1001" name="const_44">
+<pin_list>
+<pin id="45" dir="1" index="0" bw="1" slack="2147483647"/>
+</pin_list>
+<bind>
+<StgValue><ssdm name="empty_5"/></StgValue>
+</bind>
+</comp>
+
+<comp id="46" class="1001" name="const_46">
+<pin_list>
+<pin id="47" dir="1" index="0" bw="1" slack="2147483647"/>
+</pin_list>
+<bind>
+<StgValue><ssdm name="empty_1"/></StgValue>
+</bind>
+</comp>
+
+<comp id="48" class="1001" name="const_48">
+<pin_list>
+<pin id="49" dir="1" index="0" bw="1" slack="2147483647"/>
+</pin_list>
+<bind>
+<StgValue><ssdm name=""/></StgValue>
+</bind>
+</comp>
+
+<comp id="50" class="1001" name="const_50">
+<pin_list>
+<pin id="51" dir="1" index="0" bw="1" slack="2147483647"/>
+</pin_list>
+<bind>
+<StgValue><ssdm name="empty"/></StgValue>
+</bind>
+</comp>
+
+<comp id="52" class="1001" name="const_52">
+<pin_list>
+<pin id="53" dir="1" index="0" bw="1" slack="2147483647"/>
+</pin_list>
+<bind>
+<StgValue><ssdm name=""/></StgValue>
+</bind>
+</comp>
+
+<comp id="54" class="1001" name="const_54">
+<pin_list>
+<pin id="55" dir="1" index="0" bw="1" slack="2147483647"/>
+</pin_list>
+<bind>
+<StgValue><ssdm name="empty_0"/></StgValue>
+</bind>
+</comp>
+
+<comp id="56" class="1001" name="const_56">
+<pin_list>
+<pin id="57" dir="1" index="0" bw="1" slack="2147483647"/>
+</pin_list>
+<bind>
+<StgValue><ssdm name="_ssdm_op_SpecBitsMap"/></StgValue>
+</bind>
+</comp>
+
+<comp id="58" class="1001" name="const_58">
+<pin_list>
+<pin id="59" dir="1" index="0" bw="1" slack="2147483647"/>
+</pin_list>
+<bind>
+<StgValue><ssdm name="_ssdm_op_SpecAXISSideChannel"/></StgValue>
+</bind>
+</comp>
+
+<comp id="60" class="1001" name="const_60">
+<pin_list>
+<pin id="61" dir="1" index="0" bw="1" slack="2147483647"/>
+</pin_list>
+<bind>
+<StgValue><ssdm name="empty_2"/></StgValue>
+</bind>
+</comp>
+
+<comp id="62" class="1001" name="const_62">
+<pin_list>
+<pin id="63" dir="1" index="0" bw="1" slack="2147483647"/>
+</pin_list>
+<bind>
+<StgValue><ssdm name="empty_3"/></StgValue>
+</bind>
+</comp>
+
+<comp id="64" class="1004" name="line_buf_alloca_fu_64">
+<pin_list>
+<pin id="65" dir="0" index="0" bw="1" slack="0"/>
+<pin id="66" dir="1" index="1" bw="8" slack="2147483647"/>
+</pin_list>
+<bind>
+<opcode="alloca(26) " fcode="alloca"/>
+<opset="line_buf/1 "/>
+</bind>
+</comp>
+
+<comp id="68" class="1004" name="line_buf_1_alloca_fu_68">
+<pin_list>
+<pin id="69" dir="0" index="0" bw="1" slack="0"/>
+<pin id="70" dir="1" index="1" bw="8" slack="2147483647"/>
+</pin_list>
+<bind>
+<opcode="alloca(26) " fcode="alloca"/>
+<opset="line_buf_1/1 "/>
+</bind>
+</comp>
+
+<comp id="72" class="1004" name="grp_sobel_Pipeline_init_y_init_x_fu_72">
+<pin_list>
+<pin id="73" dir="0" index="0" bw="0" slack="0"/>
+<pin id="74" dir="0" index="1" bw="8" slack="2147483647"/>
+<pin id="75" dir="0" index="2" bw="8" slack="2147483647"/>
+<pin id="76" dir="0" index="3" bw="8" slack="0"/>
+<pin id="77" dir="0" index="4" bw="1" slack="0"/>
+<pin id="78" dir="0" index="5" bw="1" slack="0"/>
+<pin id="79" dir="0" index="6" bw="1" slack="0"/>
+<pin id="80" dir="0" index="7" bw="1" slack="0"/>
+<pin id="81" dir="0" index="8" bw="1" slack="0"/>
+<pin id="82" dir="0" index="9" bw="1" slack="0"/>
+<pin id="83" dir="0" index="10" bw="8" slack="0"/>
+<pin id="84" dir="0" index="11" bw="1" slack="0"/>
+<pin id="85" dir="0" index="12" bw="1" slack="0"/>
+<pin id="86" dir="0" index="13" bw="1" slack="0"/>
+<pin id="87" dir="0" index="14" bw="1" slack="0"/>
+<pin id="88" dir="0" index="15" bw="1" slack="0"/>
+<pin id="89" dir="0" index="16" bw="1" slack="0"/>
+<pin id="90" dir="1" index="17" bw="0" slack="2147483647"/>
+</pin_list>
+<bind>
+<opcode="call(48) " fcode="call"/>
+<opset="call_ln0/2 "/>
+</bind>
+</comp>
+
+<comp id="106" class="1004" name="grp_sobel_Pipeline_row_loop_col_loop_fu_106">
+<pin_list>
+<pin id="107" dir="0" index="0" bw="0" slack="0"/>
+<pin id="108" dir="0" index="1" bw="8" slack="2147483647"/>
+<pin id="109" dir="0" index="2" bw="8" slack="2147483647"/>
+<pin id="110" dir="0" index="3" bw="8" slack="0"/>
+<pin id="111" dir="0" index="4" bw="1" slack="0"/>
+<pin id="112" dir="0" index="5" bw="1" slack="0"/>
+<pin id="113" dir="0" index="6" bw="1" slack="0"/>
+<pin id="114" dir="0" index="7" bw="1" slack="0"/>
+<pin id="115" dir="0" index="8" bw="1" slack="0"/>
+<pin id="116" dir="0" index="9" bw="1" slack="0"/>
+<pin id="117" dir="0" index="10" bw="8" slack="0"/>
+<pin id="118" dir="0" index="11" bw="1" slack="0"/>
+<pin id="119" dir="0" index="12" bw="1" slack="0"/>
+<pin id="120" dir="0" index="13" bw="1" slack="0"/>
+<pin id="121" dir="0" index="14" bw="1" slack="0"/>
+<pin id="122" dir="0" index="15" bw="1" slack="0"/>
+<pin id="123" dir="0" index="16" bw="1" slack="0"/>
+<pin id="124" dir="1" index="17" bw="0" slack="2147483647"/>
+</pin_list>
+<bind>
+<opcode="call(48) " fcode="call"/>
+<opset="call_ln0/4 "/>
+</bind>
+</comp>
+
+<comp id="140" class="1004" name="grp_sobel_Pipeline_last_row_fu_140">
+<pin_list>
+<pin id="141" dir="0" index="0" bw="0" slack="0"/>
+<pin id="142" dir="0" index="1" bw="8" slack="0"/>
+<pin id="143" dir="0" index="2" bw="1" slack="0"/>
+<pin id="144" dir="0" index="3" bw="1" slack="0"/>
+<pin id="145" dir="0" index="4" bw="1" slack="0"/>
+<pin id="146" dir="0" index="5" bw="1" slack="0"/>
+<pin id="147" dir="0" index="6" bw="1" slack="0"/>
+<pin id="148" dir="0" index="7" bw="1" slack="0"/>
+<pin id="149" dir="1" index="8" bw="0" slack="2147483647"/>
+</pin_list>
+<bind>
+<opcode="call(48) " fcode="call"/>
+<opset="call_ln0/6 "/>
+</bind>
+</comp>
+
+</comp_list>
+
+<net_list>
+<net id="67"><net_src comp="28" pin="0"/><net_sink comp="64" pin=0"/></net>
+
+<net id="71"><net_src comp="28" pin="0"/><net_sink comp="68" pin=0"/></net>
+
+<net id="91"><net_src comp="30" pin="0"/><net_sink comp="72" pin=0"/></net>
+
+<net id="92"><net_src comp="0" pin="0"/><net_sink comp="72" pin=3"/></net>
+
+<net id="93"><net_src comp="2" pin="0"/><net_sink comp="72" pin=4"/></net>
+
+<net id="94"><net_src comp="4" pin="0"/><net_sink comp="72" pin=5"/></net>
+
+<net id="95"><net_src comp="6" pin="0"/><net_sink comp="72" pin=6"/></net>
+
+<net id="96"><net_src comp="8" pin="0"/><net_sink comp="72" pin=7"/></net>
+
+<net id="97"><net_src comp="10" pin="0"/><net_sink comp="72" pin=8"/></net>
+
+<net id="98"><net_src comp="12" pin="0"/><net_sink comp="72" pin=9"/></net>
+
+<net id="99"><net_src comp="14" pin="0"/><net_sink comp="72" pin=10"/></net>
+
+<net id="100"><net_src comp="16" pin="0"/><net_sink comp="72" pin=11"/></net>
+
+<net id="101"><net_src comp="18" pin="0"/><net_sink comp="72" pin=12"/></net>
+
+<net id="102"><net_src comp="20" pin="0"/><net_sink comp="72" pin=13"/></net>
+
+<net id="103"><net_src comp="22" pin="0"/><net_sink comp="72" pin=14"/></net>
+
+<net id="104"><net_src comp="24" pin="0"/><net_sink comp="72" pin=15"/></net>
+
+<net id="105"><net_src comp="26" pin="0"/><net_sink comp="72" pin=16"/></net>
+
+<net id="125"><net_src comp="32" pin="0"/><net_sink comp="106" pin=0"/></net>
+
+<net id="126"><net_src comp="0" pin="0"/><net_sink comp="106" pin=3"/></net>
+
+<net id="127"><net_src comp="2" pin="0"/><net_sink comp="106" pin=4"/></net>
+
+<net id="128"><net_src comp="4" pin="0"/><net_sink comp="106" pin=5"/></net>
+
+<net id="129"><net_src comp="6" pin="0"/><net_sink comp="106" pin=6"/></net>
+
+<net id="130"><net_src comp="8" pin="0"/><net_sink comp="106" pin=7"/></net>
+
+<net id="131"><net_src comp="10" pin="0"/><net_sink comp="106" pin=8"/></net>
+
+<net id="132"><net_src comp="12" pin="0"/><net_sink comp="106" pin=9"/></net>
+
+<net id="133"><net_src comp="14" pin="0"/><net_sink comp="106" pin=10"/></net>
+
+<net id="134"><net_src comp="16" pin="0"/><net_sink comp="106" pin=11"/></net>
+
+<net id="135"><net_src comp="18" pin="0"/><net_sink comp="106" pin=12"/></net>
+
+<net id="136"><net_src comp="20" pin="0"/><net_sink comp="106" pin=13"/></net>
+
+<net id="137"><net_src comp="22" pin="0"/><net_sink comp="106" pin=14"/></net>
+
+<net id="138"><net_src comp="24" pin="0"/><net_sink comp="106" pin=15"/></net>
+
+<net id="139"><net_src comp="26" pin="0"/><net_sink comp="106" pin=16"/></net>
+
+<net id="150"><net_src comp="34" pin="0"/><net_sink comp="140" pin=0"/></net>
+
+<net id="151"><net_src comp="14" pin="0"/><net_sink comp="140" pin=1"/></net>
+
+<net id="152"><net_src comp="16" pin="0"/><net_sink comp="140" pin=2"/></net>
+
+<net id="153"><net_src comp="18" pin="0"/><net_sink comp="140" pin=3"/></net>
+
+<net id="154"><net_src comp="20" pin="0"/><net_sink comp="140" pin=4"/></net>
+
+<net id="155"><net_src comp="22" pin="0"/><net_sink comp="140" pin=5"/></net>
+
+<net id="156"><net_src comp="24" pin="0"/><net_sink comp="140" pin=6"/></net>
+
+<net id="157"><net_src comp="26" pin="0"/><net_sink comp="140" pin=7"/></net>
+
+</net_list>
+
+</model> 
+---------------- Datapath Model END ------------------
+
+* FSMD analyzer results:
+  - Output states:
+	Port: stream_out_V_data_V | {2 3 4 5 6 7 }
+	Port: stream_out_V_keep_V | {2 3 4 5 6 7 }
+	Port: stream_out_V_strb_V | {2 3 4 5 6 7 }
+	Port: stream_out_V_user_V | {2 3 4 5 6 7 }
+	Port: stream_out_V_last_V | {2 3 4 5 6 7 }
+	Port: stream_out_V_id_V | {2 3 4 5 6 7 }
+	Port: stream_out_V_dest_V | {2 3 4 5 6 7 }
+ - Input state : 
+	Port: sobel : stream_in_V_data_V | {2 3 4 5 }
+	Port: sobel : stream_in_V_keep_V | {2 3 4 5 }
+	Port: sobel : stream_in_V_strb_V | {2 3 4 5 }
+	Port: sobel : stream_in_V_user_V | {2 3 4 5 }
+	Port: sobel : stream_in_V_last_V | {2 3 4 5 }
+	Port: sobel : stream_in_V_id_V | {2 3 4 5 }
+	Port: sobel : stream_in_V_dest_V | {2 3 4 5 }
+  - Chain level:
+	State 1
+	State 2
+	State 3
+	State 4
+	State 5
+	State 6
+	State 7
+	State 8
+
+
+============================================================
++ Verbose Summary: Datapath Resource usage 
+============================================================
+
+* Functional unit list:
+|----------|---------------------------------------------|---------|---------|---------|
+| Operation|               Functional Unit               |  Delay  |    FF   |   LUT   |
+|----------|---------------------------------------------|---------|---------|---------|
+|          |    grp_sobel_Pipeline_init_y_init_x_fu_72   |    0    |    35   |    82   |
+|   call   | grp_sobel_Pipeline_row_loop_col_loop_fu_106 |  3.176  |   159   |   380   |
+|          |      grp_sobel_Pipeline_last_row_fu_140     |    0    |    11   |    39   |
+|----------|---------------------------------------------|---------|---------|---------|
+|   Total  |                                             |  3.176  |   205   |   501   |
+|----------|---------------------------------------------|---------|---------|---------|
+
+Memories:
++----------+--------+--------+--------+--------+
+|          |  BRAM  |   FF   |   LUT  |  URAM  |
++----------+--------+--------+--------+--------+
+| line_buf |    1   |    0   |    0   |    0   |
+|line_buf_1|    1   |    0   |    0   |    0   |
++----------+--------+--------+--------+--------+
+|   Total  |    2   |    0   |    0   |    0   |
++----------+--------+--------+--------+--------+
+
+* Register list:
+N/A
+
+* Multiplexer (MUX) list: 
+|--------|------|------|------|--------|
+|  Comp  |  Pin | Size |  BW  | S x BW |
+|--------|------|------|------|--------|
+|  Total |      |      |      |    0   |
+|--------|------|------|------|--------|
+
+
+
+* Summary:
++-----------+--------+--------+--------+--------+--------+
+|           |  BRAM  |  Delay |   FF   |   LUT  |  URAM  |
++-----------+--------+--------+--------+--------+--------+
+|  Function |    -   |    3   |   205  |   501  |    -   |
+|   Memory  |    2   |    -   |    0   |    0   |    0   |
+|Multiplexer|    -   |    -   |    -   |    -   |    -   |
+|  Register |    -   |    -   |    -   |    -   |    -   |
++-----------+--------+--------+--------+--------+--------+
+|   Total   |    2   |    3   |   205  |   501  |    0   |
++-----------+--------+--------+--------+--------+--------+

@@ -1,0 +1,286 @@
+
+
+================================================================
+== Vitis HLS Report for 'sobel_Pipeline_row_loop_col_loop'
+================================================================
+* Date:           Tue Dec  1 23:04:08 2026
+
+* Version:        2024.2 (Build 5238294 on Nov  8 2024)
+* Project:        sobel_filter_lena_optimized
+* Solution:       sobel_lena_optimized (Vivado IP Flow Target)
+* Product family: zynq
+* Target device:  xc7z020-clg400-1
+
+
+================================================================
+== Performance Estimates
+================================================================
++ Timing: 
+    * Summary: 
+    +--------+----------+----------+------------+
+    |  Clock |  Target  | Estimated| Uncertainty|
+    +--------+----------+----------+------------+
+    |ap_clk  |  10.00 ns|  7.219 ns|     2.70 ns|
+    +--------+----------+----------+------------+
+
++ Latency: 
+    * Summary: 
+    +---------+---------+----------+----------+--------+--------+------------------------------------------------+
+    |  Latency (cycles) |  Latency (absolute) |     Interval    |                    Pipeline                    |
+    |   min   |   max   |    min   |    max   |   min  |   max  |                      Type                      |
+    +---------+---------+----------+----------+--------+--------+------------------------------------------------+
+    |   261635|   261635|  2.616 ms|  2.616 ms|  261631|  261631|  loop auto-rewind stp (delay=0 clock cycles(s))|
+    +---------+---------+----------+----------+--------+--------+------------------------------------------------+
+
+    + Detail: 
+        * Instance: 
+        N/A
+
+        * Loop: 
+        +---------------------+---------+---------+----------+-----------+-----------+--------+----------+
+        |                     |  Latency (cycles) | Iteration|  Initiation Interval  |  Trip  |          |
+        |      Loop Name      |   min   |   max   |  Latency |  achieved |   target  |  Count | Pipelined|
+        +---------------------+---------+---------+----------+-----------+-----------+--------+----------+
+        |- row_loop_col_loop  |   261633|   261633|         5|          1|          1|  261630|       yes|
+        +---------------------+---------+---------+----------+-----------+-----------+--------+----------+
+
+============================================================
++ Verbose Summary: Synthesis Manager
+============================================================
+InlineROM: 1
+ExposeGlobal: 0
+============================================================
++ Verbose Summary: CDFG Model
+============================================================
+IsTopModel: 0
+ResetActiveHigh: 1
+IsCombinational: 0
+IsDatapathOnly: 0
+HasWiredReturn: 1
+HasMFsm: 2
+HasVarLatency: 1
+IsPipeline: 0
+IsRtlPipelined: 0
+IsInstanceOverlapped: 0
+IsDontTouch: 0
+HasImplIP: 0
+IsGatedGlobalClock: 0
+
++ Individual pipeline summary: 
+  * Pipeline-0: initiation interval (II) = 1, depth = 5
+
+
+============================================================
++ Verbose Summary: Schedule
+============================================================
+* Number of FSM states : 5
+* Pipeline : 1
+  Pipeline-0 : II = 1, D = 5, States = { 1 2 3 4 5 }
+* Dataflow Pipeline: 0
+
+* FSM state transitions: 
+1 --> 2 
+2 --> 3 
+3 --> 4 
+4 --> 5 
+5 --> 
+
+* FSM state operations: 
+
+State 1 <SV = 0> <Delay = 5.31>
+ST_1 : Operation 8 [1/1] (0.00ns)   --->   "%empty = alloca i32 1"   --->   Operation 8 'alloca' 'empty' <Predicate = true> <Delay = 0.00>
+ST_1 : Operation 9 [1/1] (0.00ns)   --->   "%empty_12 = alloca i32 1"   --->   Operation 9 'alloca' 'empty_12' <Predicate = true> <Delay = 0.00>
+ST_1 : Operation 10 [1/1] (0.00ns)   --->   "%empty_13 = alloca i32 1"   --->   Operation 10 'alloca' 'empty_13' <Predicate = true> <Delay = 0.00>
+ST_1 : Operation 11 [1/1] (0.00ns)   --->   "%x = alloca i32 1" [Documents/Masters/EMS/Lab/EMS_Lab_Module2_Solutions/DMS_1_and_2/sobel.cpp:55]   --->   Operation 11 'alloca' 'x' <Predicate = true> <Delay = 0.00>
+ST_1 : Operation 12 [1/1] (0.00ns)   --->   "%indvar_flatten13 = alloca i32 1"   --->   Operation 12 'alloca' 'indvar_flatten13' <Predicate = true> <Delay = 0.00>
+ST_1 : Operation 13 [1/1] (0.00ns)   --->   "%empty_14 = alloca i32 1"   --->   Operation 13 'alloca' 'empty_14' <Predicate = true> <Delay = 0.00>
+ST_1 : Operation 14 [1/1] (0.00ns)   --->   "%empty_15 = alloca i32 1"   --->   Operation 14 'alloca' 'empty_15' <Predicate = true> <Delay = 0.00>
+ST_1 : Operation 15 [1/1] (0.00ns)   --->   "%empty_16 = alloca i32 1"   --->   Operation 15 'alloca' 'empty_16' <Predicate = true> <Delay = 0.00>
+ST_1 : Operation 16 [1/1] (0.00ns)   --->   "%specaxissidechannel_ln0 = specaxissidechannel void @_ssdm_op_SpecAXISSideChannel, i8 %stream_out_V_data_V, i1 %stream_out_V_keep_V, i1 %stream_out_V_strb_V, i1 %stream_out_V_user_V, i1 %stream_out_V_last_V, i1 %stream_out_V_id_V, i1 %stream_out_V_dest_V, void @empty_2"   --->   Operation 16 'specaxissidechannel' 'specaxissidechannel_ln0' <Predicate = true> <Delay = 0.00>
+ST_1 : Operation 17 [1/1] (0.00ns)   --->   "%specaxissidechannel_ln0 = specaxissidechannel void @_ssdm_op_SpecAXISSideChannel, i8 %stream_in_V_data_V, i1 %stream_in_V_keep_V, i1 %stream_in_V_strb_V, i1 %stream_in_V_user_V, i1 %stream_in_V_last_V, i1 %stream_in_V_id_V, i1 %stream_in_V_dest_V, void @empty_3"   --->   Operation 17 'specaxissidechannel' 'specaxissidechannel_ln0' <Predicate = true> <Delay = 0.00>
+ST_1 : Operation 18 [1/1] (0.00ns)   --->   "%specinterface_ln0 = specinterface void @_ssdm_op_SpecInterface, i1 %stream_out_V_dest_V, void @empty, i32 0, i32 0, void @empty_0, i32 0, i32 0, void @empty_1, void @empty_1, void @empty_1, i32 0, i32 0, i32 0, i32 0, void @empty_1, void @empty_1, i32 4294967295, i32 0, i32 0"   --->   Operation 18 'specinterface' 'specinterface_ln0' <Predicate = true> <Delay = 0.00>
+ST_1 : Operation 19 [1/1] (0.00ns)   --->   "%specinterface_ln0 = specinterface void @_ssdm_op_SpecInterface, i1 %stream_out_V_id_V, void @empty, i32 0, i32 0, void @empty_0, i32 0, i32 0, void @empty_1, void @empty_1, void @empty_1, i32 0, i32 0, i32 0, i32 0, void @empty_1, void @empty_1, i32 4294967295, i32 0, i32 0"   --->   Operation 19 'specinterface' 'specinterface_ln0' <Predicate = true> <Delay = 0.00>
+ST_1 : Operation 20 [1/1] (0.00ns)   --->   "%specinterface_ln0 = specinterface void @_ssdm_op_SpecInterface, i1 %stream_out_V_last_V, void @empty, i32 0, i32 0, void @empty_0, i32 0, i32 0, void @empty_1, void @empty_1, void @empty_1, i32 0, i32 0, i32 0, i32 0, void @empty_1, void @empty_1, i32 4294967295, i32 0, i32 0"   --->   Operation 20 'specinterface' 'specinterface_ln0' <Predicate = true> <Delay = 0.00>
+ST_1 : Operation 21 [1/1] (0.00ns)   --->   "%specinterface_ln0 = specinterface void @_ssdm_op_SpecInterface, i1 %stream_out_V_user_V, void @empty, i32 0, i32 0, void @empty_0, i32 0, i32 0, void @empty_1, void @empty_1, void @empty_1, i32 0, i32 0, i32 0, i32 0, void @empty_1, void @empty_1, i32 4294967295, i32 0, i32 0"   --->   Operation 21 'specinterface' 'specinterface_ln0' <Predicate = true> <Delay = 0.00>
+ST_1 : Operation 22 [1/1] (0.00ns)   --->   "%specinterface_ln0 = specinterface void @_ssdm_op_SpecInterface, i1 %stream_out_V_strb_V, void @empty, i32 0, i32 0, void @empty_0, i32 0, i32 0, void @empty_1, void @empty_1, void @empty_1, i32 0, i32 0, i32 0, i32 0, void @empty_1, void @empty_1, i32 4294967295, i32 0, i32 0"   --->   Operation 22 'specinterface' 'specinterface_ln0' <Predicate = true> <Delay = 0.00>
+ST_1 : Operation 23 [1/1] (0.00ns)   --->   "%specinterface_ln0 = specinterface void @_ssdm_op_SpecInterface, i1 %stream_out_V_keep_V, void @empty, i32 0, i32 0, void @empty_0, i32 0, i32 0, void @empty_1, void @empty_1, void @empty_1, i32 0, i32 0, i32 0, i32 0, void @empty_1, void @empty_1, i32 4294967295, i32 0, i32 0"   --->   Operation 23 'specinterface' 'specinterface_ln0' <Predicate = true> <Delay = 0.00>
+ST_1 : Operation 24 [1/1] (0.00ns)   --->   "%specinterface_ln0 = specinterface void @_ssdm_op_SpecInterface, i8 %stream_out_V_data_V, void @empty, i32 0, i32 0, void @empty_0, i32 0, i32 0, void @empty_1, void @empty_1, void @empty_1, i32 0, i32 0, i32 0, i32 0, void @empty_1, void @empty_1, i32 4294967295, i32 0, i32 0"   --->   Operation 24 'specinterface' 'specinterface_ln0' <Predicate = true> <Delay = 0.00>
+ST_1 : Operation 25 [1/1] (0.00ns)   --->   "%specinterface_ln0 = specinterface void @_ssdm_op_SpecInterface, i1 %stream_in_V_dest_V, void @empty, i32 0, i32 0, void @empty_0, i32 0, i32 0, void @empty_1, void @empty_1, void @empty_1, i32 0, i32 0, i32 0, i32 0, void @empty_1, void @empty_1, i32 4294967295, i32 0, i32 0"   --->   Operation 25 'specinterface' 'specinterface_ln0' <Predicate = true> <Delay = 0.00>
+ST_1 : Operation 26 [1/1] (0.00ns)   --->   "%specinterface_ln0 = specinterface void @_ssdm_op_SpecInterface, i1 %stream_in_V_id_V, void @empty, i32 0, i32 0, void @empty_0, i32 0, i32 0, void @empty_1, void @empty_1, void @empty_1, i32 0, i32 0, i32 0, i32 0, void @empty_1, void @empty_1, i32 4294967295, i32 0, i32 0"   --->   Operation 26 'specinterface' 'specinterface_ln0' <Predicate = true> <Delay = 0.00>
+ST_1 : Operation 27 [1/1] (0.00ns)   --->   "%specinterface_ln0 = specinterface void @_ssdm_op_SpecInterface, i1 %stream_in_V_last_V, void @empty, i32 0, i32 0, void @empty_0, i32 0, i32 0, void @empty_1, void @empty_1, void @empty_1, i32 0, i32 0, i32 0, i32 0, void @empty_1, void @empty_1, i32 4294967295, i32 0, i32 0"   --->   Operation 27 'specinterface' 'specinterface_ln0' <Predicate = true> <Delay = 0.00>
+ST_1 : Operation 28 [1/1] (0.00ns)   --->   "%specinterface_ln0 = specinterface void @_ssdm_op_SpecInterface, i1 %stream_in_V_user_V, void @empty, i32 0, i32 0, void @empty_0, i32 0, i32 0, void @empty_1, void @empty_1, void @empty_1, i32 0, i32 0, i32 0, i32 0, void @empty_1, void @empty_1, i32 4294967295, i32 0, i32 0"   --->   Operation 28 'specinterface' 'specinterface_ln0' <Predicate = true> <Delay = 0.00>
+ST_1 : Operation 29 [1/1] (0.00ns)   --->   "%specinterface_ln0 = specinterface void @_ssdm_op_SpecInterface, i1 %stream_in_V_strb_V, void @empty, i32 0, i32 0, void @empty_0, i32 0, i32 0, void @empty_1, void @empty_1, void @empty_1, i32 0, i32 0, i32 0, i32 0, void @empty_1, void @empty_1, i32 4294967295, i32 0, i32 0"   --->   Operation 29 'specinterface' 'specinterface_ln0' <Predicate = true> <Delay = 0.00>
+ST_1 : Operation 30 [1/1] (0.00ns)   --->   "%specinterface_ln0 = specinterface void @_ssdm_op_SpecInterface, i1 %stream_in_V_keep_V, void @empty, i32 0, i32 0, void @empty_0, i32 0, i32 0, void @empty_1, void @empty_1, void @empty_1, i32 0, i32 0, i32 0, i32 0, void @empty_1, void @empty_1, i32 4294967295, i32 0, i32 0"   --->   Operation 30 'specinterface' 'specinterface_ln0' <Predicate = true> <Delay = 0.00>
+ST_1 : Operation 31 [1/1] (0.00ns)   --->   "%specinterface_ln0 = specinterface void @_ssdm_op_SpecInterface, i8 %stream_in_V_data_V, void @empty, i32 0, i32 0, void @empty_0, i32 0, i32 0, void @empty_1, void @empty_1, void @empty_1, i32 0, i32 0, i32 0, i32 0, void @empty_1, void @empty_1, i32 4294967295, i32 0, i32 0"   --->   Operation 31 'specinterface' 'specinterface_ln0' <Predicate = true> <Delay = 0.00>
+ST_1 : Operation 32 [1/1] (1.58ns)   --->   "%store_ln0 = store i18 0, i18 %indvar_flatten13"   --->   Operation 32 'store' 'store_ln0' <Predicate = true> <Delay = 1.58>
+ST_1 : Operation 33 [1/1] (1.58ns)   --->   "%store_ln55 = store i10 0, i10 %x" [Documents/Masters/EMS/Lab/EMS_Lab_Module2_Solutions/DMS_1_and_2/sobel.cpp:55]   --->   Operation 33 'store' 'store_ln55' <Predicate = true> <Delay = 1.58>
+ST_1 : Operation 34 [1/1] (0.00ns)   --->   "%br_ln55 = br void %shift_r" [Documents/Masters/EMS/Lab/EMS_Lab_Module2_Solutions/DMS_1_and_2/sobel.cpp:55]   --->   Operation 34 'br' 'br_ln55' <Predicate = true> <Delay = 0.00>
+ST_1 : Operation 35 [1/1] (0.00ns)   --->   "%indvar_flatten13_load = load i18 %indvar_flatten13" [Documents/Masters/EMS/Lab/EMS_Lab_Module2_Solutions/DMS_1_and_2/sobel.cpp:53]   --->   Operation 35 'load' 'indvar_flatten13_load' <Predicate = true> <Delay = 0.00>
+ST_1 : Operation 36 [1/1] (2.13ns)   --->   "%icmp_ln53 = icmp_eq  i18 %indvar_flatten13_load, i18 261630" [Documents/Masters/EMS/Lab/EMS_Lab_Module2_Solutions/DMS_1_and_2/sobel.cpp:53]   --->   Operation 36 'icmp' 'icmp_ln53' <Predicate = true> <Delay = 2.13> <CoreInst = "Cmp">   --->   Core 9 'Cmp' <Latency = 0> <II = 1> <Delay = 2.13> <FuncUnit> <Opcode : 'seteq' 'setne' 'setle' 'setge' 'setlt' 'setgt'> <InPorts = 2> <OutPorts = 1>
+ST_1 : Operation 37 [1/1] (2.13ns)   --->   "%add_ln53 = add i18 %indvar_flatten13_load, i18 1" [Documents/Masters/EMS/Lab/EMS_Lab_Module2_Solutions/DMS_1_and_2/sobel.cpp:53]   --->   Operation 37 'add' 'add_ln53' <Predicate = true> <Delay = 2.13> <CoreInst = "Adder">   --->   Core 1 'Adder' <Latency = 0> <II = 1> <Delay = 2.13> <FuncUnit> <Opcode : 'add' 'sub'> <InPorts = 2> <OutPorts = 1>
+ST_1 : Operation 38 [1/1] (0.00ns)   --->   "%br_ln53 = br i1 %icmp_ln53, void %for.inc140, void %for.inc149.preheader.exitStub" [Documents/Masters/EMS/Lab/EMS_Lab_Module2_Solutions/DMS_1_and_2/sobel.cpp:53]   --->   Operation 38 'br' 'br_ln53' <Predicate = true> <Delay = 0.00>
+ST_1 : Operation 39 [1/1] (1.58ns)   --->   "%store_ln53 = store i18 %add_ln53, i18 %indvar_flatten13" [Documents/Masters/EMS/Lab/EMS_Lab_Module2_Solutions/DMS_1_and_2/sobel.cpp:53]   --->   Operation 39 'store' 'store_ln53' <Predicate = (!icmp_ln53)> <Delay = 1.58>
+
+State 2 <SV = 1> <Delay = 5.88>
+ST_2 : Operation 40 [1/1] (0.00ns)   --->   "%x_load = load i10 %x" [Documents/Masters/EMS/Lab/EMS_Lab_Module2_Solutions/DMS_1_and_2/sobel.cpp:55]   --->   Operation 40 'load' 'x_load' <Predicate = (!icmp_ln53)> <Delay = 0.00>
+ST_2 : Operation 41 [1/1] (0.00ns)   --->   "%specloopname_ln0 = specloopname void @_ssdm_op_SpecLoopName, void @row_loop_col_loop_str"   --->   Operation 41 'specloopname' 'specloopname_ln0' <Predicate = (!icmp_ln53)> <Delay = 0.00>
+ST_2 : Operation 42 [1/1] (0.00ns)   --->   "%speclooptripcount_ln0 = speclooptripcount void @_ssdm_op_SpecLoopTripCount, i64 261630, i64 261630, i64 261630"   --->   Operation 42 'speclooptripcount' 'speclooptripcount_ln0' <Predicate = (!icmp_ln53)> <Delay = 0.00>
+ST_2 : Operation 43 [1/1] (1.73ns)   --->   "%icmp_ln55 = icmp_eq  i10 %x_load, i10 513" [Documents/Masters/EMS/Lab/EMS_Lab_Module2_Solutions/DMS_1_and_2/sobel.cpp:55]   --->   Operation 43 'icmp' 'icmp_ln55' <Predicate = (!icmp_ln53)> <Delay = 1.73> <CoreInst = "Cmp">   --->   Core 9 'Cmp' <Latency = 0> <II = 1> <Delay = 1.73> <FuncUnit> <Opcode : 'seteq' 'setne' 'setle' 'setge' 'setlt' 'setgt'> <InPorts = 2> <OutPorts = 1>
+ST_2 : Operation 44 [1/1] (0.68ns)   --->   "%select_ln53 = select i1 %icmp_ln55, i10 0, i10 %x_load" [Documents/Masters/EMS/Lab/EMS_Lab_Module2_Solutions/DMS_1_and_2/sobel.cpp:53]   --->   Operation 44 'select' 'select_ln53' <Predicate = (!icmp_ln53)> <Delay = 0.68> <CoreInst = "Sel">   --->   Core 73 'Sel' <Latency = 0> <II = 1> <Delay = 0.68> <FuncUnit> <Opcode : 'select'> <InPorts = 3> <OutPorts = 1>
+ST_2 : Operation 45 [1/1] (0.00ns)   --->   "%zext_ln55 = zext i10 %select_ln53" [Documents/Masters/EMS/Lab/EMS_Lab_Module2_Solutions/DMS_1_and_2/sobel.cpp:55]   --->   Operation 45 'zext' 'zext_ln55' <Predicate = (!icmp_ln53)> <Delay = 0.00>
+ST_2 : Operation 46 [1/1] (0.00ns)   --->   "%specpipeline_ln57 = specpipeline void @_ssdm_op_SpecPipeline, i32 1, i32 0, i32 0, i32 0, void @empty_1" [Documents/Masters/EMS/Lab/EMS_Lab_Module2_Solutions/DMS_1_and_2/sobel.cpp:57]   --->   Operation 46 'specpipeline' 'specpipeline_ln57' <Predicate = (!icmp_ln53)> <Delay = 0.00>
+ST_2 : Operation 47 [1/1] (0.00ns)   --->   "%tmp = bitselect i1 @_ssdm_op_BitSelect.i1.i10.i32, i10 %select_ln53, i32 9" [Documents/Masters/EMS/Lab/EMS_Lab_Module2_Solutions/DMS_1_and_2/sobel.cpp:63]   --->   Operation 47 'bitselect' 'tmp' <Predicate = (!icmp_ln53)> <Delay = 0.00>
+ST_2 : Operation 48 [1/1] (0.00ns)   --->   "%br_ln63 = br i1 %tmp, void %if.then44, void %if.end67" [Documents/Masters/EMS/Lab/EMS_Lab_Module2_Solutions/DMS_1_and_2/sobel.cpp:63]   --->   Operation 48 'br' 'br_ln63' <Predicate = (!icmp_ln53)> <Delay = 0.00>
+ST_2 : Operation 49 [1/1] (0.00ns)   --->   "%line_buf_addr = getelementptr i8 %line_buf, i64 0, i64 %zext_ln55" [Documents/Masters/EMS/Lab/EMS_Lab_Module2_Solutions/DMS_1_and_2/sobel.cpp:66]   --->   Operation 49 'getelementptr' 'line_buf_addr' <Predicate = (!icmp_ln53 & !tmp)> <Delay = 0.00>
+ST_2 : Operation 50 [2/2] (3.25ns)   --->   "%top = load i9 %line_buf_addr" [Documents/Masters/EMS/Lab/EMS_Lab_Module2_Solutions/DMS_1_and_2/sobel.cpp:66]   --->   Operation 50 'load' 'top' <Predicate = (!icmp_ln53 & !tmp)> <Delay = 3.25> <CoreInst = "RAM">   --->   Core 81 'RAM' <Latency = 1> <II = 1> <Delay = 3.25> <Storage> <Opcode : 'load' 'store'> <Ports = 2> <Width = 8> <Depth = 512> <RAM>
+ST_2 : Operation 51 [1/1] (0.00ns)   --->   "%line_buf_1_addr = getelementptr i8 %line_buf_1, i64 0, i64 %zext_ln55" [Documents/Masters/EMS/Lab/EMS_Lab_Module2_Solutions/DMS_1_and_2/sobel.cpp:67]   --->   Operation 51 'getelementptr' 'line_buf_1_addr' <Predicate = (!icmp_ln53 & !tmp)> <Delay = 0.00>
+ST_2 : Operation 52 [2/2] (3.25ns)   --->   "%mid = load i9 %line_buf_1_addr" [Documents/Masters/EMS/Lab/EMS_Lab_Module2_Solutions/DMS_1_and_2/sobel.cpp:67]   --->   Operation 52 'load' 'mid' <Predicate = (!icmp_ln53 & !tmp)> <Delay = 3.25> <CoreInst = "RAM">   --->   Core 81 'RAM' <Latency = 1> <II = 1> <Delay = 3.25> <Storage> <Opcode : 'load' 'store'> <Ports = 2> <Width = 8> <Depth = 512> <RAM>
+ST_2 : Operation 53 [1/1] (1.73ns)   --->   "%icmp_ln81 = icmp_eq  i10 %select_ln53, i10 0" [Documents/Masters/EMS/Lab/EMS_Lab_Module2_Solutions/DMS_1_and_2/sobel.cpp:81]   --->   Operation 53 'icmp' 'icmp_ln81' <Predicate = (!icmp_ln53)> <Delay = 1.73> <CoreInst = "Cmp">   --->   Core 9 'Cmp' <Latency = 0> <II = 1> <Delay = 1.73> <FuncUnit> <Opcode : 'seteq' 'setne' 'setle' 'setge' 'setlt' 'setgt'> <InPorts = 2> <OutPorts = 1>
+ST_2 : Operation 54 [1/1] (0.00ns)   --->   "%br_ln81 = br i1 %icmp_ln81, void %if.then69_ifconv, void %for.inc137" [Documents/Masters/EMS/Lab/EMS_Lab_Module2_Solutions/DMS_1_and_2/sobel.cpp:81]   --->   Operation 54 'br' 'br_ln81' <Predicate = (!icmp_ln53)> <Delay = 0.00>
+ST_2 : Operation 55 [1/1] (1.73ns)   --->   "%add_ln83 = add i10 %select_ln53, i10 1023" [Documents/Masters/EMS/Lab/EMS_Lab_Module2_Solutions/DMS_1_and_2/sobel.cpp:83]   --->   Operation 55 'add' 'add_ln83' <Predicate = (!icmp_ln53 & !icmp_ln81)> <Delay = 1.73> <CoreInst = "Adder">   --->   Core 1 'Adder' <Latency = 0> <II = 1> <Delay = 1.73> <FuncUnit> <Opcode : 'add' 'sub'> <InPorts = 2> <OutPorts = 1>
+ST_2 : Operation 56 [1/1] (1.73ns)   --->   "%icmp_ln86 = icmp_sgt  i10 %add_ln83, i10 0" [Documents/Masters/EMS/Lab/EMS_Lab_Module2_Solutions/DMS_1_and_2/sobel.cpp:86]   --->   Operation 56 'icmp' 'icmp_ln86' <Predicate = (!icmp_ln53 & !icmp_ln81)> <Delay = 1.73> <CoreInst = "Cmp">   --->   Core 9 'Cmp' <Latency = 0> <II = 1> <Delay = 1.73> <FuncUnit> <Opcode : 'seteq' 'setne' 'setle' 'setge' 'setlt' 'setgt'> <InPorts = 2> <OutPorts = 1>
+ST_2 : Operation 57 [1/1] (1.73ns)   --->   "%icmp_ln86_1 = icmp_ne  i10 %add_ln83, i10 511" [Documents/Masters/EMS/Lab/EMS_Lab_Module2_Solutions/DMS_1_and_2/sobel.cpp:86]   --->   Operation 57 'icmp' 'icmp_ln86_1' <Predicate = (!icmp_ln53 & !icmp_ln81)> <Delay = 1.73> <CoreInst = "Cmp">   --->   Core 9 'Cmp' <Latency = 0> <II = 1> <Delay = 1.73> <FuncUnit> <Opcode : 'seteq' 'setne' 'setle' 'setge' 'setlt' 'setgt'> <InPorts = 2> <OutPorts = 1>
+ST_2 : Operation 58 [1/1] (1.73ns)   --->   "%add_ln55 = add i10 %select_ln53, i10 1" [Documents/Masters/EMS/Lab/EMS_Lab_Module2_Solutions/DMS_1_and_2/sobel.cpp:55]   --->   Operation 58 'add' 'add_ln55' <Predicate = (!icmp_ln53)> <Delay = 1.73> <CoreInst = "Adder">   --->   Core 1 'Adder' <Latency = 0> <II = 1> <Delay = 1.73> <FuncUnit> <Opcode : 'add' 'sub'> <InPorts = 2> <OutPorts = 1>
+ST_2 : Operation 59 [1/1] (1.58ns)   --->   "%store_ln55 = store i10 %add_ln55, i10 %x" [Documents/Masters/EMS/Lab/EMS_Lab_Module2_Solutions/DMS_1_and_2/sobel.cpp:55]   --->   Operation 59 'store' 'store_ln55' <Predicate = (!icmp_ln53)> <Delay = 1.58>
+
+State 3 <SV = 2> <Delay = 6.50>
+ST_3 : Operation 60 [1/1] (0.00ns)   --->   "%p_load24 = load i8 %empty_14" [Documents/Masters/EMS/Lab/EMS_Lab_Module2_Solutions/DMS_1_and_2/sobel.cpp:94]   --->   Operation 60 'load' 'p_load24' <Predicate = true> <Delay = 0.00>
+ST_3 : Operation 61 [1/1] (0.00ns)   --->   "%p_load22 = load i8 %empty_15"   --->   Operation 61 'load' 'p_load22' <Predicate = true> <Delay = 0.00>
+ST_3 : Operation 62 [1/1] (0.00ns)   --->   "%p_load = load i8 %empty_16" [Documents/Masters/EMS/Lab/EMS_Lab_Module2_Solutions/DMS_1_and_2/sobel.cpp:95]   --->   Operation 62 'load' 'p_load' <Predicate = true> <Delay = 0.00>
+ST_3 : Operation 63 [1/2] ( I:3.25ns O:3.25ns )   --->   "%top = load i9 %line_buf_addr" [Documents/Masters/EMS/Lab/EMS_Lab_Module2_Solutions/DMS_1_and_2/sobel.cpp:66]   --->   Operation 63 'load' 'top' <Predicate = (!icmp_ln53 & !tmp)> <Delay = 3.25> <CoreInst = "RAM">   --->   Core 81 'RAM' <Latency = 1> <II = 1> <Delay = 3.25> <Storage> <Opcode : 'load' 'store'> <Ports = 2> <Width = 8> <Depth = 512> <RAM>
+ST_3 : Operation 64 [1/2] ( I:3.25ns O:3.25ns )   --->   "%mid = load i9 %line_buf_1_addr" [Documents/Masters/EMS/Lab/EMS_Lab_Module2_Solutions/DMS_1_and_2/sobel.cpp:67]   --->   Operation 64 'load' 'mid' <Predicate = (!icmp_ln53 & !tmp)> <Delay = 3.25> <CoreInst = "RAM">   --->   Core 81 'RAM' <Latency = 1> <II = 1> <Delay = 3.25> <Storage> <Opcode : 'load' 'store'> <Ports = 2> <Width = 8> <Depth = 512> <RAM>
+ST_3 : Operation 65 [1/1] (0.51ns)   --->   "%empty_17 = read i14 @_ssdm_op_Read.axis.volatile.i8P0A.i1P0A.i1P0A.i1P0A.i1P0A.i1P0A.i1P0A, i8 %stream_in_V_data_V, i1 %stream_in_V_keep_V, i1 %stream_in_V_strb_V, i1 %stream_in_V_user_V, i1 %stream_in_V_last_V, i1 %stream_in_V_id_V, i1 %stream_in_V_dest_V" [Documents/Masters/EMS/Lab/EMS_Lab_Module2_Solutions/DMS_1_and_2/sobel.cpp:68]   --->   Operation 65 'read' 'empty_17' <Predicate = (!icmp_ln53 & !tmp)> <Delay = 0.51> <CoreInst = "regslice">   --->   Core 135 'regslice' <Latency = 0> <II = 1> <Delay = 2.22> <Adapter> <Opcode : 'read' 'write'>
+ST_3 : Operation 66 [1/1] (0.00ns)   --->   "%bot = extractvalue i14 %empty_17" [Documents/Masters/EMS/Lab/EMS_Lab_Module2_Solutions/DMS_1_and_2/sobel.cpp:68]   --->   Operation 66 'extractvalue' 'bot' <Predicate = (!icmp_ln53 & !tmp)> <Delay = 0.00>
+ST_3 : Operation 67 [1/1] ( I:3.25ns O:3.25ns )   --->   "%store_ln76 = store i8 %mid, i9 %line_buf_addr" [Documents/Masters/EMS/Lab/EMS_Lab_Module2_Solutions/DMS_1_and_2/sobel.cpp:76]   --->   Operation 67 'store' 'store_ln76' <Predicate = (!icmp_ln53 & !tmp)> <Delay = 3.25> <CoreInst = "RAM">   --->   Core 81 'RAM' <Latency = 1> <II = 1> <Delay = 3.25> <Storage> <Opcode : 'load' 'store'> <Ports = 2> <Width = 8> <Depth = 512> <RAM>
+ST_3 : Operation 68 [1/1] ( I:3.25ns O:3.25ns )   --->   "%store_ln77 = store i8 %bot, i9 %line_buf_1_addr" [Documents/Masters/EMS/Lab/EMS_Lab_Module2_Solutions/DMS_1_and_2/sobel.cpp:77]   --->   Operation 68 'store' 'store_ln77' <Predicate = (!icmp_ln53 & !tmp)> <Delay = 3.25> <CoreInst = "RAM">   --->   Core 81 'RAM' <Latency = 1> <II = 1> <Delay = 3.25> <Storage> <Opcode : 'load' 'store'> <Ports = 2> <Width = 8> <Depth = 512> <RAM>
+ST_3 : Operation 69 [1/1] (0.00ns)   --->   "%store_ln68 = store i8 %bot, i8 %empty_16" [Documents/Masters/EMS/Lab/EMS_Lab_Module2_Solutions/DMS_1_and_2/sobel.cpp:68]   --->   Operation 69 'store' 'store_ln68' <Predicate = (!icmp_ln53 & !tmp)> <Delay = 0.00>
+ST_3 : Operation 70 [1/1] (0.00ns)   --->   "%store_ln67 = store i8 %mid, i8 %empty_15" [Documents/Masters/EMS/Lab/EMS_Lab_Module2_Solutions/DMS_1_and_2/sobel.cpp:67]   --->   Operation 70 'store' 'store_ln67' <Predicate = (!icmp_ln53 & !tmp)> <Delay = 0.00>
+ST_3 : Operation 71 [1/1] (0.00ns)   --->   "%store_ln66 = store i8 %top, i8 %empty_14" [Documents/Masters/EMS/Lab/EMS_Lab_Module2_Solutions/DMS_1_and_2/sobel.cpp:66]   --->   Operation 71 'store' 'store_ln66' <Predicate = (!icmp_ln53 & !tmp)> <Delay = 0.00>
+ST_3 : Operation 72 [1/1] (0.00ns)   --->   "%br_ln78 = br void %if.end67" [Documents/Masters/EMS/Lab/EMS_Lab_Module2_Solutions/DMS_1_and_2/sobel.cpp:78]   --->   Operation 72 'br' 'br_ln78' <Predicate = (!icmp_ln53 & !tmp)> <Delay = 0.00>
+ST_3 : Operation 73 [1/1] (0.00ns)   --->   "%p_load28 = load i8 %empty" [Documents/Masters/EMS/Lab/EMS_Lab_Module2_Solutions/DMS_1_and_2/sobel.cpp:89]   --->   Operation 73 'load' 'p_load28' <Predicate = (!icmp_ln53 & !icmp_ln81)> <Delay = 0.00>
+ST_3 : Operation 74 [1/1] (0.00ns)   --->   "%p_load27 = load i8 %empty_12" [Documents/Masters/EMS/Lab/EMS_Lab_Module2_Solutions/DMS_1_and_2/sobel.cpp:90]   --->   Operation 74 'load' 'p_load27' <Predicate = (!icmp_ln53 & !icmp_ln81)> <Delay = 0.00>
+ST_3 : Operation 75 [1/1] (0.00ns)   --->   "%p_load26 = load i8 %empty_13" [Documents/Masters/EMS/Lab/EMS_Lab_Module2_Solutions/DMS_1_and_2/sobel.cpp:91]   --->   Operation 75 'load' 'p_load26' <Predicate = (!icmp_ln53 & !icmp_ln81)> <Delay = 0.00>
+ST_3 : Operation 76 [1/1] (0.00ns)   --->   "%zext_ln89 = zext i8 %p_load28" [Documents/Masters/EMS/Lab/EMS_Lab_Module2_Solutions/DMS_1_and_2/sobel.cpp:89]   --->   Operation 76 'zext' 'zext_ln89' <Predicate = (!icmp_ln53 & !icmp_ln81)> <Delay = 0.00>
+ST_3 : Operation 77 [1/1] (0.00ns)   --->   "%zext_ln89_1 = zext i8 %p_load28" [Documents/Masters/EMS/Lab/EMS_Lab_Module2_Solutions/DMS_1_and_2/sobel.cpp:89]   --->   Operation 77 'zext' 'zext_ln89_1' <Predicate = (!icmp_ln53 & !icmp_ln81)> <Delay = 0.00>
+ST_3 : Operation 78 [1/1] (0.00ns)   --->   "%shl_ln90_1 = bitconcatenate i9 @_ssdm_op_BitConcatenate.i9.i8.i1, i8 %p_load27, i1 0" [Documents/Masters/EMS/Lab/EMS_Lab_Module2_Solutions/DMS_1_and_2/sobel.cpp:90]   --->   Operation 78 'bitconcatenate' 'shl_ln90_1' <Predicate = (!icmp_ln53 & !icmp_ln81)> <Delay = 0.00>
+ST_3 : Operation 79 [1/1] (0.00ns)   --->   "%zext_ln90_1 = zext i9 %shl_ln90_1" [Documents/Masters/EMS/Lab/EMS_Lab_Module2_Solutions/DMS_1_and_2/sobel.cpp:90]   --->   Operation 79 'zext' 'zext_ln90_1' <Predicate = (!icmp_ln53 & !icmp_ln81)> <Delay = 0.00>
+ST_3 : Operation 80 [1/1] (0.00ns)   --->   "%zext_ln91_1 = zext i8 %p_load26" [Documents/Masters/EMS/Lab/EMS_Lab_Module2_Solutions/DMS_1_and_2/sobel.cpp:91]   --->   Operation 80 'zext' 'zext_ln91_1' <Predicate = (!icmp_ln53 & !icmp_ln81)> <Delay = 0.00>
+ST_3 : Operation 81 [1/1] (0.00ns)   --->   "%zext_ln91_2 = zext i8 %p_load26" [Documents/Masters/EMS/Lab/EMS_Lab_Module2_Solutions/DMS_1_and_2/sobel.cpp:91]   --->   Operation 81 'zext' 'zext_ln91_2' <Predicate = (!icmp_ln53 & !icmp_ln81)> <Delay = 0.00>
+ST_3 : Operation 82 [1/1] (1.91ns)   --->   "%add_ln90_1 = add i9 %zext_ln91_2, i9 %zext_ln89_1" [Documents/Masters/EMS/Lab/EMS_Lab_Module2_Solutions/DMS_1_and_2/sobel.cpp:90]   --->   Operation 82 'add' 'add_ln90_1' <Predicate = (!icmp_ln53 & !icmp_ln81)> <Delay = 1.91> <CoreInst = "Adder">   --->   Core 1 'Adder' <Latency = 0> <II = 1> <Delay = 1.91> <FuncUnit> <Opcode : 'add' 'sub'> <InPorts = 2> <OutPorts = 1>
+ST_3 : Operation 83 [1/1] (0.00ns)   --->   "%zext_ln90_3 = zext i9 %add_ln90_1" [Documents/Masters/EMS/Lab/EMS_Lab_Module2_Solutions/DMS_1_and_2/sobel.cpp:90]   --->   Operation 83 'zext' 'zext_ln90_3' <Predicate = (!icmp_ln53 & !icmp_ln81)> <Delay = 0.00>
+ST_3 : Operation 84 [1/1] (1.82ns)   --->   "%add_ln90 = add i10 %zext_ln90_3, i10 %zext_ln90_1" [Documents/Masters/EMS/Lab/EMS_Lab_Module2_Solutions/DMS_1_and_2/sobel.cpp:90]   --->   Operation 84 'add' 'add_ln90' <Predicate = (!icmp_ln53 & !icmp_ln81)> <Delay = 1.82> <CoreInst = "Adder">   --->   Core 1 'Adder' <Latency = 0> <II = 1> <Delay = 1.82> <FuncUnit> <Opcode : 'add' 'sub'> <InPorts = 2> <OutPorts = 1>
+ST_3 : Operation 85 [1/1] (0.00ns)   --->   "%shl_ln1 = bitconcatenate i9 @_ssdm_op_BitConcatenate.i9.i8.i1, i8 %p_load24, i1 0" [Documents/Masters/EMS/Lab/EMS_Lab_Module2_Solutions/DMS_1_and_2/sobel.cpp:94]   --->   Operation 85 'bitconcatenate' 'shl_ln1' <Predicate = (!icmp_ln53 & !icmp_ln81)> <Delay = 0.00>
+ST_3 : Operation 86 [1/1] (0.00ns)   --->   "%zext_ln95 = zext i9 %shl_ln1" [Documents/Masters/EMS/Lab/EMS_Lab_Module2_Solutions/DMS_1_and_2/sobel.cpp:95]   --->   Operation 86 'zext' 'zext_ln95' <Predicate = (!icmp_ln53 & !icmp_ln81)> <Delay = 0.00>
+ST_3 : Operation 87 [1/1] (0.00ns)   --->   "%shl_ln2 = bitconcatenate i9 @_ssdm_op_BitConcatenate.i9.i8.i1, i8 %p_load, i1 0" [Documents/Masters/EMS/Lab/EMS_Lab_Module2_Solutions/DMS_1_and_2/sobel.cpp:95]   --->   Operation 87 'bitconcatenate' 'shl_ln2' <Predicate = (!icmp_ln53 & !icmp_ln81)> <Delay = 0.00>
+ST_3 : Operation 88 [1/1] (0.00ns)   --->   "%zext_ln94 = zext i9 %shl_ln2" [Documents/Masters/EMS/Lab/EMS_Lab_Module2_Solutions/DMS_1_and_2/sobel.cpp:94]   --->   Operation 88 'zext' 'zext_ln94' <Predicate = (!icmp_ln53 & !icmp_ln81)> <Delay = 0.00>
+ST_3 : Operation 89 [1/1] (1.82ns)   --->   "%add_ln94 = add i10 %zext_ln94, i10 %zext_ln91_1" [Documents/Masters/EMS/Lab/EMS_Lab_Module2_Solutions/DMS_1_and_2/sobel.cpp:94]   --->   Operation 89 'add' 'add_ln94' <Predicate = (!icmp_ln53 & !icmp_ln81)> <Delay = 1.82> <CoreInst = "Adder">   --->   Core 1 'Adder' <Latency = 0> <II = 1> <Delay = 1.82> <FuncUnit> <Opcode : 'add' 'sub'> <InPorts = 2> <OutPorts = 1>
+ST_3 : Operation 90 [1/1] (0.00ns)   --->   "%zext_ln94_1 = zext i10 %add_ln94" [Documents/Masters/EMS/Lab/EMS_Lab_Module2_Solutions/DMS_1_and_2/sobel.cpp:94]   --->   Operation 90 'zext' 'zext_ln94_1' <Predicate = (!icmp_ln53 & !icmp_ln81)> <Delay = 0.00>
+ST_3 : Operation 91 [1/1] (0.00ns) (grouped into TernaryAdder)   --->   "%sub_ln94 = sub i11 %zext_ln89, i11 %zext_ln94_1" [Documents/Masters/EMS/Lab/EMS_Lab_Module2_Solutions/DMS_1_and_2/sobel.cpp:94]   --->   Operation 91 'sub' 'sub_ln94' <Predicate = (!icmp_ln53 & !icmp_ln81)> <Delay = 0.00> <CoreInst = "TAddSub">   --->   Core 10 'TAddSub' <Latency = 0> <II = 1> <Delay = 1.87> <IPBlock> <Opcode : '' 'add' 'sub'> <InPorts = 3> <OutPorts = 1> <Sync> <CReg>
+ST_3 : Operation 92 [1/1] (3.75ns) (root node of TernaryAdder)   --->   "%add_ln95 = add i11 %sub_ln94, i11 %zext_ln95" [Documents/Masters/EMS/Lab/EMS_Lab_Module2_Solutions/DMS_1_and_2/sobel.cpp:95]   --->   Operation 92 'add' 'add_ln95' <Predicate = (!icmp_ln53 & !icmp_ln81)> <Delay = 3.75> <CoreInst = "TAddSub">   --->   Core 10 'TAddSub' <Latency = 0> <II = 1> <Delay = 1.87> <IPBlock> <Opcode : '' 'add' 'sub'> <InPorts = 3> <OutPorts = 1> <Sync> <CReg>
+ST_3 : Operation 93 [1/1] (0.00ns)   --->   "%store_ln95 = store i8 %p_load, i8 %empty_13" [Documents/Masters/EMS/Lab/EMS_Lab_Module2_Solutions/DMS_1_and_2/sobel.cpp:95]   --->   Operation 93 'store' 'store_ln95' <Predicate = (!icmp_ln53)> <Delay = 0.00>
+ST_3 : Operation 94 [1/1] (0.00ns)   --->   "%store_ln0 = store i8 %p_load22, i8 %empty_12"   --->   Operation 94 'store' 'store_ln0' <Predicate = (!icmp_ln53)> <Delay = 0.00>
+ST_3 : Operation 95 [1/1] (0.00ns)   --->   "%store_ln94 = store i8 %p_load24, i8 %empty" [Documents/Masters/EMS/Lab/EMS_Lab_Module2_Solutions/DMS_1_and_2/sobel.cpp:94]   --->   Operation 95 'store' 'store_ln94' <Predicate = (!icmp_ln53)> <Delay = 0.00>
+ST_3 : Operation 96 [1/1] (0.00ns)   --->   "%br_ln55 = br void %shift_r" [Documents/Masters/EMS/Lab/EMS_Lab_Module2_Solutions/DMS_1_and_2/sobel.cpp:55]   --->   Operation 96 'br' 'br_ln55' <Predicate = (!icmp_ln53)> <Delay = 0.00>
+
+State 4 <SV = 3> <Delay = 7.21>
+ST_4 : Operation 97 [1/1] (0.00ns)   --->   "%p_load25 = load i8 %empty_14" [Documents/Masters/EMS/Lab/EMS_Lab_Module2_Solutions/DMS_1_and_2/sobel.cpp:90]   --->   Operation 97 'load' 'p_load25' <Predicate = (!icmp_ln81)> <Delay = 0.00>
+ST_4 : Operation 98 [1/1] (0.00ns)   --->   "%p_load23 = load i8 %empty_15" [Documents/Masters/EMS/Lab/EMS_Lab_Module2_Solutions/DMS_1_and_2/sobel.cpp:90]   --->   Operation 98 'load' 'p_load23' <Predicate = (!icmp_ln81)> <Delay = 0.00>
+ST_4 : Operation 99 [1/1] (0.00ns)   --->   "%p_load21 = load i8 %empty_16" [Documents/Masters/EMS/Lab/EMS_Lab_Module2_Solutions/DMS_1_and_2/sobel.cpp:90]   --->   Operation 99 'load' 'p_load21' <Predicate = (!icmp_ln81)> <Delay = 0.00>
+ST_4 : Operation 100 [1/1] (0.00ns)   --->   "%zext_ln90 = zext i8 %p_load25" [Documents/Masters/EMS/Lab/EMS_Lab_Module2_Solutions/DMS_1_and_2/sobel.cpp:90]   --->   Operation 100 'zext' 'zext_ln90' <Predicate = (!icmp_ln81)> <Delay = 0.00>
+ST_4 : Operation 101 [1/1] (0.00ns)   --->   "%shl_ln = bitconcatenate i9 @_ssdm_op_BitConcatenate.i9.i8.i1, i8 %p_load23, i1 0" [Documents/Masters/EMS/Lab/EMS_Lab_Module2_Solutions/DMS_1_and_2/sobel.cpp:90]   --->   Operation 101 'bitconcatenate' 'shl_ln' <Predicate = (!icmp_ln81)> <Delay = 0.00>
+ST_4 : Operation 102 [1/1] (0.00ns)   --->   "%zext_ln91 = zext i9 %shl_ln" [Documents/Masters/EMS/Lab/EMS_Lab_Module2_Solutions/DMS_1_and_2/sobel.cpp:91]   --->   Operation 102 'zext' 'zext_ln91' <Predicate = (!icmp_ln81)> <Delay = 0.00>
+ST_4 : Operation 103 [1/1] (0.00ns)   --->   "%zext_ln90_2 = zext i8 %p_load21" [Documents/Masters/EMS/Lab/EMS_Lab_Module2_Solutions/DMS_1_and_2/sobel.cpp:90]   --->   Operation 103 'zext' 'zext_ln90_2' <Predicate = (!icmp_ln81)> <Delay = 0.00>
+ST_4 : Operation 104 [1/1] (0.00ns)   --->   "%zext_ln90_4 = zext i10 %add_ln90" [Documents/Masters/EMS/Lab/EMS_Lab_Module2_Solutions/DMS_1_and_2/sobel.cpp:90]   --->   Operation 104 'zext' 'zext_ln90_4' <Predicate = (!icmp_ln81)> <Delay = 0.00>
+ST_4 : Operation 105 [1/1] (1.73ns)   --->   "%sub_ln90 = sub i11 %zext_ln90_4, i11 %zext_ln90_2" [Documents/Masters/EMS/Lab/EMS_Lab_Module2_Solutions/DMS_1_and_2/sobel.cpp:90]   --->   Operation 105 'sub' 'sub_ln90' <Predicate = (!icmp_ln81)> <Delay = 1.73> <CoreInst = "Adder">   --->   Core 1 'Adder' <Latency = 0> <II = 1> <Delay = 1.73> <FuncUnit> <Opcode : 'add' 'sub'> <InPorts = 2> <OutPorts = 1>
+ST_4 : Operation 106 [1/1] (0.00ns) (grouped into TernaryAdder)   --->   "%sub_ln91 = sub i11 %sub_ln90, i11 %zext_ln90" [Documents/Masters/EMS/Lab/EMS_Lab_Module2_Solutions/DMS_1_and_2/sobel.cpp:91]   --->   Operation 106 'sub' 'sub_ln91' <Predicate = (!icmp_ln81)> <Delay = 0.00> <CoreInst = "TAddSub">   --->   Core 10 'TAddSub' <Latency = 0> <II = 1> <Delay = 1.87> <IPBlock> <Opcode : '' 'add' 'sub'> <InPorts = 3> <OutPorts = 1> <Sync> <CReg>
+ST_4 : Operation 107 [1/1] (3.75ns) (root node of TernaryAdder)   --->   "%gx = sub i11 %sub_ln91, i11 %zext_ln91" [Documents/Masters/EMS/Lab/EMS_Lab_Module2_Solutions/DMS_1_and_2/sobel.cpp:91]   --->   Operation 107 'sub' 'gx' <Predicate = (!icmp_ln81)> <Delay = 3.75> <CoreInst = "TAddSub">   --->   Core 10 'TAddSub' <Latency = 0> <II = 1> <Delay = 1.87> <IPBlock> <Opcode : '' 'add' 'sub'> <InPorts = 3> <OutPorts = 1> <Sync> <CReg>
+ST_4 : Operation 108 [1/1] (0.00ns)   --->   "%trunc_ln89 = trunc i11 %gx" [Documents/Masters/EMS/Lab/EMS_Lab_Module2_Solutions/DMS_1_and_2/sobel.cpp:89]   --->   Operation 108 'trunc' 'trunc_ln89' <Predicate = (!icmp_ln81)> <Delay = 0.00>
+ST_4 : Operation 109 [1/1] (0.00ns) (grouped into TernaryAdder)   --->   "%sub_ln95 = sub i11 %add_ln95, i11 %zext_ln90_2" [Documents/Masters/EMS/Lab/EMS_Lab_Module2_Solutions/DMS_1_and_2/sobel.cpp:95]   --->   Operation 109 'sub' 'sub_ln95' <Predicate = (!icmp_ln81)> <Delay = 0.00> <CoreInst = "TAddSub">   --->   Core 10 'TAddSub' <Latency = 0> <II = 1> <Delay = 1.87> <IPBlock> <Opcode : '' 'add' 'sub'> <InPorts = 3> <OutPorts = 1> <Sync> <CReg>
+ST_4 : Operation 110 [1/1] (3.75ns) (root node of TernaryAdder)   --->   "%gy = add i11 %sub_ln95, i11 %zext_ln90" [Documents/Masters/EMS/Lab/EMS_Lab_Module2_Solutions/DMS_1_and_2/sobel.cpp:95]   --->   Operation 110 'add' 'gy' <Predicate = (!icmp_ln81)> <Delay = 3.75> <CoreInst = "TAddSub">   --->   Core 10 'TAddSub' <Latency = 0> <II = 1> <Delay = 1.87> <IPBlock> <Opcode : '' 'add' 'sub'> <InPorts = 3> <OutPorts = 1> <Sync> <CReg>
+ST_4 : Operation 111 [1/1] (0.00ns)   --->   "%trunc_ln94 = trunc i11 %gy" [Documents/Masters/EMS/Lab/EMS_Lab_Module2_Solutions/DMS_1_and_2/sobel.cpp:94]   --->   Operation 111 'trunc' 'trunc_ln94' <Predicate = (!icmp_ln81)> <Delay = 0.00>
+ST_4 : Operation 112 [1/1] (0.00ns)   --->   "%tmp_1 = bitselect i1 @_ssdm_op_BitSelect.i1.i11.i32, i11 %gx, i32 10" [Documents/Masters/EMS/Lab/EMS_Lab_Module2_Solutions/DMS_1_and_2/sobel.cpp:97]   --->   Operation 112 'bitselect' 'tmp_1' <Predicate = (!icmp_ln81)> <Delay = 0.00>
+ST_4 : Operation 113 [1/1] (1.73ns)   --->   "%sub_ln97 = sub i10 0, i10 %trunc_ln89" [Documents/Masters/EMS/Lab/EMS_Lab_Module2_Solutions/DMS_1_and_2/sobel.cpp:97]   --->   Operation 113 'sub' 'sub_ln97' <Predicate = (!icmp_ln81)> <Delay = 1.73> <CoreInst = "Adder">   --->   Core 1 'Adder' <Latency = 0> <II = 1> <Delay = 1.73> <FuncUnit> <Opcode : 'add' 'sub'> <InPorts = 2> <OutPorts = 1>
+ST_4 : Operation 114 [1/1] (0.00ns)   --->   "%tmp_2 = bitselect i1 @_ssdm_op_BitSelect.i1.i11.i32, i11 %gy, i32 10" [Documents/Masters/EMS/Lab/EMS_Lab_Module2_Solutions/DMS_1_and_2/sobel.cpp:97]   --->   Operation 114 'bitselect' 'tmp_2' <Predicate = (!icmp_ln81)> <Delay = 0.00>
+ST_4 : Operation 115 [1/1] (1.73ns)   --->   "%sub_ln97_1 = sub i10 0, i10 %trunc_ln94" [Documents/Masters/EMS/Lab/EMS_Lab_Module2_Solutions/DMS_1_and_2/sobel.cpp:97]   --->   Operation 115 'sub' 'sub_ln97_1' <Predicate = (!icmp_ln81)> <Delay = 1.73> <CoreInst = "Adder">   --->   Core 1 'Adder' <Latency = 0> <II = 1> <Delay = 1.73> <FuncUnit> <Opcode : 'add' 'sub'> <InPorts = 2> <OutPorts = 1>
+ST_4 : Operation 116 [1/1] (0.68ns)   --->   "%select_ln97_1 = select i1 %tmp_2, i10 %sub_ln97_1, i10 %trunc_ln94" [Documents/Masters/EMS/Lab/EMS_Lab_Module2_Solutions/DMS_1_and_2/sobel.cpp:97]   --->   Operation 116 'select' 'select_ln97_1' <Predicate = (!icmp_ln81)> <Delay = 0.68> <CoreInst = "Sel">   --->   Core 73 'Sel' <Latency = 0> <II = 1> <Delay = 0.68> <FuncUnit> <Opcode : 'select'> <InPorts = 3> <OutPorts = 1>
+ST_4 : Operation 117 [1/1] (0.00ns)   --->   "%trunc_ln97_1 = trunc i10 %select_ln97_1" [Documents/Masters/EMS/Lab/EMS_Lab_Module2_Solutions/DMS_1_and_2/sobel.cpp:97]   --->   Operation 117 'trunc' 'trunc_ln97_1' <Predicate = (!icmp_ln81)> <Delay = 0.00>
+ST_4 : Operation 131 [1/1] (1.58ns)   --->   "%ret_ln0 = ret"   --->   Operation 131 'ret' 'ret_ln0' <Predicate = (icmp_ln53)> <Delay = 1.58>
+
+State 5 <SV = 4> <Delay = 6.88>
+ST_5 : Operation 118 [1/1] (0.00ns) (grouped into LUT with out node out_2)   --->   "%and_ln86 = and i1 %icmp_ln86, i1 %icmp_ln86_1" [Documents/Masters/EMS/Lab/EMS_Lab_Module2_Solutions/DMS_1_and_2/sobel.cpp:86]   --->   Operation 118 'and' 'and_ln86' <Predicate = (!icmp_ln81)> <Delay = 0.00> <CoreInst = "LogicGate">   --->   Core 74 'LogicGate' <Latency = 0> <II = 1> <Delay = 0.97> <FuncUnit> <Opcode : 'and' 'or' 'xor'> <InPorts = 2> <OutPorts = 1>
+ST_5 : Operation 119 [1/1] (0.68ns)   --->   "%select_ln97 = select i1 %tmp_1, i10 %sub_ln97, i10 %trunc_ln89" [Documents/Masters/EMS/Lab/EMS_Lab_Module2_Solutions/DMS_1_and_2/sobel.cpp:97]   --->   Operation 119 'select' 'select_ln97' <Predicate = (!icmp_ln81)> <Delay = 0.68> <CoreInst = "Sel">   --->   Core 73 'Sel' <Latency = 0> <II = 1> <Delay = 0.68> <FuncUnit> <Opcode : 'select'> <InPorts = 3> <OutPorts = 1>
+ST_5 : Operation 120 [1/1] (0.00ns)   --->   "%trunc_ln97 = trunc i10 %select_ln97" [Documents/Masters/EMS/Lab/EMS_Lab_Module2_Solutions/DMS_1_and_2/sobel.cpp:97]   --->   Operation 120 'trunc' 'trunc_ln97' <Predicate = (!icmp_ln81)> <Delay = 0.00>
+ST_5 : Operation 121 [1/1] (0.00ns)   --->   "%zext_ln97 = zext i10 %select_ln97" [Documents/Masters/EMS/Lab/EMS_Lab_Module2_Solutions/DMS_1_and_2/sobel.cpp:97]   --->   Operation 121 'zext' 'zext_ln97' <Predicate = (!icmp_ln81)> <Delay = 0.00>
+ST_5 : Operation 122 [1/1] (0.00ns)   --->   "%zext_ln97_1 = zext i10 %select_ln97_1" [Documents/Masters/EMS/Lab/EMS_Lab_Module2_Solutions/DMS_1_and_2/sobel.cpp:97]   --->   Operation 122 'zext' 'zext_ln97_1' <Predicate = (!icmp_ln81)> <Delay = 0.00>
+ST_5 : Operation 123 [1/1] (1.91ns)   --->   "%add_ln99 = add i8 %trunc_ln97, i8 %trunc_ln97_1" [Documents/Masters/EMS/Lab/EMS_Lab_Module2_Solutions/DMS_1_and_2/sobel.cpp:99]   --->   Operation 123 'add' 'add_ln99' <Predicate = (!icmp_ln81)> <Delay = 1.91> <CoreInst = "Adder">   --->   Core 1 'Adder' <Latency = 0> <II = 1> <Delay = 1.91> <FuncUnit> <Opcode : 'add' 'sub'> <InPorts = 2> <OutPorts = 1>
+ST_5 : Operation 124 [1/1] (1.73ns)   --->   "%g = add i11 %zext_ln97, i11 %zext_ln97_1" [Documents/Masters/EMS/Lab/EMS_Lab_Module2_Solutions/DMS_1_and_2/sobel.cpp:97]   --->   Operation 124 'add' 'g' <Predicate = (!icmp_ln81)> <Delay = 1.73> <CoreInst = "Adder">   --->   Core 1 'Adder' <Latency = 0> <II = 1> <Delay = 1.73> <FuncUnit> <Opcode : 'add' 'sub'> <InPorts = 2> <OutPorts = 1>
+ST_5 : Operation 125 [1/1] (0.00ns)   --->   "%tmp_3 = partselect i3 @_ssdm_op_PartSelect.i3.i11.i32.i32, i11 %g, i32 8, i32 10" [Documents/Masters/EMS/Lab/EMS_Lab_Module2_Solutions/DMS_1_and_2/sobel.cpp:98]   --->   Operation 125 'partselect' 'tmp_3' <Predicate = (!icmp_ln81)> <Delay = 0.00>
+ST_5 : Operation 126 [1/1] (1.65ns)   --->   "%icmp_ln98 = icmp_ne  i3 %tmp_3, i3 0" [Documents/Masters/EMS/Lab/EMS_Lab_Module2_Solutions/DMS_1_and_2/sobel.cpp:98]   --->   Operation 126 'icmp' 'icmp_ln98' <Predicate = (!icmp_ln81)> <Delay = 1.65> <CoreInst = "Cmp">   --->   Core 9 'Cmp' <Latency = 0> <II = 1> <Delay = 1.65> <FuncUnit> <Opcode : 'seteq' 'setne' 'setle' 'setge' 'setlt' 'setgt'> <InPorts = 2> <OutPorts = 1>
+ST_5 : Operation 127 [1/1] (0.00ns) (grouped into LUT with out node out_2)   --->   "%out = select i1 %icmp_ln98, i8 255, i8 %add_ln99" [Documents/Masters/EMS/Lab/EMS_Lab_Module2_Solutions/DMS_1_and_2/sobel.cpp:99]   --->   Operation 127 'select' 'out' <Predicate = (!icmp_ln81)> <Delay = 0.00> <CoreInst = "Sel">   --->   Core 73 'Sel' <Latency = 0> <II = 1> <Delay = 1.24> <FuncUnit> <Opcode : 'select'> <InPorts = 3> <OutPorts = 1>
+ST_5 : Operation 128 [1/1] (1.24ns) (out node of the LUT)   --->   "%out_2 = select i1 %and_ln86, i8 %out, i8 0" [Documents/Masters/EMS/Lab/EMS_Lab_Module2_Solutions/DMS_1_and_2/sobel.cpp:86]   --->   Operation 128 'select' 'out_2' <Predicate = (!icmp_ln81)> <Delay = 1.24> <CoreInst = "Sel">   --->   Core 73 'Sel' <Latency = 0> <II = 1> <Delay = 1.24> <FuncUnit> <Opcode : 'select'> <InPorts = 3> <OutPorts = 1>
+ST_5 : Operation 129 [1/1] (1.57ns)   --->   "%write_ln17 = write void @_ssdm_op_Write.axis.volatile.i8P0A.i1P0A.i1P0A.i1P0A.i1P0A.i1P0A.i1P0A, i8 %stream_out_V_data_V, i1 %stream_out_V_keep_V, i1 %stream_out_V_strb_V, i1 %stream_out_V_user_V, i1 %stream_out_V_last_V, i1 %stream_out_V_id_V, i1 %stream_out_V_dest_V, i8 %out_2, i1 1, i1 1, i1 0, i1 0, i1 0, i1 0" [Documents/Masters/EMS/Lab/EMS_Lab_Module2_Solutions/DMS_1_and_2/sobel.cpp:17->Documents/Masters/EMS/Lab/EMS_Lab_Module2_Solutions/DMS_1_and_2/sobel.cpp:103]   --->   Operation 129 'write' 'write_ln17' <Predicate = (!icmp_ln81)> <Delay = 1.57> <CoreInst = "regslice">   --->   Core 135 'regslice' <Latency = 0> <II = 1> <Delay = 2.22> <Adapter> <Opcode : 'read' 'write'>
+ST_5 : Operation 130 [1/1] (0.00ns)   --->   "%br_ln104 = br void %for.inc137" [Documents/Masters/EMS/Lab/EMS_Lab_Module2_Solutions/DMS_1_and_2/sobel.cpp:104]   --->   Operation 130 'br' 'br_ln104' <Predicate = (!icmp_ln81)> <Delay = 0.00>
+
+
+============================================================
++ Verbose Summary: Timing violations
+============================================================
+Target clock period: 10.000ns, clock uncertainty: 2.700ns.
+
+ <State 1>: 5.312ns
+The critical path consists of the following:
+	'store' operation 0 bit ('store_ln0') of constant 0 on local variable 'indvar_flatten13' [41]  (1.588 ns)
+	'load' operation 18 bit ('indvar_flatten13_load', Documents/Masters/EMS/Lab/EMS_Lab_Module2_Solutions/DMS_1_and_2/sobel.cpp:53) on local variable 'indvar_flatten13' [45]  (0.000 ns)
+	'icmp' operation 1 bit ('icmp_ln53', Documents/Masters/EMS/Lab/EMS_Lab_Module2_Solutions/DMS_1_and_2/sobel.cpp:53) [49]  (2.136 ns)
+	'store' operation 0 bit ('store_ln53', Documents/Masters/EMS/Lab/EMS_Lab_Module2_Solutions/DMS_1_and_2/sobel.cpp:53) of variable 'add_ln53', Documents/Masters/EMS/Lab/EMS_Lab_Module2_Solutions/DMS_1_and_2/sobel.cpp:53 on local variable 'indvar_flatten13' [138]  (1.588 ns)
+
+ <State 2>: 5.880ns
+The critical path consists of the following:
+	'load' operation 10 bit ('x_load', Documents/Masters/EMS/Lab/EMS_Lab_Module2_Solutions/DMS_1_and_2/sobel.cpp:55) on local variable 'x', Documents/Masters/EMS/Lab/EMS_Lab_Module2_Solutions/DMS_1_and_2/sobel.cpp:55 [53]  (0.000 ns)
+	'icmp' operation 1 bit ('icmp_ln55', Documents/Masters/EMS/Lab/EMS_Lab_Module2_Solutions/DMS_1_and_2/sobel.cpp:55) [56]  (1.731 ns)
+	'select' operation 10 bit ('select_ln53', Documents/Masters/EMS/Lab/EMS_Lab_Module2_Solutions/DMS_1_and_2/sobel.cpp:53) [57]  (0.687 ns)
+	'add' operation 10 bit ('add_ln83', Documents/Masters/EMS/Lab/EMS_Lab_Module2_Solutions/DMS_1_and_2/sobel.cpp:83) [85]  (1.731 ns)
+	'icmp' operation 1 bit ('icmp_ln86', Documents/Masters/EMS/Lab/EMS_Lab_Module2_Solutions/DMS_1_and_2/sobel.cpp:86) [86]  (1.731 ns)
+
+ <State 3>: 6.508ns
+The critical path consists of the following:
+	'load' operation 8 bit ('mid', Documents/Masters/EMS/Lab/EMS_Lab_Module2_Solutions/DMS_1_and_2/sobel.cpp:67) on array 'line_buf_1' [66]  (3.254 ns)
+	'store' operation 0 bit ('store_ln76', Documents/Masters/EMS/Lab/EMS_Lab_Module2_Solutions/DMS_1_and_2/sobel.cpp:76) of variable 'mid', Documents/Masters/EMS/Lab/EMS_Lab_Module2_Solutions/DMS_1_and_2/sobel.cpp:67 on array 'line_buf' [69]  (3.254 ns)
+
+ <State 4>: 7.219ns
+The critical path consists of the following:
+	'load' operation 8 bit ('p_load21', Documents/Masters/EMS/Lab/EMS_Lab_Module2_Solutions/DMS_1_and_2/sobel.cpp:90) on local variable 'empty_16' [84]  (0.000 ns)
+	'sub' operation 11 bit ('sub_ln90', Documents/Masters/EMS/Lab/EMS_Lab_Module2_Solutions/DMS_1_and_2/sobel.cpp:90) [103]  (1.731 ns)
+	'sub' operation 11 bit ('sub_ln91', Documents/Masters/EMS/Lab/EMS_Lab_Module2_Solutions/DMS_1_and_2/sobel.cpp:91) [104]  (0.000 ns)
+	'sub' operation 11 bit ('gx', Documents/Masters/EMS/Lab/EMS_Lab_Module2_Solutions/DMS_1_and_2/sobel.cpp:91) [105]  (3.757 ns)
+	'sub' operation 10 bit ('sub_ln97', Documents/Masters/EMS/Lab/EMS_Lab_Module2_Solutions/DMS_1_and_2/sobel.cpp:97) [119]  (1.731 ns)
+
+ <State 5>: 6.889ns
+The critical path consists of the following:
+	'select' operation 10 bit ('select_ln97', Documents/Masters/EMS/Lab/EMS_Lab_Module2_Solutions/DMS_1_and_2/sobel.cpp:97) [120]  (0.687 ns)
+	'add' operation 11 bit ('g', Documents/Masters/EMS/Lab/EMS_Lab_Module2_Solutions/DMS_1_and_2/sobel.cpp:97) [129]  (1.731 ns)
+	'icmp' operation 1 bit ('icmp_ln98', Documents/Masters/EMS/Lab/EMS_Lab_Module2_Solutions/DMS_1_and_2/sobel.cpp:98) [131]  (1.650 ns)
+	'select' operation 8 bit ('out', Documents/Masters/EMS/Lab/EMS_Lab_Module2_Solutions/DMS_1_and_2/sobel.cpp:99) [132]  (0.000 ns)
+	'select' operation 8 bit ('out', Documents/Masters/EMS/Lab/EMS_Lab_Module2_Solutions/DMS_1_and_2/sobel.cpp:86) [133]  (1.248 ns)
+	axis write operation ('write_ln17', Documents/Masters/EMS/Lab/EMS_Lab_Module2_Solutions/DMS_1_and_2/sobel.cpp:17->Documents/Masters/EMS/Lab/EMS_Lab_Module2_Solutions/DMS_1_and_2/sobel.cpp:103) on port 'stream_out_V_data_V' (Documents/Masters/EMS/Lab/EMS_Lab_Module2_Solutions/DMS_1_and_2/sobel.cpp:17->Documents/Masters/EMS/Lab/EMS_Lab_Module2_Solutions/DMS_1_and_2/sobel.cpp:103) [134]  (1.573 ns)
+
+
+============================================================
++ Verbose Summary: Binding
+============================================================
+N/A
+* FSMD analyzer results:
+  - Output states:
+ - Input state : 
+  - Chain level:
+	State 1
+	State 2
+	State 3
+	State 4
+	State 5
+
+
+============================================================
++ Verbose Summary: Datapath Resource usage 
+============================================================
+N/A

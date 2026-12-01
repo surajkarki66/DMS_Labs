@@ -1,0 +1,23 @@
+[
+  {
+    "functionLabel": "",
+    "functionName": "sobel",
+    "id": 0,
+    "ifcond": "",
+    "insert_position": "",
+    "label": "",
+    "pragma": {
+      "name": "TOP",
+      "option": [
+        {
+          "name": "name",
+          "value": "sobel"
+        }
+      ]
+    },
+    "slx": false,
+    "sourceFile": "/home/hsbi/sobel_filter_lena_optimized/sobel_lena_optimized/csynth.tcl",
+    "sourceLine": 18,
+    "success": true
+  }
+]

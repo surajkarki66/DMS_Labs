@@ -29,57 +29,57 @@
 		<link>
 			<name>source</name>
 			<type>2</type>
-			<location>/home/hsbi/Documents/Masters/EMS/DMS_4/sobel_baseline/.apc/.src</location>
+			<location>/home/hsbi/Documents/Masters/DMS_Labs/EMS_Lab_Module2_Solutions/DMS_1_and_2/sobel_baseline/.apc/.src</location>
 		</link>
 		<link>
 			<name>testbench</name>
 			<type>2</type>
-			<location>/home/hsbi/Documents/Masters/EMS/DMS_4/sobel_baseline/.apc/.tb</location>
+			<location>/home/hsbi/Documents/Masters/DMS_Labs/EMS_Lab_Module2_Solutions/DMS_1_and_2/sobel_baseline/.apc/.tb</location>
 		</link>
 		<link>
 			<name>sol1/constraints</name>
 			<type>2</type>
-			<location>/home/hsbi/Documents/Masters/EMS/DMS_4/sobel_baseline/sol1/.tcls</location>
+			<location>/home/hsbi/Documents/Masters/DMS_Labs/EMS_Lab_Module2_Solutions/DMS_1_and_2/sobel_baseline/sol1/.tcls</location>
 		</link>
 		<link>
 			<name>source/sobel.cpp</name>
 			<type>1</type>
-			<location>/home/hsbi/Documents/Masters/EMS/DMS_4/sobel.cpp</location>
+			<location>/home/hsbi/Documents/Masters/DMS_Labs/EMS_Lab_Module2_Solutions/DMS_1_and_2/sobel.cpp</location>
 		</link>
 		<link>
 			<name>source/sobel.h</name>
 			<type>1</type>
-			<location>/home/hsbi/Documents/Masters/EMS/DMS_4/sobel.h</location>
+			<location>/home/hsbi/Documents/Masters/DMS_Labs/EMS_Lab_Module2_Solutions/DMS_1_and_2/sobel.h</location>
 		</link>
 		<link>
 			<name>testbench/golden.pgm</name>
 			<type>1</type>
-			<location>/home/hsbi/Documents/Masters/EMS/DMS_4/golden.pgm</location>
+			<location>/home/hsbi/Documents/Masters/DMS_Labs/EMS_Lab_Module2_Solutions/DMS_1_and_2/golden.pgm</location>
 		</link>
 		<link>
 			<name>testbench/lenna.pgm</name>
 			<type>1</type>
-			<location>/home/hsbi/Documents/Masters/EMS/DMS_4/lenna.pgm</location>
+			<location>/home/hsbi/Documents/Masters/DMS_Labs/EMS_Lab_Module2_Solutions/DMS_1_and_2/lenna.pgm</location>
 		</link>
 		<link>
 			<name>testbench/sobel_tb.cpp</name>
 			<type>1</type>
-			<location>/home/hsbi/Documents/Masters/EMS/DMS_4/sobel_tb.cpp</location>
+			<location>/home/hsbi/Documents/Masters/DMS_Labs/EMS_Lab_Module2_Solutions/DMS_1_and_2/sobel_tb.cpp</location>
 		</link>
 		<link>
 			<name>sol1/constraints/.xml.directive</name>
 			<type>1</type>
-			<location>/home/hsbi/Documents/Masters/EMS/DMS_4/sobel_baseline/sol1/sol1.directive</location>
+			<location>/home/hsbi/Documents/Masters/DMS_Labs/EMS_Lab_Module2_Solutions/DMS_1_and_2/sobel_baseline/sol1/sol1.directive</location>
 		</link>
 		<link>
 			<name>sol1/constraints/directives.tcl</name>
 			<type>1</type>
-			<location>/home/hsbi/Documents/Masters/EMS/DMS_4/sobel_baseline/sol1/directives.tcl</location>
+			<location>/home/hsbi/Documents/Masters/DMS_Labs/EMS_Lab_Module2_Solutions/DMS_1_and_2/sobel_baseline/sol1/directives.tcl</location>
 		</link>
 		<link>
 			<name>sol1/constraints/script.tcl</name>
 			<type>1</type>
-			<location>/home/hsbi/Documents/Masters/EMS/DMS_4/sobel_baseline/sol1/script.tcl</location>
+			<location>/home/hsbi/Documents/Masters/DMS_Labs/EMS_Lab_Module2_Solutions/DMS_1_and_2/sobel_baseline/sol1/script.tcl</location>
 		</link>
 	</linkedResources>
 </projectDescription>

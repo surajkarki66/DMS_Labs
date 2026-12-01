@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<vivadoHLSLog:LogRoot xmlns:vivadoHLSLog="www.xilinx.com/vivadoHLSLog">
+  <errorLogs>
+    <logs>
+      <synLog/>
+      <simLog/>
+      <mgLog/>
+      <packageLog/>
+      <csimLog/>
+    </logs>
+  </errorLogs>
+  <warningLogs>
+    <logs>
+      <synLog>
+        <logs message="WARNING: [RTGEN 206-101] Design contains AXI ports. Reset is fixed to synchronous and active low." projectName="sobel_filter_lena_optimized" solutionName="sobel_lena_optimized" date="2026-12-01T23:04:08.602+0100" type="Warning"/>
+        <logs message="WARNING: [HLS 200-2053] The vitis_hls executable is deprecated. Consider using vitis-run --mode hls --tcl&#xA;Sourcing Tcl script '/home/hsbi/sobel_filter_lena_optimized/sobel_lena_optimized/csynth.tcl'" projectName="sobel_filter_lena_optimized" solutionName="sobel_lena_optimized" date="2026-12-01T23:03:54.117+0100" type="Warning"/>
+      </synLog>
+      <simLog/>
+      <mgLog/>
+      <packageLog>
+        <logs message="WARNING: /tools/Xilinx/Vivado/2024.2/tps/lnx64/jre11.0.16_1 does not exist.&#xA;&#xA;&#xA;****** Vivado v2024.2 (64-bit)&#xA;  **** SW Build 5239630 on Fri Nov 08 22:34:34 MST 2024&#xA;  **** IP Build 5239520 on Sun Nov 10 16:12:51 MST 2024&#xA;  **** SharedData Build 5239561 on Fri Nov 08 14:39:27 MST 2024&#xA;  **** Start of session at: Tue Dec  1 23:19:48 2026&#xA;    ** Copyright 1986-2022 Xilinx, Inc. All Rights Reserved.&#xA;    ** Copyright 2022-2024 Advanced Micro Devices, Inc. All Rights Reserved.&#xA;&#xA;&#xA;source run_ippack.tcl -notrace" projectName="sobel_filter_lena_optimized" solutionName="sobel_lena_optimized" date="2026-12-01T23:19:52.903+0100" type="Warning"/>
+        <logs message="WARNING: [HLS 200-2053] The vitis_hls executable is deprecated. Consider using vitis-run --mode hls --tcl&#xA;Sourcing Tcl script '/home/hsbi/sobel_filter_lena_optimized/sobel_lena_optimized/export.tcl'" projectName="sobel_filter_lena_optimized" solutionName="sobel_lena_optimized" date="2026-12-01T23:19:44.068+0100" type="Warning"/>
+      </packageLog>
+      <csimLog/>
+    </logs>
+  </warningLogs>
+</vivadoHLSLog:LogRoot>

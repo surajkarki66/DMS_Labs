@@ -15,6 +15,7 @@ open_solution "sol1" -flow_target vivado
 set_part {xc7z020-clg400-1}
 create_clock -period 10 -name default
 config_compile -pipeline_loops 0
+config_export -format ip_catalog -rtl verilog
 source "./sobel_baseline/sol1/directives.tcl"
 csim_design
 csynth_design

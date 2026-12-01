@@ -1,0 +1,40 @@
+---
+MainSourceFile:  /home/hsbi/sobel_filter_lena_optimized/sobel_lena_optimized/.autopilot/db/sobel.pp.0.cpp
+Diagnostics:     
+  - DiagnosticName:  xilinx-label-all-loops
+    Message:         'Added loop label VITIS_LOOP_676_1:  '
+    FileOffset:      676
+    FilePath:        /tools/Xilinx/Vitis/2024.2/common/technology/autopilot/etc/ap_int_ref.h
+    Replacements:    
+      - FilePath:        /home/hsbi/sobel_filter_lena_optimized/sobel_lena_optimized/.autopilot/db/sobel.pp.0.cpp
+        Offset:          284273
+        Length:          0
+        ReplacementText: 'VITIS_LOOP_676_1: '
+  - DiagnosticName:  xilinx-label-all-loops
+    Message:         'Added loop label VITIS_LOOP_690_1:  '
+    FileOffset:      690
+    FilePath:        /tools/Xilinx/Vitis/2024.2/common/technology/autopilot/etc/ap_int_ref.h
+    Replacements:    
+      - FilePath:        /home/hsbi/sobel_filter_lena_optimized/sobel_lena_optimized/.autopilot/db/sobel.pp.0.cpp
+        Offset:          284739
+        Length:          0
+        ReplacementText: 'VITIS_LOOP_690_1: '
+  - DiagnosticName:  xilinx-label-all-loops
+    Message:         'Added loop label VITIS_LOOP_704_1:  '
+    FileOffset:      704
+    FilePath:        /tools/Xilinx/Vitis/2024.2/common/technology/autopilot/etc/ap_int_ref.h
+    Replacements:    
+      - FilePath:        /home/hsbi/sobel_filter_lena_optimized/sobel_lena_optimized/.autopilot/db/sobel.pp.0.cpp
+        Offset:          285206
+        Length:          0
+        ReplacementText: 'VITIS_LOOP_704_1: '
+  - DiagnosticName:  xilinx-label-all-loops
+    Message:         'Added loop label VITIS_LOOP_1248_1:  '
+    FileOffset:      1248
+    FilePath:        /tools/Xilinx/Vitis/2024.2/common/technology/autopilot/etc/ap_fixed_base.h
+    Replacements:    
+      - FilePath:        /home/hsbi/sobel_filter_lena_optimized/sobel_lena_optimized/.autopilot/db/sobel.pp.0.cpp
+        Offset:          568669
+        Length:          0
+        ReplacementText: 'VITIS_LOOP_1248_1: '
+...

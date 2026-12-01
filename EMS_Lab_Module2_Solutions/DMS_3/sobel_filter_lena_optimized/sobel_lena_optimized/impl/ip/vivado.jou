@@ -1,0 +1,24 @@
+#-----------------------------------------------------------
+# Vivado v2024.2 (64-bit)
+# SW Build 5239630 on Fri Nov 08 22:34:34 MST 2024
+# IP Build 5239520 on Sun Nov 10 16:12:51 MST 2024
+# SharedData Build 5239561 on Fri Nov 08 14:39:27 MST 2024
+# Start of session at: Tue Dec  1 23:19:48 2026
+# Process ID         : 34595
+# Current directory  : /home/hsbi/sobel_filter_lena_optimized/sobel_lena_optimized/impl/ip
+# Command line       : vivado -notrace -mode batch -source run_ippack.tcl
+# Log file           : /home/hsbi/sobel_filter_lena_optimized/sobel_lena_optimized/impl/ip/vivado.log
+# Journal file       : /home/hsbi/sobel_filter_lena_optimized/sobel_lena_optimized/impl/ip/vivado.jou
+# Running On         : hsbi-Precision-5480
+# Platform           : Ubuntu
+# Operating System   : Ubuntu 24.04.5 LTS
+# Processor Detail   : 13th Gen Intel(R) Core(TM) i7-13800H
+# CPU Frequency      : 575.056 MHz
+# CPU Physical cores : 14
+# CPU Logical cores  : 20
+# Host memory        : 33204 MB
+# Swap memory        : 8589 MB
+# Total Virtual      : 41794 MB
+# Available Virtual  : 27570 MB
+#-----------------------------------------------------------
+source run_ippack.tcl -notrace

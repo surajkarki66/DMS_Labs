@@ -1,0 +1,65 @@
+{
+    "0": {
+        "name": "sobel",
+        "file": "sobel.cpp",
+        "fileloc": "20",
+        "instructions": "26",
+        "total_instructions": "225",
+        "calls": "2 3 1",
+        "basicblocks": "1"
+    },
+    "1": {
+        "name": "sobel_Pipeline_last_row",
+        "file": "Documents\/Masters\/EMS\/Lab\/EMS_Lab_Module2_Solutions\/DMS_1_and_2\/sobel.cpp",
+        "fileloc": "109",
+        "instructions": "23",
+        "total_instructions": "23",
+        "calls": "",
+        "basicblocks": "4",
+        "loads": {
+            "L": "1"
+        },
+        "stores": {
+            "L": "2"
+        },
+        "loops": {
+            "L": "1"
+        }
+    },
+    "2": {
+        "name": "sobel_Pipeline_init_y_init_x",
+        "file": "Documents\/Masters\/EMS\/Lab\/EMS_Lab_Module2_Solutions\/DMS_1_and_2\/sobel.cpp",
+        "fileloc": "39",
+        "instructions": "54",
+        "total_instructions": "54",
+        "calls": "",
+        "basicblocks": "7",
+        "loads": {
+            "L": "3"
+        },
+        "stores": {
+            "L": "8"
+        },
+        "loops": {
+            "L": "1"
+        }
+    },
+    "3": {
+        "name": "sobel_Pipeline_row_loop_col_loop",
+        "file": "Documents\/Masters\/EMS\/Lab\/EMS_Lab_Module2_Solutions\/DMS_1_and_2\/sobel.cpp",
+        "fileloc": "53",
+        "instructions": "122",
+        "total_instructions": "122",
+        "calls": "",
+        "basicblocks": "8",
+        "loads": {
+            "L": "13"
+        },
+        "stores": {
+            "L": "12"
+        },
+        "loops": {
+            "L": "1"
+        }
+    }
+}
