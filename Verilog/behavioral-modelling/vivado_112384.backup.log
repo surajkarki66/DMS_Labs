@@ -1,0 +1,162 @@
+#-----------------------------------------------------------
+# Vivado v2024.2 (64-bit)
+# SW Build 5239630 on Fri Nov 08 22:34:34 MST 2024
+# IP Build 5239520 on Sun Nov 10 16:12:51 MST 2024
+# SharedData Build 5239561 on Fri Nov 08 14:39:27 MST 2024
+# Start of session at: Mon Dec 14 15:35:48 2026
+# Process ID         : 112384
+# Current directory  : /home/hsbi/Documents/Masters/DMS_Labs/Verilog/behavioral-modelling
+# Command line       : vivado
+# Log file           : /home/hsbi/Documents/Masters/DMS_Labs/Verilog/behavioral-modelling/vivado.log
+# Journal file       : /home/hsbi/Documents/Masters/DMS_Labs/Verilog/behavioral-modelling/vivado.jou
+# Running On         : hsbi-Precision-5480
+# Platform           : Ubuntu
+# Operating System   : Ubuntu 24.04.5 LTS
+# Processor Detail   : 13th Gen Intel(R) Core(TM) i7-13800H
+# CPU Frequency      : 1002.862 MHz
+# CPU Physical cores : 14
+# CPU Logical cores  : 20
+# Host memory        : 33204 MB
+# Swap memory        : 8589 MB
+# Total Virtual      : 41794 MB
+# Available Virtual  : 33475 MB
+#-----------------------------------------------------------
+start_gui
+create_project half_adder /home/hsbi/Documents/Masters/DMS_Labs/Verilog/behavioral-modelling/half_adder -part xc7k70tfbv676-1
+INFO: [IP_Flow 19-234] Refreshing IP repositories
+INFO: [IP_Flow 19-1704] No user IP repositories specified
+INFO: [IP_Flow 19-2313] Loaded Vivado IP repository '/tools/Xilinx/Vivado/2024.2/data/ip'.
+file mkdir /home/hsbi/Documents/Masters/DMS_Labs/Verilog/behavioral-modelling/half_adder/half_adder.srcs/sources_1/new
+close [ open /home/hsbi/Documents/Masters/DMS_Labs/Verilog/behavioral-modelling/half_adder/half_adder.srcs/sources_1/new/half_adder.v w ]
+add_files /home/hsbi/Documents/Masters/DMS_Labs/Verilog/behavioral-modelling/half_adder/half_adder.srcs/sources_1/new/half_adder.v
+update_compile_order -fileset sources_1
+update_compile_order -fileset sources_1
+update_compile_order -fileset sources_1
+file mkdir /home/hsbi/Documents/Masters/DMS_Labs/Verilog/behavioral-modelling/half_adder/half_adder.srcs/sim_1/new
+set_property SOURCE_SET sources_1 [get_filesets sim_1]
+close [ open /home/hsbi/Documents/Masters/DMS_Labs/Verilog/behavioral-modelling/half_adder/half_adder.srcs/sim_1/new/tb_half_adder.v w ]
+add_files -fileset sim_1 /home/hsbi/Documents/Masters/DMS_Labs/Verilog/behavioral-modelling/half_adder/half_adder.srcs/sim_1/new/tb_half_adder.v
+update_compile_order -fileset sim_1
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [/home/hsbi/Documents/Masters/DMS_Labs/Verilog/behavioral-modelling/half_adder/half_adder.srcs/sources_1/new/half_adder.v:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [/home/hsbi/Documents/Masters/DMS_Labs/Verilog/behavioral-modelling/half_adder/half_adder.srcs/sim_1/new/tb_half_adder.v:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [/home/hsbi/Documents/Masters/DMS_Labs/Verilog/behavioral-modelling/half_adder/half_adder.srcs/sources_1/new/half_adder.v:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [/home/hsbi/Documents/Masters/DMS_Labs/Verilog/behavioral-modelling/half_adder/half_adder.srcs/sources_1/new/half_adder.v:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [/home/hsbi/Documents/Masters/DMS_Labs/Verilog/behavioral-modelling/half_adder/half_adder.srcs/sources_1/new/half_adder.v:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [/home/hsbi/Documents/Masters/DMS_Labs/Verilog/behavioral-modelling/half_adder/half_adder.srcs/sim_1/new/tb_half_adder.v:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [/home/hsbi/Documents/Masters/DMS_Labs/Verilog/behavioral-modelling/half_adder/half_adder.srcs/sim_1/new/tb_half_adder.v:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [/home/hsbi/Documents/Masters/DMS_Labs/Verilog/behavioral-modelling/half_adder/half_adder.srcs/sim_1/new/tb_half_adder.v:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [/home/hsbi/Documents/Masters/DMS_Labs/Verilog/behavioral-modelling/half_adder/half_adder.srcs/sources_1/new/half_adder.v:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [/home/hsbi/Documents/Masters/DMS_Labs/Verilog/behavioral-modelling/half_adder/half_adder.srcs/sim_1/new/tb_half_adder.v:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [/home/hsbi/Documents/Masters/DMS_Labs/Verilog/behavioral-modelling/half_adder/half_adder.srcs/sim_1/new/tb_half_adder.v:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [/home/hsbi/Documents/Masters/DMS_Labs/Verilog/behavioral-modelling/half_adder/half_adder.srcs/sim_1/new/tb_half_adder.v:]
+update_compile_order -fileset sim_1
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [/home/hsbi/Documents/Masters/DMS_Labs/Verilog/behavioral-modelling/half_adder/half_adder.srcs/sources_1/new/half_adder.v:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [/home/hsbi/Documents/Masters/DMS_Labs/Verilog/behavioral-modelling/half_adder/half_adder.srcs/sim_1/new/tb_half_adder.v:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [/home/hsbi/Documents/Masters/DMS_Labs/Verilog/behavioral-modelling/half_adder/half_adder.srcs/sim_1/new/tb_half_adder.v:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [/home/hsbi/Documents/Masters/DMS_Labs/Verilog/behavioral-modelling/half_adder/half_adder.srcs/sim_1/new/tb_half_adder.v:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [/home/hsbi/Documents/Masters/DMS_Labs/Verilog/behavioral-modelling/half_adder/half_adder.srcs/sources_1/new/half_adder.v:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [/home/hsbi/Documents/Masters/DMS_Labs/Verilog/behavioral-modelling/half_adder/half_adder.srcs/sim_1/new/tb_half_adder.v:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [/home/hsbi/Documents/Masters/DMS_Labs/Verilog/behavioral-modelling/half_adder/half_adder.srcs/sim_1/new/tb_half_adder.v:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [/home/hsbi/Documents/Masters/DMS_Labs/Verilog/behavioral-modelling/half_adder/half_adder.srcs/sim_1/new/tb_half_adder.v:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [/home/hsbi/Documents/Masters/DMS_Labs/Verilog/behavioral-modelling/half_adder/half_adder.srcs/sources_1/new/half_adder.v:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [/home/hsbi/Documents/Masters/DMS_Labs/Verilog/behavioral-modelling/half_adder/half_adder.srcs/sim_1/new/tb_half_adder.v:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [/home/hsbi/Documents/Masters/DMS_Labs/Verilog/behavioral-modelling/half_adder/half_adder.srcs/sources_1/new/half_adder.v:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [/home/hsbi/Documents/Masters/DMS_Labs/Verilog/behavioral-modelling/half_adder/half_adder.srcs/sources_1/new/half_adder.v:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [/home/hsbi/Documents/Masters/DMS_Labs/Verilog/behavioral-modelling/half_adder/half_adder.srcs/sources_1/new/half_adder.v:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [/home/hsbi/Documents/Masters/DMS_Labs/Verilog/behavioral-modelling/half_adder/half_adder.srcs/sim_1/new/tb_half_adder.v:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [/home/hsbi/Documents/Masters/DMS_Labs/Verilog/behavioral-modelling/half_adder/half_adder.srcs/sim_1/new/tb_half_adder.v:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [/home/hsbi/Documents/Masters/DMS_Labs/Verilog/behavioral-modelling/half_adder/half_adder.srcs/sim_1/new/tb_half_adder.v:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [/home/hsbi/Documents/Masters/DMS_Labs/Verilog/behavioral-modelling/half_adder/half_adder.srcs/sources_1/new/half_adder.v:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [/home/hsbi/Documents/Masters/DMS_Labs/Verilog/behavioral-modelling/half_adder/half_adder.srcs/sim_1/new/tb_half_adder.v:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [/home/hsbi/Documents/Masters/DMS_Labs/Verilog/behavioral-modelling/half_adder/half_adder.srcs/sim_1/new/tb_half_adder.v:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [/home/hsbi/Documents/Masters/DMS_Labs/Verilog/behavioral-modelling/half_adder/half_adder.srcs/sim_1/new/tb_half_adder.v:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [/home/hsbi/Documents/Masters/DMS_Labs/Verilog/behavioral-modelling/half_adder/half_adder.srcs/sources_1/new/half_adder.v:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [/home/hsbi/Documents/Masters/DMS_Labs/Verilog/behavioral-modelling/half_adder/half_adder.srcs/sim_1/new/tb_half_adder.v:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [/home/hsbi/Documents/Masters/DMS_Labs/Verilog/behavioral-modelling/half_adder/half_adder.srcs/sim_1/new/tb_half_adder.v:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [/home/hsbi/Documents/Masters/DMS_Labs/Verilog/behavioral-modelling/half_adder/half_adder.srcs/sim_1/new/tb_half_adder.v:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [/home/hsbi/Documents/Masters/DMS_Labs/Verilog/behavioral-modelling/half_adder/half_adder.srcs/sources_1/new/half_adder.v:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [/home/hsbi/Documents/Masters/DMS_Labs/Verilog/behavioral-modelling/half_adder/half_adder.srcs/sim_1/new/tb_half_adder.v:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [/home/hsbi/Documents/Masters/DMS_Labs/Verilog/behavioral-modelling/half_adder/half_adder.srcs/sim_1/new/tb_half_adder.v:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [/home/hsbi/Documents/Masters/DMS_Labs/Verilog/behavioral-modelling/half_adder/half_adder.srcs/sim_1/new/tb_half_adder.v:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [/home/hsbi/Documents/Masters/DMS_Labs/Verilog/behavioral-modelling/half_adder/half_adder.srcs/sources_1/new/half_adder.v:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [/home/hsbi/Documents/Masters/DMS_Labs/Verilog/behavioral-modelling/half_adder/half_adder.srcs/sim_1/new/tb_half_adder.v:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [/home/hsbi/Documents/Masters/DMS_Labs/Verilog/behavioral-modelling/half_adder/half_adder.srcs/sources_1/new/half_adder.v:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [/home/hsbi/Documents/Masters/DMS_Labs/Verilog/behavioral-modelling/half_adder/half_adder.srcs/sources_1/new/half_adder.v:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [/home/hsbi/Documents/Masters/DMS_Labs/Verilog/behavioral-modelling/half_adder/half_adder.srcs/sources_1/new/half_adder.v:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [/home/hsbi/Documents/Masters/DMS_Labs/Verilog/behavioral-modelling/half_adder/half_adder.srcs/sim_1/new/tb_half_adder.v:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [/home/hsbi/Documents/Masters/DMS_Labs/Verilog/behavioral-modelling/half_adder/half_adder.srcs/sources_1/new/half_adder.v:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [/home/hsbi/Documents/Masters/DMS_Labs/Verilog/behavioral-modelling/half_adder/half_adder.srcs/sources_1/new/half_adder.v:]
+launch_simulation
+Command: launch_simulation 
+INFO: [Vivado 12-12493] Simulation top is 'tb_half_adder'
+INFO: [Vivado 12-5682] Launching behavioral simulation in '/home/hsbi/Documents/Masters/DMS_Labs/Verilog/behavioral-modelling/half_adder/half_adder.sim/sim_1/behav/xsim'
+INFO: [SIM-utils-51] Simulation object is 'sim_1'
+INFO: [SIM-utils-72] Using boost library from '/tools/Xilinx/Vivado/2024.2/tps/boost_1_72_0'
+INFO: [SIM-utils-54] Inspecting design source files for 'tb_half_adder' in fileset 'sim_1'...
+INFO: [USF-XSim-97] Finding global include files...
+INFO: [USF-XSim-98] Fetching design files from 'sim_1'...
+INFO: [USF-XSim-2] XSim::Compile design
+INFO: [USF-XSim-61] Executing 'COMPILE and ANALYZE' step in '/home/hsbi/Documents/Masters/DMS_Labs/Verilog/behavioral-modelling/half_adder/half_adder.sim/sim_1/behav/xsim'
+xvlog --incr --relax -prj tb_half_adder_vlog.prj
+INFO: [VRFC 10-2263] Analyzing Verilog file "/home/hsbi/Documents/Masters/DMS_Labs/Verilog/behavioral-modelling/half_adder/half_adder.srcs/sources_1/new/half_adder.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module half_adder
+INFO: [VRFC 10-2263] Analyzing Verilog file "/home/hsbi/Documents/Masters/DMS_Labs/Verilog/behavioral-modelling/half_adder/half_adder.srcs/sim_1/new/tb_half_adder.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module tb_half_adder
+INFO: [VRFC 10-2263] Analyzing Verilog file "/home/hsbi/Documents/Masters/DMS_Labs/Verilog/behavioral-modelling/half_adder/half_adder.sim/sim_1/behav/xsim/glbl.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module glbl
+Waiting for jobs to finish...
+No pending jobs, compilation finished.
+INFO: [USF-XSim-69] 'compile' step finished in '1' seconds
+INFO: [USF-XSim-3] XSim::Elaborate design
+INFO: [USF-XSim-61] Executing 'ELABORATE' step in '/home/hsbi/Documents/Masters/DMS_Labs/Verilog/behavioral-modelling/half_adder/half_adder.sim/sim_1/behav/xsim'
+xelab --incr --debug typical --relax --mt 8 -L xil_defaultlib -L unisims_ver -L unimacro_ver -L secureip --snapshot tb_half_adder_behav xil_defaultlib.tb_half_adder xil_defaultlib.glbl -log elaborate.log
+Vivado Simulator v2024.2.0
+Copyright 1986-2022 Xilinx, Inc. All Rights Reserved.
+Copyright 2022-2024 Advanced Micro Devices, Inc. All Rights Reserved.
+Running: /tools/Xilinx/Vivado/2024.2/bin/unwrapped/lnx64.o/xelab --incr --debug typical --relax --mt 8 -L xil_defaultlib -L unisims_ver -L unimacro_ver -L secureip --snapshot tb_half_adder_behav xil_defaultlib.tb_half_adder xil_defaultlib.glbl -log elaborate.log 
+Using 8 slave threads.
+Starting static elaboration
+Pass Through NonSizing Optimizer
+Completed static elaboration
+Starting simulation data flow analysis
+Completed simulation data flow analysis
+Time Resolution for simulation is 1ps
+Compiling module xil_defaultlib.half_adder
+Compiling module xil_defaultlib.tb_half_adder
+Compiling module xil_defaultlib.glbl
+Built simulation snapshot tb_half_adder_behav
+INFO: [USF-XSim-69] 'elaborate' step finished in '1' seconds
+INFO: [USF-XSim-4] XSim::Simulate design
+INFO: [USF-XSim-61] Executing 'SIMULATE' step in '/home/hsbi/Documents/Masters/DMS_Labs/Verilog/behavioral-modelling/half_adder/half_adder.sim/sim_1/behav/xsim'
+INFO: [USF-XSim-98] *** Running xsim
+   with args "tb_half_adder_behav -key {Behavioral:sim_1:Functional:tb_half_adder} -tclbatch {tb_half_adder.tcl} -log {simulate.log}"
+INFO: [USF-XSim-8] Loading simulator feature
+Time resolution is 1 ps
+source tb_half_adder.tcl
+# set curr_wave [current_wave_config]
+# if { [string length $curr_wave] == 0 } {
+#   if { [llength [get_objects]] > 0} {
+#     add_wave /
+#     set_property needs_save false [current_wave_config]
+#   } else {
+#      send_msg_id Add_Wave-1 WARNING "No top level signals found. Simulator will start without a wave window. If you want to open a wave window go to 'File->New Waveform Configuration' or type 'create_wave_config' in the TCL console."
+#   }
+# }
+# run 1000ns
+the value of sum is 1 and carry is 0
+the value of sum is 0 and carry is 1
+INFO: [USF-XSim-96] XSim completed. Design snapshot 'tb_half_adder_behav' loaded.
+INFO: [USF-XSim-97] XSim simulation ran for 1000ns
+launch_simulation: Time (s): cpu = 00:00:08 ; elapsed = 00:00:05 . Memory (MB): peak = 8191.480 ; gain = 106.203 ; free physical = 12069 ; free virtual = 29902
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [/home/hsbi/Documents/Masters/DMS_Labs/Verilog/behavioral-modelling/half_adder/half_adder.srcs/sources_1/new/half_adder.v:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [/home/hsbi/Documents/Masters/DMS_Labs/Verilog/behavioral-modelling/half_adder/half_adder.srcs/sim_1/new/tb_half_adder.v:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [/home/hsbi/Documents/Masters/DMS_Labs/Verilog/behavioral-modelling/half_adder/half_adder.srcs/sim_1/new/tb_half_adder.v:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [/home/hsbi/Documents/Masters/DMS_Labs/Verilog/behavioral-modelling/half_adder/half_adder.srcs/sim_1/new/tb_half_adder.v:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [/home/hsbi/Documents/Masters/DMS_Labs/Verilog/behavioral-modelling/half_adder/half_adder.srcs/sources_1/new/half_adder.v:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [/home/hsbi/Documents/Masters/DMS_Labs/Verilog/behavioral-modelling/half_adder/half_adder.srcs/sim_1/new/tb_half_adder.v:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [/home/hsbi/Documents/Masters/DMS_Labs/Verilog/behavioral-modelling/half_adder/half_adder.srcs/sources_1/new/half_adder.v:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [/home/hsbi/Documents/Masters/DMS_Labs/Verilog/behavioral-modelling/half_adder/half_adder.srcs/sources_1/new/half_adder.v:]
+close_sim
+INFO: [Simtcl 6-16] Simulation closed
+exit
+INFO: [Common 17-206] Exiting Vivado at Mon Dec 14 16:08:08 2026...

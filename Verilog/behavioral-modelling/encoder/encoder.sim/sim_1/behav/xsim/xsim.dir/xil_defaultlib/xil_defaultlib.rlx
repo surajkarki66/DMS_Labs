@@ -1,0 +1,9 @@
+0.7
+2020.2
+Nov  8 2024
+22:36:55
+/home/hsbi/Documents/Masters/DMS_Labs/Verilog/behavioral-modelling/encoder/encoder.sim/sim_1/behav/xsim/glbl.v,1724786425,verilog,,,,glbl,,,,,,,,
+/home/hsbi/Documents/Masters/DMS_Labs/Verilog/behavioral-modelling/encoder/encoder.srcs/sim_1/new/tb_decoder_2_4.v,1797281620,verilog,,,,tb_decoder_2_4,,,,,,,,
+/home/hsbi/Documents/Masters/DMS_Labs/Verilog/behavioral-modelling/encoder/encoder.srcs/sim_1/new/tb_encoder_4_2.v,1797279856,verilog,,,,tb_encoder_4_2,,,,,,,,
+/home/hsbi/Documents/Masters/DMS_Labs/Verilog/behavioral-modelling/encoder/encoder.srcs/sources_1/new/decoder_2_4.v,1797281067,verilog,,/home/hsbi/Documents/Masters/DMS_Labs/Verilog/behavioral-modelling/encoder/encoder.srcs/sim_1/new/tb_decoder_2_4.v,,decoder_2_4,,,,,,,,
+/home/hsbi/Documents/Masters/DMS_Labs/Verilog/behavioral-modelling/encoder/encoder.srcs/sources_1/new/encoder_4_2.v,1797279904,verilog,,/home/hsbi/Documents/Masters/DMS_Labs/Verilog/behavioral-modelling/encoder/encoder.srcs/sim_1/new/tb_encoder_4_2.v,,encoder_4_2,,,,,,,,

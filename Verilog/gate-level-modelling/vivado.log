@@ -1,0 +1,185 @@
+#-----------------------------------------------------------
+# Vivado v2024.2 (64-bit)
+# SW Build 5239630 on Fri Nov 08 22:34:34 MST 2024
+# IP Build 5239520 on Sun Nov 10 16:12:51 MST 2024
+# SharedData Build 5239561 on Fri Nov 08 14:39:27 MST 2024
+# Start of session at: Sat Dec 12 14:13:13 2026
+# Process ID         : 10020
+# Current directory  : /home/hsbi/Documents/Masters/DMS_Labs/Verilog
+# Command line       : vivado
+# Log file           : /home/hsbi/Documents/Masters/DMS_Labs/Verilog/vivado.log
+# Journal file       : /home/hsbi/Documents/Masters/DMS_Labs/Verilog/vivado.jou
+# Running On         : hsbi-Precision-5480
+# Platform           : Ubuntu
+# Operating System   : Ubuntu 24.04.5 LTS
+# Processor Detail   : 13th Gen Intel(R) Core(TM) i7-13800H
+# CPU Frequency      : 743.086 MHz
+# CPU Physical cores : 14
+# CPU Logical cores  : 20
+# Host memory        : 33204 MB
+# Swap memory        : 8589 MB
+# Total Virtual      : 41794 MB
+# Available Virtual  : 37989 MB
+#-----------------------------------------------------------
+start_gui
+create_project subtractor /home/hsbi/Documents/Masters/DMS_Labs/Verilog/subtractor -part xc7k70tfbv676-1
+INFO: [IP_Flow 19-234] Refreshing IP repositories
+INFO: [IP_Flow 19-1704] No user IP repositories specified
+INFO: [IP_Flow 19-2313] Loaded Vivado IP repository '/tools/Xilinx/Vivado/2024.2/data/ip'.
+file mkdir /home/hsbi/Documents/Masters/DMS_Labs/Verilog/subtractor/subtractor.srcs/sources_1/new
+close [ open /home/hsbi/Documents/Masters/DMS_Labs/Verilog/subtractor/subtractor.srcs/sources_1/new/full_subtractor.v w ]
+add_files /home/hsbi/Documents/Masters/DMS_Labs/Verilog/subtractor/subtractor.srcs/sources_1/new/full_subtractor.v
+close [ open /home/hsbi/Documents/Masters/DMS_Labs/Verilog/subtractor/subtractor.srcs/sources_1/new/half_subtractor.v w ]
+add_files /home/hsbi/Documents/Masters/DMS_Labs/Verilog/subtractor/subtractor.srcs/sources_1/new/half_subtractor.v
+update_compile_order -fileset sources_1
+remove_files  /home/hsbi/Documents/Masters/DMS_Labs/Verilog/subtractor/subtractor.srcs/sources_1/new/half_subtractor.v
+remove_files  /home/hsbi/Documents/Masters/DMS_Labs/Verilog/subtractor/subtractor.srcs/sources_1/new/full_subtractor.v
+add_files -norecurse /home/hsbi/Documents/Masters/DMS_Labs/Verilog/subtractor/subtractor.srcs/sources_1/new/half_subtractor.v
+update_compile_order -fileset sources_1
+remove_files  /home/hsbi/Documents/Masters/DMS_Labs/Verilog/subtractor/subtractor.srcs/sources_1/new/half_subtractor.v
+close [ open /home/hsbi/Documents/Masters/DMS_Labs/Verilog/subtractor/subtractor.srcs/sources_1/new/half_subtractor.v w ]
+add_files /home/hsbi/Documents/Masters/DMS_Labs/Verilog/subtractor/subtractor.srcs/sources_1/new/half_subtractor.v
+synth_design -rtl -rtl_skip_mlo -name rtl_1
+Command: synth_design -rtl -rtl_skip_mlo -name rtl_1
+Starting synth_design
+Using part: xc7k70tfbv676-1
+Top: half_subtractor
+INFO: [Device 21-403] Loading part xc7k70tfbv676-1
+INFO: [Synth 8-7079] Multithreading enabled for synth_design using a maximum of 7 processes.
+INFO: [Synth 8-7078] Launching helper process for spawning children vivado processes
+INFO: [Synth 8-7075] Helper process launched with PID 10755
+---------------------------------------------------------------------------------
+Starting RTL Elaboration : Time (s): cpu = 00:00:03 ; elapsed = 00:00:03 . Memory (MB): peak = 8459.754 ; gain = 416.703 ; free physical = 21955 ; free virtual = 34659
+---------------------------------------------------------------------------------
+INFO: [Synth 8-6157] synthesizing module 'half_subtractor' [/home/hsbi/Documents/Masters/DMS_Labs/Verilog/subtractor/subtractor.srcs/sources_1/new/half_subtractor.v:3]
+INFO: [Synth 8-6155] done synthesizing module 'half_subtractor' (0#1) [/home/hsbi/Documents/Masters/DMS_Labs/Verilog/subtractor/subtractor.srcs/sources_1/new/half_subtractor.v:3]
+---------------------------------------------------------------------------------
+Finished RTL Elaboration : Time (s): cpu = 00:00:04 ; elapsed = 00:00:04 . Memory (MB): peak = 8530.691 ; gain = 487.641 ; free physical = 21861 ; free virtual = 34566
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Handling Custom Attributes
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Handling Custom Attributes : Time (s): cpu = 00:00:04 ; elapsed = 00:00:04 . Memory (MB): peak = 8542.566 ; gain = 499.516 ; free physical = 21861 ; free virtual = 34566
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished RTL Optimization Phase 1 : Time (s): cpu = 00:00:04 ; elapsed = 00:00:04 . Memory (MB): peak = 8542.566 ; gain = 499.516 ; free physical = 21861 ; free virtual = 34566
+---------------------------------------------------------------------------------
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 8542.574 ; gain = 0.000 ; free physical = 21861 ; free virtual = 34566
+INFO: [Project 1-570] Preparing netlist for logic optimization
+
+Processing XDC Constraints
+Initializing timing engine
+Completed Processing XDC Constraints
+
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 8599.496 ; gain = 0.000 ; free physical = 22002 ; free virtual = 34716
+INFO: [Project 1-111] Unisim Transformation Summary:
+No Unisim elements were transformed.
+
+RTL Elaboration Complete:  : Time (s): cpu = 00:00:13 ; elapsed = 00:00:06 . Memory (MB): peak = 8840.594 ; gain = 797.543 ; free physical = 21877 ; free virtual = 34604
+8 Infos, 0 Warnings, 0 Critical Warnings and 0 Errors encountered.
+synth_design completed successfully
+synth_design: Time (s): cpu = 00:00:14 ; elapsed = 00:00:08 . Memory (MB): peak = 8840.594 ; gain = 920.852 ; free physical = 21877 ; free virtual = 34604
+INFO: [Common 17-2834] synth_design peak Physical Memory [PSS] (MB): overall = 2203.087; main = 2203.087; forked = 0.000
+INFO: [Common 17-2834] synth_design peak Virtual Memory [VSS] (MB): overall = 8830.465; main = 8830.465; forked = 0.000
+launch_runs synth_1 -jobs 10
+WARNING: [Vivado 12-7122] Auto Incremental Compile:: No reference checkpoint was found in run synth_1. Auto-incremental flow will not be run, the standard flow will be run instead.
+[Sat Dec 12 14:20:26 2026] Launched synth_1...
+Run output will be captured here: /home/hsbi/Documents/Masters/DMS_Labs/Verilog/subtractor/subtractor.runs/synth_1/runme.log
+close [ open /home/hsbi/Documents/Masters/DMS_Labs/Verilog/subtractor/subtractor.srcs/sources_1/new/full_subtractor.v w ]
+add_files /home/hsbi/Documents/Masters/DMS_Labs/Verilog/subtractor/subtractor.srcs/sources_1/new/full_subtractor.v
+update_compile_order -fileset sources_1
+refresh_design
+INFO: [Synth 8-7079] Multithreading enabled for synth_design using a maximum of 7 processes.
+---------------------------------------------------------------------------------
+Starting RTL Elaboration : Time (s): cpu = 00:00:03 ; elapsed = 00:00:03 . Memory (MB): peak = 8948.215 ; gain = 70.840 ; free physical = 21512 ; free virtual = 34226
+---------------------------------------------------------------------------------
+INFO: [Synth 8-6157] synthesizing module 'half_subtractor' [/home/hsbi/Documents/Masters/DMS_Labs/Verilog/subtractor/subtractor.srcs/sources_1/new/half_subtractor.v:3]
+INFO: [Synth 8-6155] done synthesizing module 'half_subtractor' (0#1) [/home/hsbi/Documents/Masters/DMS_Labs/Verilog/subtractor/subtractor.srcs/sources_1/new/half_subtractor.v:3]
+---------------------------------------------------------------------------------
+Finished RTL Elaboration : Time (s): cpu = 00:00:04 ; elapsed = 00:00:03 . Memory (MB): peak = 9033.184 ; gain = 155.809 ; free physical = 21435 ; free virtual = 34151
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Handling Custom Attributes
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Handling Custom Attributes : Time (s): cpu = 00:00:04 ; elapsed = 00:00:03 . Memory (MB): peak = 9033.184 ; gain = 155.809 ; free physical = 21435 ; free virtual = 34151
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished RTL Optimization Phase 1 : Time (s): cpu = 00:00:04 ; elapsed = 00:00:03 . Memory (MB): peak = 9033.184 ; gain = 155.809 ; free physical = 21435 ; free virtual = 34151
+---------------------------------------------------------------------------------
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 9043.184 ; gain = 0.000 ; free physical = 21453 ; free virtual = 34189
+INFO: [Project 1-570] Preparing netlist for logic optimization
+
+Processing XDC Constraints
+Initializing timing engine
+Completed Processing XDC Constraints
+
+refresh_design: Time (s): cpu = 00:00:09 ; elapsed = 00:00:05 . Memory (MB): peak = 9053.184 ; gain = 175.809 ; free physical = 21602 ; free virtual = 34343
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [/home/hsbi/Documents/Masters/DMS_Labs/Verilog/subtractor/subtractor.srcs/sources_1/new/full_subtractor.v:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [/home/hsbi/Documents/Masters/DMS_Labs/Verilog/subtractor/subtractor.srcs/sources_1/new/half_subtractor.v:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [/home/hsbi/Documents/Masters/DMS_Labs/Verilog/subtractor/subtractor.srcs/sources_1/new/full_subtractor.v:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [/home/hsbi/Documents/Masters/DMS_Labs/Verilog/subtractor/subtractor.srcs/sources_1/new/full_subtractor.v:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [/home/hsbi/Documents/Masters/DMS_Labs/Verilog/subtractor/subtractor.srcs/sources_1/new/full_subtractor.v:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [/home/hsbi/Documents/Masters/DMS_Labs/Verilog/subtractor/subtractor.srcs/sources_1/new/half_subtractor.v:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [/home/hsbi/Documents/Masters/DMS_Labs/Verilog/subtractor/subtractor.srcs/sources_1/new/full_subtractor.v:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [/home/hsbi/Documents/Masters/DMS_Labs/Verilog/subtractor/subtractor.srcs/sources_1/new/full_subtractor.v:]
+set_property top full_subtractor [current_fileset]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [/home/hsbi/Documents/Masters/DMS_Labs/Verilog/subtractor/subtractor.srcs/sources_1/new/full_subtractor.v:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [/home/hsbi/Documents/Masters/DMS_Labs/Verilog/subtractor/subtractor.srcs/sources_1/new/half_subtractor.v:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [/home/hsbi/Documents/Masters/DMS_Labs/Verilog/subtractor/subtractor.srcs/sources_1/new/full_subtractor.v:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [/home/hsbi/Documents/Masters/DMS_Labs/Verilog/subtractor/subtractor.srcs/sources_1/new/full_subtractor.v:]
+refresh_design
+INFO: [Synth 8-7079] Multithreading enabled for synth_design using a maximum of 7 processes.
+---------------------------------------------------------------------------------
+Starting RTL Elaboration : Time (s): cpu = 00:00:03 ; elapsed = 00:00:03 . Memory (MB): peak = 9110.203 ; gain = 0.000 ; free physical = 21400 ; free virtual = 34117
+---------------------------------------------------------------------------------
+ERROR: [Synth 8-439] module 'full_subtractor' not found
+---------------------------------------------------------------------------------
+Finished RTL Elaboration : Time (s): cpu = 00:00:04 ; elapsed = 00:00:03 . Memory (MB): peak = 9114.195 ; gain = 3.992 ; free physical = 21409 ; free virtual = 34125
+---------------------------------------------------------------------------------
+RTL Elaboration failed
+ERROR: [Common 17-39] 'refresh_design' failed due to earlier errors.
+update_compile_order -fileset sources_1
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [/home/hsbi/Documents/Masters/DMS_Labs/Verilog/subtractor/subtractor.srcs/sources_1/new/full_subtractor.v:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [/home/hsbi/Documents/Masters/DMS_Labs/Verilog/subtractor/subtractor.srcs/sources_1/new/half_subtractor.v:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [/home/hsbi/Documents/Masters/DMS_Labs/Verilog/subtractor/subtractor.srcs/sources_1/new/full_subtractor.v:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [/home/hsbi/Documents/Masters/DMS_Labs/Verilog/subtractor/subtractor.srcs/sources_1/new/full_subtractor.v:]
+reset_run synth_1
+INFO: [Project 1-1160] Copying file /home/hsbi/Documents/Masters/DMS_Labs/Verilog/subtractor/subtractor.runs/synth_1/half_subtractor.dcp to /home/hsbi/Documents/Masters/DMS_Labs/Verilog/subtractor/subtractor.srcs/utils_1/imports/synth_1 and adding it to utils fileset
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [/home/hsbi/Documents/Masters/DMS_Labs/Verilog/subtractor/subtractor.srcs/sources_1/new/full_subtractor.v:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [/home/hsbi/Documents/Masters/DMS_Labs/Verilog/subtractor/subtractor.srcs/sources_1/new/half_subtractor.v:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [/home/hsbi/Documents/Masters/DMS_Labs/Verilog/subtractor/subtractor.srcs/sources_1/new/full_subtractor.v:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [/home/hsbi/Documents/Masters/DMS_Labs/Verilog/subtractor/subtractor.srcs/sources_1/new/full_subtractor.v:]
+launch_runs synth_1 -jobs 10
+[Sat Dec 12 14:26:13 2026] Launched synth_1...
+Run output will be captured here: /home/hsbi/Documents/Masters/DMS_Labs/Verilog/subtractor/subtractor.runs/synth_1/runme.log
+refresh_design
+INFO: [Synth 8-7079] Multithreading enabled for synth_design using a maximum of 7 processes.
+---------------------------------------------------------------------------------
+Starting RTL Elaboration : Time (s): cpu = 00:00:03 ; elapsed = 00:00:03 . Memory (MB): peak = 9152.133 ; gain = 0.000 ; free physical = 20517 ; free virtual = 33244
+---------------------------------------------------------------------------------
+INFO: [Synth 8-6157] synthesizing module 'full_subtractor' [/home/hsbi/Documents/Masters/DMS_Labs/Verilog/subtractor/subtractor.srcs/sources_1/new/full_subtractor.v:3]
+INFO: [Synth 8-6155] done synthesizing module 'full_subtractor' (0#1) [/home/hsbi/Documents/Masters/DMS_Labs/Verilog/subtractor/subtractor.srcs/sources_1/new/full_subtractor.v:3]
+WARNING: [Synth 8-3848] Net w2 in module/entity full_subtractor does not have driver. [/home/hsbi/Documents/Masters/DMS_Labs/Verilog/subtractor/subtractor.srcs/sources_1/new/full_subtractor.v:6]
+---------------------------------------------------------------------------------
+Finished RTL Elaboration : Time (s): cpu = 00:00:04 ; elapsed = 00:00:03 . Memory (MB): peak = 9152.133 ; gain = 0.000 ; free physical = 20536 ; free virtual = 33255
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Handling Custom Attributes
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Handling Custom Attributes : Time (s): cpu = 00:00:04 ; elapsed = 00:00:03 . Memory (MB): peak = 9152.133 ; gain = 0.000 ; free physical = 20536 ; free virtual = 33255
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished RTL Optimization Phase 1 : Time (s): cpu = 00:00:04 ; elapsed = 00:00:03 . Memory (MB): peak = 9152.133 ; gain = 0.000 ; free physical = 20536 ; free virtual = 33255
+---------------------------------------------------------------------------------
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 9152.133 ; gain = 0.000 ; free physical = 20516 ; free virtual = 33254
+INFO: [Project 1-570] Preparing netlist for logic optimization
+
+Processing XDC Constraints
+Initializing timing engine
+Completed Processing XDC Constraints
+
+exit
+INFO: [Common 17-206] Exiting Vivado at Sat Dec 12 14:26:50 2026...

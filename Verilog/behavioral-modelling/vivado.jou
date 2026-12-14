@@ -1,0 +1,49 @@
+#-----------------------------------------------------------
+# Vivado v2024.2 (64-bit)
+# SW Build 5239630 on Fri Nov 08 22:34:34 MST 2024
+# IP Build 5239520 on Sun Nov 10 16:12:51 MST 2024
+# SharedData Build 5239561 on Fri Nov 08 14:39:27 MST 2024
+# Start of session at: Mon Dec 14 21:49:24 2026
+# Process ID         : 158310
+# Current directory  : /home/hsbi/Documents/Masters/DMS_Labs/Verilog/behavioral-modelling
+# Command line       : vivado
+# Log file           : /home/hsbi/Documents/Masters/DMS_Labs/Verilog/behavioral-modelling/vivado.log
+# Journal file       : /home/hsbi/Documents/Masters/DMS_Labs/Verilog/behavioral-modelling/vivado.jou
+# Running On         : hsbi-Precision-5480
+# Platform           : Ubuntu
+# Operating System   : Ubuntu 24.04.5 LTS
+# Processor Detail   : 13th Gen Intel(R) Core(TM) i7-13800H
+# CPU Frequency      : 1397.992 MHz
+# CPU Physical cores : 14
+# CPU Logical cores  : 20
+# Host memory        : 33204 MB
+# Swap memory        : 8589 MB
+# Total Virtual      : 41794 MB
+# Available Virtual  : 32831 MB
+#-----------------------------------------------------------
+start_gui
+open_project /home/hsbi/Documents/Masters/DMS_Labs/Verilog/behavioral-modelling/encoder/encoder.xpr
+update_compile_order -fileset sources_1
+launch_simulation
+open_wave_config /home/hsbi/Documents/Masters/DMS_Labs/Verilog/behavioral-modelling/encoder/tb_encoder_4_2_behav.wcfg
+source tb_decoder_2_4.tcl
+close_sim
+launch_simulation
+open_wave_config /home/hsbi/Documents/Masters/DMS_Labs/Verilog/behavioral-modelling/encoder/tb_encoder_4_2_behav.wcfg
+source tb_decoder_2_4.tcl
+close_sim
+launch_simulation
+open_wave_config /home/hsbi/Documents/Masters/DMS_Labs/Verilog/behavioral-modelling/encoder/tb_encoder_4_2_behav.wcfg
+source tb_decoder_2_4.tcl
+close_sim
+launch_simulation
+open_wave_config /home/hsbi/Documents/Masters/DMS_Labs/Verilog/behavioral-modelling/encoder/tb_encoder_4_2_behav.wcfg
+source tb_decoder_2_4.tcl
+current_wave_config {tb_encoder_4_2_behav.wcfg}
+add_wave {{/tb_decoder_2_4/i_tb}} 
+current_wave_config {tb_encoder_4_2_behav.wcfg}
+add_wave {{/tb_decoder_2_4/j}} 
+restart
+run 50 ns
+save_wave_config {/home/hsbi/Documents/Masters/DMS_Labs/Verilog/behavioral-modelling/encoder/tb_encoder_4_2_behav.wcfg}
+close_sim

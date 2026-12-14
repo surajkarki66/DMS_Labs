@@ -1,0 +1,92 @@
+#-----------------------------------------------------------
+# Vivado v2024.2 (64-bit)
+# SW Build 5239630 on Fri Nov 08 22:34:34 MST 2024
+# IP Build 5239520 on Sun Nov 10 16:12:51 MST 2024
+# SharedData Build 5239561 on Fri Nov 08 14:39:27 MST 2024
+# Start of session at: Mon Dec 14 21:07:20 2026
+# Process ID         : 148851
+# Current directory  : /home/hsbi/Documents/Masters/DMS_Labs/Verilog/behavioral-modelling
+# Command line       : vivado
+# Log file           : /home/hsbi/Documents/Masters/DMS_Labs/Verilog/behavioral-modelling/vivado.log
+# Journal file       : /home/hsbi/Documents/Masters/DMS_Labs/Verilog/behavioral-modelling/vivado.jou
+# Running On         : hsbi-Precision-5480
+# Platform           : Ubuntu
+# Operating System   : Ubuntu 24.04.5 LTS
+# Processor Detail   : 13th Gen Intel(R) Core(TM) i7-13800H
+# CPU Frequency      : 400.000 MHz
+# CPU Physical cores : 14
+# CPU Logical cores  : 20
+# Host memory        : 33204 MB
+# Swap memory        : 8589 MB
+# Total Virtual      : 41794 MB
+# Available Virtual  : 35528 MB
+#-----------------------------------------------------------
+start_gui
+create_project encoder /home/hsbi/Documents/Masters/DMS_Labs/Verilog/behavioral-modelling/encoder -part xc7k70tfbv676-1
+file mkdir /home/hsbi/Documents/Masters/DMS_Labs/Verilog/behavioral-modelling/encoder/encoder.srcs/sources_1/new
+close [ open /home/hsbi/Documents/Masters/DMS_Labs/Verilog/behavioral-modelling/encoder/encoder.srcs/sources_1/new/encoder_4_2.v w ]
+add_files /home/hsbi/Documents/Masters/DMS_Labs/Verilog/behavioral-modelling/encoder/encoder.srcs/sources_1/new/encoder_4_2.v
+update_compile_order -fileset sources_1
+file mkdir /home/hsbi/Documents/Masters/DMS_Labs/Verilog/behavioral-modelling/encoder/encoder.srcs/sim_1/new
+set_property SOURCE_SET sources_1 [get_filesets sim_1]
+close [ open /home/hsbi/Documents/Masters/DMS_Labs/Verilog/behavioral-modelling/encoder/encoder.srcs/sim_1/new/tb_encoder_4_2.v w ]
+add_files -fileset sim_1 /home/hsbi/Documents/Masters/DMS_Labs/Verilog/behavioral-modelling/encoder/encoder.srcs/sim_1/new/tb_encoder_4_2.v
+update_compile_order -fileset sim_1
+update_compile_order -fileset sim_1
+launch_simulation
+source tb_encoder_4_2.tcl
+close_sim
+launch_simulation
+source tb_encoder_4_2.tcl
+save_wave_config {/home/hsbi/Documents/Masters/DMS_Labs/Verilog/behavioral-modelling/encoder/tb_encoder_4_2_behav.wcfg}
+add_files -fileset sim_1 -norecurse /home/hsbi/Documents/Masters/DMS_Labs/Verilog/behavioral-modelling/encoder/tb_encoder_4_2_behav.wcfg
+set_property xsim.view /home/hsbi/Documents/Masters/DMS_Labs/Verilog/behavioral-modelling/encoder/tb_encoder_4_2_behav.wcfg [get_filesets sim_1]
+close [ open /home/hsbi/Documents/Masters/DMS_Labs/Verilog/behavioral-modelling/encoder/encoder.srcs/sources_1/new/decoder_2_4.v w ]
+add_files /home/hsbi/Documents/Masters/DMS_Labs/Verilog/behavioral-modelling/encoder/encoder.srcs/sources_1/new/decoder_2_4.v
+update_compile_order -fileset sources_1
+set_property SOURCE_SET sources_1 [get_filesets sim_1]
+close [ open /home/hsbi/Documents/Masters/DMS_Labs/Verilog/behavioral-modelling/encoder/encoder.srcs/sim_1/new/tb_decoder_2_4.v w ]
+add_files -fileset sim_1 /home/hsbi/Documents/Masters/DMS_Labs/Verilog/behavioral-modelling/encoder/encoder.srcs/sim_1/new/tb_decoder_2_4.v
+update_compile_order -fileset sim_1
+# Disabling source management mode.  This is to allow the top design properties to be set without GUI intervention.
+set_property source_mgmt_mode None [current_project]
+set_property top decoder_2_4 [current_fileset]
+# Re-enabling previously disabled source management mode.
+set_property source_mgmt_mode All [current_project]
+# Disabling source management mode.  This is to allow the top design properties to be set without GUI intervention.
+set_property source_mgmt_mode None [current_project]
+set_property top tb_decoder_2_4 [get_filesets sim_1]
+set_property top_lib xil_defaultlib [get_filesets sim_1]
+# Re-enabling previously disabled source management mode.
+set_property source_mgmt_mode All [current_project]
+update_compile_order -fileset sources_1
+update_compile_order -fileset sim_1
+launch_simulation
+launch_simulation
+open_wave_config /home/hsbi/Documents/Masters/DMS_Labs/Verilog/behavioral-modelling/encoder/tb_encoder_4_2_behav.wcfg
+source tb_decoder_2_4.tcl
+close_sim
+launch_simulation
+open_wave_config /home/hsbi/Documents/Masters/DMS_Labs/Verilog/behavioral-modelling/encoder/tb_encoder_4_2_behav.wcfg
+source tb_decoder_2_4.tcl
+current_wave_config {tb_encoder_4_2_behav.wcfg}
+add_wave {{/tb_decoder_2_4/d_tb}} 
+current_wave_config {tb_encoder_4_2_behav.wcfg}
+add_wave {{/tb_decoder_2_4/y_tb}} 
+current_wave_config {tb_encoder_4_2_behav.wcfg}
+add_wave {{/tb_decoder_2_4/i}} 
+current_wave_config {tb_encoder_4_2_behav.wcfg}
+add_wave {{/tb_decoder_2_4/i}} 
+save_wave_config {/home/hsbi/Documents/Masters/DMS_Labs/Verilog/behavioral-modelling/encoder/tb_encoder_4_2_behav.wcfg}
+close_sim
+launch_simulation
+open_wave_config /home/hsbi/Documents/Masters/DMS_Labs/Verilog/behavioral-modelling/encoder/tb_encoder_4_2_behav.wcfg
+source tb_decoder_2_4.tcl
+close_sim
+launch_simulation
+open_wave_config /home/hsbi/Documents/Masters/DMS_Labs/Verilog/behavioral-modelling/encoder/tb_encoder_4_2_behav.wcfg
+source tb_decoder_2_4.tcl
+current_wave_config {tb_encoder_4_2_behav.wcfg}
+add_wave {{/tb_decoder_2_4/i_tb}} 
+close_sim
+close_sim
