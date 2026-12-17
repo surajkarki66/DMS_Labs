@@ -1,0 +1,91 @@
+Time resolution is 1 ps
+Time=0 | rst=1 enable=0 up_down=1 mode=00 | Internal= x | MOD2=x MOD4=xx MOD8=xxx MOD16=xxxx
+Time=5000 | rst=1 enable=0 up_down=1 mode=00 | Internal= 0 | MOD2=x MOD4=00 MOD8=000 MOD16=0000
+Time=10000 | rst=0 enable=1 up_down=1 mode=00 | Internal= 0 | MOD2=x MOD4=00 MOD8=000 MOD16=0000
+Time=15000 | rst=0 enable=1 up_down=1 mode=00 | Internal= 1 | MOD2=0 MOD4=00 MOD8=000 MOD16=0000
+Time=25000 | rst=0 enable=1 up_down=1 mode=00 | Internal= 2 | MOD2=1 MOD4=00 MOD8=000 MOD16=0000
+Time=35000 | rst=0 enable=1 up_down=1 mode=00 | Internal= 3 | MOD2=0 MOD4=00 MOD8=000 MOD16=0000
+Time=45000 | rst=0 enable=1 up_down=1 mode=00 | Internal= 4 | MOD2=1 MOD4=00 MOD8=000 MOD16=0000
+Time=55000 | rst=0 enable=1 up_down=1 mode=00 | Internal= 5 | MOD2=0 MOD4=00 MOD8=000 MOD16=0000
+Time=65000 | rst=0 enable=1 up_down=1 mode=00 | Internal= 6 | MOD2=1 MOD4=00 MOD8=000 MOD16=0000
+Time=75000 | rst=0 enable=1 up_down=1 mode=00 | Internal= 7 | MOD2=0 MOD4=00 MOD8=000 MOD16=0000
+Time=85000 | rst=0 enable=1 up_down=1 mode=00 | Internal= 8 | MOD2=1 MOD4=00 MOD8=000 MOD16=0000
+Time=95000 | rst=0 enable=1 up_down=1 mode=00 | Internal= 9 | MOD2=0 MOD4=00 MOD8=000 MOD16=0000
+Time=105000 | rst=0 enable=1 up_down=1 mode=00 | Internal=10 | MOD2=1 MOD4=00 MOD8=000 MOD16=0000
+Time=115000 | rst=0 enable=1 up_down=1 mode=00 | Internal=11 | MOD2=0 MOD4=00 MOD8=000 MOD16=0000
+Time=125000 | rst=0 enable=1 up_down=1 mode=00 | Internal=12 | MOD2=1 MOD4=00 MOD8=000 MOD16=0000
+Time=135000 | rst=0 enable=1 up_down=1 mode=00 | Internal=13 | MOD2=0 MOD4=00 MOD8=000 MOD16=0000
+Time=145000 | rst=0 enable=1 up_down=1 mode=00 | Internal=14 | MOD2=1 MOD4=00 MOD8=000 MOD16=0000
+Time=155000 | rst=0 enable=1 up_down=1 mode=00 | Internal=15 | MOD2=0 MOD4=00 MOD8=000 MOD16=0000
+Time=165000 | rst=0 enable=1 up_down=1 mode=00 | Internal= 0 | MOD2=1 MOD4=00 MOD8=000 MOD16=0000
+Time=170000 | rst=0 enable=1 up_down=1 mode=01 | Internal= 0 | MOD2=1 MOD4=00 MOD8=000 MOD16=0000
+Time=175000 | rst=0 enable=1 up_down=1 mode=01 | Internal= 1 | MOD2=0 MOD4=00 MOD8=000 MOD16=0000
+Time=185000 | rst=0 enable=1 up_down=1 mode=01 | Internal= 2 | MOD2=0 MOD4=01 MOD8=000 MOD16=0000
+Time=195000 | rst=0 enable=1 up_down=1 mode=01 | Internal= 3 | MOD2=0 MOD4=10 MOD8=000 MOD16=0000
+Time=205000 | rst=0 enable=1 up_down=1 mode=01 | Internal= 4 | MOD2=0 MOD4=11 MOD8=000 MOD16=0000
+Time=215000 | rst=0 enable=1 up_down=1 mode=01 | Internal= 5 | MOD2=0 MOD4=00 MOD8=000 MOD16=0000
+Time=225000 | rst=0 enable=1 up_down=1 mode=01 | Internal= 6 | MOD2=0 MOD4=01 MOD8=000 MOD16=0000
+Time=235000 | rst=0 enable=1 up_down=1 mode=01 | Internal= 7 | MOD2=0 MOD4=10 MOD8=000 MOD16=0000
+Time=245000 | rst=0 enable=1 up_down=1 mode=01 | Internal= 8 | MOD2=0 MOD4=11 MOD8=000 MOD16=0000
+Time=255000 | rst=0 enable=1 up_down=1 mode=01 | Internal= 9 | MOD2=0 MOD4=00 MOD8=000 MOD16=0000
+Time=265000 | rst=0 enable=1 up_down=1 mode=01 | Internal=10 | MOD2=0 MOD4=01 MOD8=000 MOD16=0000
+Time=275000 | rst=0 enable=1 up_down=1 mode=01 | Internal=11 | MOD2=0 MOD4=10 MOD8=000 MOD16=0000
+Time=285000 | rst=0 enable=1 up_down=1 mode=01 | Internal=12 | MOD2=0 MOD4=11 MOD8=000 MOD16=0000
+Time=295000 | rst=0 enable=1 up_down=1 mode=01 | Internal=13 | MOD2=0 MOD4=00 MOD8=000 MOD16=0000
+Time=305000 | rst=0 enable=1 up_down=1 mode=01 | Internal=14 | MOD2=0 MOD4=01 MOD8=000 MOD16=0000
+Time=315000 | rst=0 enable=1 up_down=1 mode=01 | Internal=15 | MOD2=0 MOD4=10 MOD8=000 MOD16=0000
+Time=325000 | rst=0 enable=1 up_down=1 mode=01 | Internal= 0 | MOD2=0 MOD4=11 MOD8=000 MOD16=0000
+Time=330000 | rst=0 enable=1 up_down=1 mode=10 | Internal= 0 | MOD2=0 MOD4=11 MOD8=000 MOD16=0000
+Time=335000 | rst=0 enable=1 up_down=1 mode=10 | Internal= 1 | MOD2=0 MOD4=00 MOD8=000 MOD16=0000
+Time=345000 | rst=0 enable=1 up_down=1 mode=10 | Internal= 2 | MOD2=0 MOD4=00 MOD8=001 MOD16=0000
+Time=355000 | rst=0 enable=1 up_down=1 mode=10 | Internal= 3 | MOD2=0 MOD4=00 MOD8=010 MOD16=0000
+Time=365000 | rst=0 enable=1 up_down=1 mode=10 | Internal= 4 | MOD2=0 MOD4=00 MOD8=011 MOD16=0000
+Time=375000 | rst=0 enable=1 up_down=1 mode=10 | Internal= 5 | MOD2=0 MOD4=00 MOD8=100 MOD16=0000
+Time=385000 | rst=0 enable=1 up_down=1 mode=10 | Internal= 6 | MOD2=0 MOD4=00 MOD8=101 MOD16=0000
+Time=395000 | rst=0 enable=1 up_down=1 mode=10 | Internal= 7 | MOD2=0 MOD4=00 MOD8=110 MOD16=0000
+Time=405000 | rst=0 enable=1 up_down=1 mode=10 | Internal= 8 | MOD2=0 MOD4=00 MOD8=111 MOD16=0000
+Time=415000 | rst=0 enable=1 up_down=1 mode=10 | Internal= 9 | MOD2=0 MOD4=00 MOD8=000 MOD16=0000
+Time=425000 | rst=0 enable=1 up_down=1 mode=10 | Internal=10 | MOD2=0 MOD4=00 MOD8=001 MOD16=0000
+Time=435000 | rst=0 enable=1 up_down=1 mode=10 | Internal=11 | MOD2=0 MOD4=00 MOD8=010 MOD16=0000
+Time=445000 | rst=0 enable=1 up_down=1 mode=10 | Internal=12 | MOD2=0 MOD4=00 MOD8=011 MOD16=0000
+Time=455000 | rst=0 enable=1 up_down=1 mode=10 | Internal=13 | MOD2=0 MOD4=00 MOD8=100 MOD16=0000
+Time=465000 | rst=0 enable=1 up_down=1 mode=10 | Internal=14 | MOD2=0 MOD4=00 MOD8=101 MOD16=0000
+Time=475000 | rst=0 enable=1 up_down=1 mode=10 | Internal=15 | MOD2=0 MOD4=00 MOD8=110 MOD16=0000
+Time=485000 | rst=0 enable=1 up_down=1 mode=10 | Internal= 0 | MOD2=0 MOD4=00 MOD8=111 MOD16=0000
+Time=490000 | rst=0 enable=1 up_down=1 mode=11 | Internal= 0 | MOD2=0 MOD4=00 MOD8=111 MOD16=0000
+Time=495000 | rst=0 enable=1 up_down=1 mode=11 | Internal= 1 | MOD2=0 MOD4=00 MOD8=000 MOD16=0000
+Time=505000 | rst=0 enable=1 up_down=1 mode=11 | Internal= 2 | MOD2=0 MOD4=00 MOD8=000 MOD16=0001
+Time=515000 | rst=0 enable=1 up_down=1 mode=11 | Internal= 3 | MOD2=0 MOD4=00 MOD8=000 MOD16=0010
+Time=525000 | rst=0 enable=1 up_down=1 mode=11 | Internal= 4 | MOD2=0 MOD4=00 MOD8=000 MOD16=0011
+Time=535000 | rst=0 enable=1 up_down=1 mode=11 | Internal= 5 | MOD2=0 MOD4=00 MOD8=000 MOD16=0100
+Time=545000 | rst=0 enable=1 up_down=1 mode=11 | Internal= 6 | MOD2=0 MOD4=00 MOD8=000 MOD16=0101
+Time=555000 | rst=0 enable=1 up_down=1 mode=11 | Internal= 7 | MOD2=0 MOD4=00 MOD8=000 MOD16=0110
+Time=565000 | rst=0 enable=1 up_down=1 mode=11 | Internal= 8 | MOD2=0 MOD4=00 MOD8=000 MOD16=0111
+Time=575000 | rst=0 enable=1 up_down=1 mode=11 | Internal= 9 | MOD2=0 MOD4=00 MOD8=000 MOD16=1000
+Time=585000 | rst=0 enable=1 up_down=1 mode=11 | Internal=10 | MOD2=0 MOD4=00 MOD8=000 MOD16=1001
+Time=595000 | rst=0 enable=1 up_down=1 mode=11 | Internal=11 | MOD2=0 MOD4=00 MOD8=000 MOD16=1010
+Time=605000 | rst=0 enable=1 up_down=1 mode=11 | Internal=12 | MOD2=0 MOD4=00 MOD8=000 MOD16=1011
+Time=615000 | rst=0 enable=1 up_down=1 mode=11 | Internal=13 | MOD2=0 MOD4=00 MOD8=000 MOD16=1100
+Time=625000 | rst=0 enable=1 up_down=1 mode=11 | Internal=14 | MOD2=0 MOD4=00 MOD8=000 MOD16=1101
+Time=635000 | rst=0 enable=1 up_down=1 mode=11 | Internal=15 | MOD2=0 MOD4=00 MOD8=000 MOD16=1110
+Time=645000 | rst=0 enable=1 up_down=1 mode=11 | Internal= 0 | MOD2=0 MOD4=00 MOD8=000 MOD16=1111
+Time=650000 | rst=0 enable=1 up_down=0 mode=11 | Internal= 0 | MOD2=0 MOD4=00 MOD8=000 MOD16=1111
+Time=655000 | rst=0 enable=1 up_down=0 mode=11 | Internal=15 | MOD2=0 MOD4=00 MOD8=000 MOD16=0000
+Time=665000 | rst=0 enable=1 up_down=0 mode=11 | Internal=14 | MOD2=0 MOD4=00 MOD8=000 MOD16=1111
+Time=675000 | rst=0 enable=1 up_down=0 mode=11 | Internal=13 | MOD2=0 MOD4=00 MOD8=000 MOD16=1110
+Time=685000 | rst=0 enable=1 up_down=0 mode=11 | Internal=12 | MOD2=0 MOD4=00 MOD8=000 MOD16=1101
+Time=695000 | rst=0 enable=1 up_down=0 mode=11 | Internal=11 | MOD2=0 MOD4=00 MOD8=000 MOD16=1100
+Time=705000 | rst=0 enable=1 up_down=0 mode=11 | Internal=10 | MOD2=0 MOD4=00 MOD8=000 MOD16=1011
+Time=715000 | rst=0 enable=1 up_down=0 mode=11 | Internal= 9 | MOD2=0 MOD4=00 MOD8=000 MOD16=1010
+Time=725000 | rst=0 enable=1 up_down=0 mode=11 | Internal= 8 | MOD2=0 MOD4=00 MOD8=000 MOD16=1001
+Time=735000 | rst=0 enable=1 up_down=0 mode=11 | Internal= 7 | MOD2=0 MOD4=00 MOD8=000 MOD16=1000
+Time=745000 | rst=0 enable=1 up_down=0 mode=11 | Internal= 6 | MOD2=0 MOD4=00 MOD8=000 MOD16=0111
+Time=755000 | rst=0 enable=1 up_down=0 mode=11 | Internal= 5 | MOD2=0 MOD4=00 MOD8=000 MOD16=0110
+Time=765000 | rst=0 enable=1 up_down=0 mode=11 | Internal= 4 | MOD2=0 MOD4=00 MOD8=000 MOD16=0101
+Time=775000 | rst=0 enable=1 up_down=0 mode=11 | Internal= 3 | MOD2=0 MOD4=00 MOD8=000 MOD16=0100
+Time=785000 | rst=0 enable=1 up_down=0 mode=11 | Internal= 2 | MOD2=0 MOD4=00 MOD8=000 MOD16=0011
+Time=795000 | rst=0 enable=1 up_down=0 mode=11 | Internal= 1 | MOD2=0 MOD4=00 MOD8=000 MOD16=0010
+Time=805000 | rst=0 enable=1 up_down=0 mode=11 | Internal= 0 | MOD2=0 MOD4=00 MOD8=000 MOD16=0001
+Time=810000 | rst=0 enable=0 up_down=0 mode=11 | Internal= 0 | MOD2=0 MOD4=00 MOD8=000 MOD16=0001
+Time=815000 | rst=0 enable=0 up_down=0 mode=11 | Internal= 0 | MOD2=0 MOD4=00 MOD8=000 MOD16=0000
+$finish called at time : 860 ns : File "/home/hsbi/Documents/Masters/DMS_Labs/Verilog/behavioral-modelling/universal_counter/universal_counter.srcs/sim_1/new/tb_universal_counter.v" Line 78

@@ -1,0 +1,36 @@
+Time resolution is 1 ps
+Time=0 | Counter=xxxx | f/2=x f/4=x f/8=x f/16=x
+Time=5000 | Counter=0000 | f/2=0 f/4=0 f/8=0 f/16=0
+Time=25000 | Counter=0001 | f/2=0 f/4=0 f/8=0 f/16=0
+Time=35000 | Counter=0010 | f/2=1 f/4=0 f/8=0 f/16=0
+Time=45000 | Counter=0011 | f/2=0 f/4=1 f/8=0 f/16=0
+Time=55000 | Counter=0100 | f/2=1 f/4=1 f/8=0 f/16=0
+Time=65000 | Counter=0101 | f/2=0 f/4=0 f/8=1 f/16=0
+Time=75000 | Counter=0110 | f/2=1 f/4=0 f/8=1 f/16=0
+Time=85000 | Counter=0111 | f/2=0 f/4=1 f/8=1 f/16=0
+Time=95000 | Counter=1000 | f/2=1 f/4=1 f/8=1 f/16=0
+Time=105000 | Counter=1001 | f/2=0 f/4=0 f/8=0 f/16=1
+Time=115000 | Counter=1010 | f/2=1 f/4=0 f/8=0 f/16=1
+Time=125000 | Counter=1011 | f/2=0 f/4=1 f/8=0 f/16=1
+Time=135000 | Counter=1100 | f/2=1 f/4=1 f/8=0 f/16=1
+Time=145000 | Counter=1101 | f/2=0 f/4=0 f/8=1 f/16=1
+Time=155000 | Counter=1110 | f/2=1 f/4=0 f/8=1 f/16=1
+Time=165000 | Counter=1111 | f/2=0 f/4=1 f/8=1 f/16=1
+Time=175000 | Counter=0000 | f/2=1 f/4=1 f/8=1 f/16=1
+Time=185000 | Counter=0001 | f/2=0 f/4=0 f/8=0 f/16=0
+Time=195000 | Counter=0010 | f/2=1 f/4=0 f/8=0 f/16=0
+Time=205000 | Counter=0011 | f/2=0 f/4=1 f/8=0 f/16=0
+Time=215000 | Counter=0100 | f/2=1 f/4=1 f/8=0 f/16=0
+Time=225000 | Counter=0101 | f/2=0 f/4=0 f/8=1 f/16=0
+Time=235000 | Counter=0110 | f/2=1 f/4=0 f/8=1 f/16=0
+Time=245000 | Counter=0111 | f/2=0 f/4=1 f/8=1 f/16=0
+Time=255000 | Counter=1000 | f/2=1 f/4=1 f/8=1 f/16=0
+Time=265000 | Counter=1001 | f/2=0 f/4=0 f/8=0 f/16=1
+Time=275000 | Counter=1010 | f/2=1 f/4=0 f/8=0 f/16=1
+Time=285000 | Counter=1011 | f/2=0 f/4=1 f/8=0 f/16=1
+Time=295000 | Counter=1100 | f/2=1 f/4=1 f/8=0 f/16=1
+Time=305000 | Counter=1101 | f/2=0 f/4=0 f/8=1 f/16=1
+Time=315000 | Counter=1110 | f/2=1 f/4=0 f/8=1 f/16=1
+Time=325000 | Counter=1111 | f/2=0 f/4=1 f/8=1 f/16=1
+Time=335000 | Counter=0000 | f/2=1 f/4=1 f/8=1 f/16=1
+$finish called at time : 390 ns : File "/home/hsbi/Documents/Masters/DMS_Labs/Verilog/behavioral-modelling/freq_div_by_2/freq_div_by_2.srcs/sim_1/new/multiple_freqency_dividers.v" Line 49

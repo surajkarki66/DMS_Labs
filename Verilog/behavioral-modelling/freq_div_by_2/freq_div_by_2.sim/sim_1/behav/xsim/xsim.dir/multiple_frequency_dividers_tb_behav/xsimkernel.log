@@ -1,0 +1,7 @@
+Running: xsim.dir/multiple_frequency_dividers_tb_behav/xsimk -simmode gui -wdb multiple_frequency_dividers_tb_behav.wdb -simrunnum 0 -socket 41057
+Design successfully loaded
+Design Loading Memory Usage: 180712 KB (Peak: 180768 KB)
+Design Loading CPU Usage: 770 ms
+Simulation completed
+Simulation Memory Usage: 262708 KB (Peak: 319980 KB)
+Simulation CPU Usage: 780 ms
